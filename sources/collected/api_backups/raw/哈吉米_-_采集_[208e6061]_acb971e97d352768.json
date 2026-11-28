@@ -2,158 +2,18 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 6423,
+  "pagecount": 6425,
   "limit": "20",
-  "total": 128444,
+  "total": 128489,
   "list": [
     {
-      "vod_id": 82524,
-      "vod_name": "新老娘舅",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "xinlaoniangjiu",
-      "vod_time": "2026-11-28 01:35:05",
-      "vod_remarks": "更新20261127",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 149774,
-      "vod_name": "京城十二时辰 第6季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "jingchengshiershichendi6ji",
-      "vod_time": "2026-11-28 01:35:02",
-      "vod_remarks": "更新20261127",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 149777,
-      "vod_name": "爱恨交织",
-      "type_id": 19,
-      "type_name": "泰剧",
-      "vod_en": "aihenjiaozhi",
-      "vod_time": "2026-11-28 01:34:57",
-      "vod_remarks": "更新第04集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 148634,
-      "vod_name": "苍蓝传承",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "canglanchuancheng",
-      "vod_time": "2026-11-28 01:34:55",
-      "vod_remarks": "更新第09集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 149525,
-      "vod_name": "谎言",
-      "type_id": 15,
-      "type_name": "韩剧",
-      "vod_en": "huangyan",
-      "vod_time": "2026-11-28 01:34:54",
-      "vod_remarks": "更新第09集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 150175,
-      "vod_name": "文成传奇",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wenchengchuanqi",
-      "vod_time": "2026-11-28 00:13:29",
-      "vod_remarks": "更新第22集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 150245,
-      "vod_name": "梦想改造家2026",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "mengxianggaizaojia2026",
-      "vod_time": "2026-11-28 00:01:27",
-      "vod_remarks": "更新20261127",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 150241,
-      "vod_name": "好搭档2",
-      "type_id": 15,
-      "type_name": "韩剧",
-      "vod_en": "haodadang2",
-      "vod_time": "2026-11-27 23:49:46",
-      "vod_remarks": "更新第03集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 150033,
-      "vod_name": "我和妈妈的长征",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wohemamadechangzheng",
-      "vod_time": "2026-11-27 23:49:45",
-      "vod_remarks": "更新第30集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 147628,
-      "vod_name": "打歌2026",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "dage2026",
-      "vod_time": "2026-11-27 23:49:43",
-      "vod_remarks": "更新20261127",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 148293,
-      "vod_name": "药屋少女的呢喃第三季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "yaowushaonvdenenandisanji",
-      "vod_time": "2026-11-27 23:38:05",
-      "vod_remarks": "更新第09集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 115679,
-      "vod_name": "开心锤锤世界",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "kaixinchuichuishijie",
-      "vod_time": "2026-11-27 23:26:43",
-      "vod_remarks": "更新第82集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 149207,
-      "vod_name": "影子姐妹2026",
-      "type_id": 19,
-      "type_name": "泰剧",
-      "vod_en": "yingzijiemei2026",
-      "vod_time": "2026-11-27 23:26:29",
-      "vod_remarks": "更新第11集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 150007,
-      "vod_name": "情人与黑帮",
-      "type_id": 19,
-      "type_name": "泰剧",
-      "vod_en": "qingrenyuheibang",
-      "vod_time": "2026-11-27 23:26:27",
-      "vod_remarks": "更新第05集",
-      "vod_play_from": "wsym3u8"
-    },
-    {
-      "vod_id": 149832,
-      "vod_name": "恶魔纹章",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "emowenzhang",
-      "vod_time": "2026-11-27 23:26:26",
-      "vod_remarks": "更新第05集",
+      "vod_id": 149289,
+      "vod_name": "大富翁世界旅行4",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "dafuwengshijielvxing4",
+      "vod_time": "2026-11-29 00:26:52",
+      "vod_remarks": "更新第06期",
       "vod_play_from": "wsym3u8"
     },
     {
@@ -162,8 +22,8 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "nvziqixidui",
-      "vod_time": "2026-11-27 21:42:38",
-      "vod_remarks": "更新第16集",
+      "vod_time": "2026-11-28 22:03:25",
+      "vod_remarks": "更新第17集",
       "vod_play_from": "wsym3u8"
     },
     {
@@ -172,18 +32,98 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "huanlejijiehao",
-      "vod_time": "2026-11-27 21:42:36",
+      "vod_time": "2026-11-28 22:03:24",
       "vod_remarks": "更新202610028",
       "vod_play_from": "wsym3u8"
     },
     {
-      "vod_id": 149775,
-      "vod_name": "音乐缘计划3",
+      "vod_id": 147978,
+      "vod_name": "D宿舍",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "Dsushe",
+      "vod_time": "2026-11-28 22:03:21",
+      "vod_remarks": "更新第11集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 149360,
+      "vod_name": "厨房谋杀案",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "chufangmoushaan",
+      "vod_time": "2026-11-28 22:03:20",
+      "vod_remarks": "更新第10集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 149808,
+      "vod_name": "她主规则",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "tazhuguize",
+      "vod_time": "2026-11-28 22:03:17",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 82525,
+      "vod_name": "第三调解室",
       "type_id": 25,
       "type_name": "大陆综艺",
-      "vod_en": "yinleyuanjihua3",
-      "vod_time": "2026-11-27 21:42:32",
-      "vod_remarks": "更新20261127第4期中",
+      "vod_en": "disandiaojieshi",
+      "vod_time": "2026-11-28 20:03:16",
+      "vod_remarks": "更新202611019",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150519,
+      "vod_name": "她和闺蜜爱骑行，我放手她却慌了",
+      "type_id": 69,
+      "type_name": "现代都市",
+      "vod_en": "taheguimiaiqixingwofangshoutaquehuangliao",
+      "vod_time": "2026-11-28 20:03:11",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150518,
+      "vod_name": "反诈对决",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fanzhaduijue",
+      "vod_time": "2026-11-28 20:03:11",
+      "vod_remarks": "更新第06集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 148645,
+      "vod_name": "朱色的面具",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "zhusedemianju",
+      "vod_time": "2026-11-28 20:02:56",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 149795,
+      "vod_name": "槲寄生谋杀案第三季",
+      "type_id": 23,
+      "type_name": "海外剧",
+      "vod_en": "hujishengmoushaandisanji",
+      "vod_time": "2026-11-28 20:02:54",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150108,
+      "vod_name": "多喜一家人",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "duoxiyijiaren",
+      "vod_time": "2026-11-28 20:02:53",
+      "vod_remarks": "更新第20集",
       "vod_play_from": "wsym3u8"
     },
     {
@@ -192,18 +132,78 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "liangjingshiwuri",
-      "vod_time": "2026-11-27 21:31:03",
-      "vod_remarks": "更新第18集",
+      "vod_time": "2026-11-28 20:02:51",
+      "vod_remarks": "更新第20集",
       "vod_play_from": "wsym3u8"
     },
     {
-      "vod_id": 150242,
-      "vod_name": "中国唱将2026",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "zhongguochangjiang2026",
-      "vod_time": "2026-11-27 21:30:59",
-      "vod_remarks": "更新20261127",
+      "vod_id": 150517,
+      "vod_name": "她山之石，可以攻玉",
+      "type_id": 69,
+      "type_name": "现代都市",
+      "vod_en": "tashanzhishikeyigongyu",
+      "vod_time": "2026-11-28 20:02:49",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150516,
+      "vod_name": "双卿入卷，揽砚怀瑾",
+      "type_id": 66,
+      "type_name": "古装仙侠",
+      "vod_en": "shuangqingrujuanlanyanhuaijin",
+      "vod_time": "2026-11-28 20:02:40",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150515,
+      "vod_name": "月牙归处",
+      "type_id": 69,
+      "type_name": "现代都市",
+      "vod_en": "yueyaguichu",
+      "vod_time": "2026-11-28 20:02:31",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150514,
+      "vod_name": "十年错付，一朝归位",
+      "type_id": 69,
+      "type_name": "现代都市",
+      "vod_en": "shiniancuofuyichaoguiwei",
+      "vod_time": "2026-11-28 20:02:23",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150513,
+      "vod_name": "油站风波",
+      "type_id": 69,
+      "type_name": "现代都市",
+      "vod_en": "youzhanfengbo",
+      "vod_time": "2026-11-28 20:02:13",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150512,
+      "vod_name": "赵大小姐出摊啦",
+      "type_id": 64,
+      "type_name": "女频恋爱",
+      "vod_en": "zhaodaxiaojiechutanla",
+      "vod_time": "2026-11-28 20:02:04",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "wsym3u8"
+    },
+    {
+      "vod_id": 150511,
+      "vod_name": "黑月光之夜色共犯",
+      "type_id": 69,
+      "type_name": "现代都市",
+      "vod_en": "heiyueguangzhiyesegongfan",
+      "vod_time": "2026-11-28 20:01:55",
+      "vod_remarks": "更新全集",
       "vod_play_from": "wsym3u8"
     }
   ],
