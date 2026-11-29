@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:40:36.249918+00:00",
+  "generated_at": "2026-11-29T10:43:30.010574+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
   "valid_config_count": 48,
@@ -126,7 +126,7 @@
       "group": "小虎斑",
       "url": "http://hb.小虎斑.site:25252/仅供测试",
       "status": "配置读取失败",
-      "detail": "HTTP 404"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='hb.xn--yet24tmq1a.site', port=25252): Max retries exceeded with url: /%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95 (Caused by ConnectTimeoutError(<HTTPConnection(host='hb.xn--yet24tmq1a.site', port"
     },
     {
       "group": "王二小",
@@ -222,19 +222,19 @@
       "group": "潇洒",
       "url": "https://9877.kstore.space/AnotherD/api.json",
       "status": "配置读取失败",
-      "detail": "HTTP 502"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "潇洒",
       "url": "https://9877.kstore.space/one.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
+      "detail": "HTTP 502"
     },
     {
       "group": "潇洒",
       "url": "https://9877.kstore.space/ONE/one.json",
       "status": "配置读取失败",
-      "detail": "HTTP 502"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "嗨哥魔改",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x79156c4f33b0>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7ece3dd28440>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -751,9 +751,10 @@
       "api": "https://www.qlys.cc/api.php/provide/vod/",
       "type": "1",
       "group": "宝盒",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='www.qlys.cc', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "🍊柚子资源",
@@ -977,7 +978,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 995448874386 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 682604040792 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1069,10 +1070,10 @@
       "api": "https://ys.cxkjg.cn/api/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "有效影视 JSON",
+      "status": "JSON 无影视数据",
       "http": 200,
-      "detail": "列表项目数≥20; 字段=name,vod_id,vod_name,vod_pic",
-      "valid": true
+      "detail": "列表项目数≥0; 字段=无",
+      "valid": false
     },
     {
       "name": "非凡 | 采集",
@@ -1231,9 +1232,8 @@
       "api": "https://xy.183933.xyz/php/acfun.php/provide/vod",
       "type": "1",
       "group": "夏夏影视",
-      "status": "JSON 无影视数据",
-      "http": 200,
-      "detail": "列表项目数≥0; 字段=无",
+      "status": "请求失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='xy.183933.xyz', port=443): Read timed out. (read timeout=7.0)",
       "valid": false
     },
     {
@@ -1329,7 +1329,7 @@
       "group": "哈吉米",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 177613110415 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 576834835305 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {

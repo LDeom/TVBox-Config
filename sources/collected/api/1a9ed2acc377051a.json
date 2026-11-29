@@ -4,8 +4,188 @@
   "page": 1,
   "pagecount": 2493,
   "limit": "20",
-  "total": 49856,
+  "total": 49857,
   "list": [
+    {
+      "vod_id": 52144,
+      "vod_name": "大富翁世界旅行4",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "dafuwengshijielvxing4",
+      "vod_time": "2026-11-28 23:55:43",
+      "vod_remarks": "更新第06期",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 1625,
+      "vod_name": "欢乐集结号",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "huanlejijiehao",
+      "vod_time": "2026-11-28 23:20:25",
+      "vod_remarks": "更新202610028",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52468,
+      "vod_name": "女子奇袭队",
+      "type_id": 13,
+      "type_name": "大陆剧",
+      "vod_en": "nvziqixidui",
+      "vod_time": "2026-11-28 23:20:22",
+      "vod_remarks": "更新第17集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52304,
+      "vod_name": "她主规则",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "tazhuguize",
+      "vod_time": "2026-11-28 23:20:20",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52167,
+      "vod_name": "厨房谋杀案",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "chufangmoushaan",
+      "vod_time": "2026-11-28 23:20:18",
+      "vod_remarks": "更新第10集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 51242,
+      "vod_name": "D宿舍",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "Dsushe",
+      "vod_time": "2026-11-28 23:20:17",
+      "vod_remarks": "更新第11集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52571,
+      "vod_name": "反诈对决",
+      "type_id": 13,
+      "type_name": "大陆剧",
+      "vod_en": "fanzhaduijue",
+      "vod_time": "2026-11-28 21:29:56",
+      "vod_remarks": "更新第06集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52456,
+      "vod_name": "多喜一家人",
+      "type_id": 13,
+      "type_name": "大陆剧",
+      "vod_en": "duoxiyijiaren",
+      "vod_time": "2026-11-28 21:29:24",
+      "vod_remarks": "更新第20集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52301,
+      "vod_name": "槲寄生谋杀案第三季",
+      "type_id": 23,
+      "type_name": "其他剧",
+      "vod_en": "hujishengmoushaandisanji",
+      "vod_time": "2026-11-28 21:29:14",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52497,
+      "vod_name": "两京十五日",
+      "type_id": 13,
+      "type_name": "大陆剧",
+      "vod_en": "liangjingshiwuri",
+      "vod_time": "2026-11-28 21:28:50",
+      "vod_remarks": "更新第20集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 128,
+      "vod_name": "第三调解室",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "disandiaojieshi",
+      "vod_time": "2026-11-28 20:54:50",
+      "vod_remarks": "更新202611019",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 51710,
+      "vod_name": "朱色的面具",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "zhusedemianju",
+      "vod_time": "2026-11-28 20:54:37",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 51406,
+      "vod_name": "小豆与小麦",
+      "type_id": 16,
+      "type_name": "日剧",
+      "vod_en": "xiaodouyuxiaomai",
+      "vod_time": "2026-11-28 19:47:54",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52181,
+      "vod_name": "天狗的厨房第三季",
+      "type_id": 16,
+      "type_name": "日剧",
+      "vod_en": "tiangoudechufangdisanji",
+      "vod_time": "2026-11-28 19:47:52",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52405,
+      "vod_name": "蜜谍",
+      "type_id": 23,
+      "type_name": "其他剧",
+      "vod_en": "midie",
+      "vod_time": "2026-11-28 19:09:30",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 51858,
+      "vod_name": "边界者：警视厅特殊事件对策班",
+      "type_id": 16,
+      "type_name": "日剧",
+      "vod_en": "bianjiezhejingshitingteshushijianduiceban",
+      "vod_time": "2026-11-28 19:09:25",
+      "vod_remarks": "更新第07集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52135,
+      "vod_name": "真田十勇士：十忍之影",
+      "type_id": 16,
+      "type_name": "日剧",
+      "vod_en": "zhentianshiyongshishirenzhiying",
+      "vod_time": "2026-11-28 19:09:22",
+      "vod_remarks": "更新第06集",
+      "vod_play_from": "dbm3u8"
+    },
+    {
+      "vod_id": 52503,
+      "vod_name": "乡村度假2",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "xiangcundujia2",
+      "vod_time": "2026-11-28 19:09:19",
+      "vod_remarks": "更新第02集",
+      "vod_play_from": "dbm3u8"
+    },
     {
       "vod_id": 51429,
       "vod_name": "东京复仇者 三天战争篇",
@@ -24,186 +204,6 @@
       "vod_en": "luomeiliyazhanji",
       "vod_time": "2026-11-28 18:34:32",
       "vod_remarks": "更新第08集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 51399,
-      "vod_name": "晚酌的流派5：秋?冬篇",
-      "type_id": 16,
-      "type_name": "日剧",
-      "vod_en": "wanzhuodeliupai5qiudongpian",
-      "vod_time": "2026-11-28 18:34:30",
-      "vod_remarks": "更新第09集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 51855,
-      "vod_name": "LOST10",
-      "type_id": 16,
-      "type_name": "日剧",
-      "vod_en": "LOST10",
-      "vod_time": "2026-11-28 18:34:29",
-      "vod_remarks": "更新第07集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 442,
-      "vod_name": "我独自生活",
-      "type_id": 26,
-      "type_name": "日韩综艺",
-      "vod_en": "woduzishenghuo",
-      "vod_time": "2026-11-28 16:12:14",
-      "vod_remarks": "更新20261127",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52291,
-      "vod_name": "音乐缘计划3",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "yinleyuanjihua3",
-      "vod_time": "2026-11-28 15:35:24",
-      "vod_remarks": "更新20261128第4期纯享",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 176,
-      "vod_name": "万界独尊",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "wanjieduzun",
-      "vod_time": "2026-11-28 15:35:23",
-      "vod_remarks": "更新第504集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52570,
-      "vod_name": "误杀瞒天记3",
-      "type_id": 6,
-      "type_name": "动作片",
-      "vod_en": "wushamantianji3",
-      "vod_time": "2026-11-28 15:35:04",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 51825,
-      "vod_name": "大理寺日志第三季",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "dalisirizhidisanji",
-      "vod_time": "2026-11-28 15:35:00",
-      "vod_remarks": "更新第16集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52543,
-      "vod_name": "不为人知的故事",
-      "type_id": 13,
-      "type_name": "大陆剧",
-      "vod_en": "buweirenzhidegushi",
-      "vod_time": "2026-11-28 15:34:57",
-      "vod_remarks": "更新第08集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52569,
-      "vod_name": "好好生活2026",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "haohaoshenghuo2026",
-      "vod_time": "2026-11-28 15:34:55",
-      "vod_remarks": "更新20261128",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52558,
-      "vod_name": "风生水起",
-      "type_id": 13,
-      "type_name": "大陆剧",
-      "vod_en": "fengshengshuiqi",
-      "vod_time": "2026-11-28 15:34:53",
-      "vod_remarks": "更新第08集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52560,
-      "vod_name": "追捕2026",
-      "type_id": 13,
-      "type_name": "大陆剧",
-      "vod_en": "zhuibo2026",
-      "vod_time": "2026-11-28 15:34:50",
-      "vod_remarks": "更新第13集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 51126,
-      "vod_name": "现在就出发 第四季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "xianzaijiuchufadisiji",
-      "vod_time": "2026-11-28 15:34:46",
-      "vod_remarks": "更新202610029第3期花絮特辑",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52567,
-      "vod_name": "惊枝之一诺两世",
-      "type_id": 13,
-      "type_name": "大陆剧",
-      "vod_en": "jingzhizhiyinuoliangshi",
-      "vod_time": "2026-11-28 15:34:28",
-      "vod_remarks": "更新第17集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 50935,
-      "vod_name": "任何事都为你做 - 秘书镇2",
-      "type_id": 26,
-      "type_name": "日韩综艺",
-      "vod_en": "renheshiduweinizuomishuzhen2",
-      "vod_time": "2026-11-28 15:34:24",
-      "vod_remarks": "更新第12集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 51106,
-      "vod_name": "打歌2026",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "dage2026",
-      "vod_time": "2026-11-28 15:34:17",
-      "vod_remarks": "更新20261128第11期",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52489,
-      "vod_name": "无声的回响",
-      "type_id": 13,
-      "type_name": "大陆剧",
-      "vod_en": "wushengdehuixiang",
-      "vod_time": "2026-11-28 14:58:42",
-      "vod_remarks": "更新第11集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52566,
-      "vod_name": "笑探太平镇",
-      "type_id": 13,
-      "type_name": "大陆剧",
-      "vod_en": "xiaotantaipingzhen",
-      "vod_time": "2026-11-28 14:58:28",
-      "vod_remarks": "更新第04集",
-      "vod_play_from": "dbm3u8"
-    },
-    {
-      "vod_id": 52414,
-      "vod_name": "十万狂花入梦来",
-      "type_id": 13,
-      "type_name": "大陆剧",
-      "vod_en": "shiwankuanghuarumenglai",
-      "vod_time": "2026-11-28 14:58:21",
-      "vod_remarks": "更新第24集",
       "vod_play_from": "dbm3u8"
     }
   ],

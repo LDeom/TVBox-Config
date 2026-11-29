@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-11-28T10:40:36.423895+00:00",
+  "generated_at": "2026-11-29T10:43:30.142429+00:00",
   "sites": [
     {
       "key": "百度",
@@ -24,7 +24,7 @@
       "key": "非凡",
       "name": "非凡┃采集",
       "type": 0,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -408,15 +408,6 @@
       "filterable": 1
     },
     {
-      "key": "clun - 创享 采集 [46f00a4e]",
-      "name": "clun - 创享 采集 [46f00a4e]",
-      "type": 0,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "FongMI线路 - 非凡 [ebcba2a3]",
       "name": "FongMI线路 - 非凡 [ebcba2a3]",
       "type": 0,
@@ -705,6 +696,15 @@
       "filterable": 1
     },
     {
+      "key": "宝盒 - 麒麟┃影音 [0d2cdaaa]",
+      "name": "宝盒 - 麒麟┃影音 [0d2cdaaa]",
+      "type": 0,
+      "api": "https://www.qlys.cc/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "小马 - 影视 建安 [8661fe83]",
       "name": "小马 - 影视 建安 [8661fe83]",
       "type": 0,
@@ -853,15 +853,6 @@
       "name": "clu  - 优质   采集",
       "type": 0,
       "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "clu  - 创享   采集",
-      "name": "clu  - 创享   采集",
-      "type": 0,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1164,6 +1155,15 @@
       "filterable": 1
     },
     {
+      "key": "宝盒 - 麒麟┃影音",
+      "name": "宝盒 - 麒麟┃影音",
+      "type": 0,
+      "api": "https://www.qlys.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "小马 - 新浪资源(切)",
       "name": "小马 - 新浪资源(切)",
       "type": 0,
@@ -1243,7 +1243,7 @@
     ],
     "非凡": [
       "http://cj.ffzyapi.com/api.php/provide/vod",
-      "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
+      "http://ffzy.tv/api.php/provide/vod/"
     ],
     "暴風": [
       "https://bfzyapi.com/api.php/provide/vod/?ac=list"
