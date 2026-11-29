@@ -5,40 +5,32 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_NCAA",
-      "type_name": "NCAA"
-    },
-    {
       "type_id": "league_NBA",
       "type_name": "NBA"
     },
     {
-      "type_id": "league_世女美预",
-      "type_name": "世女美预"
+      "type_id": "league_巴西甲",
+      "type_name": "巴西甲"
     },
     {
-      "type_id": "league_保甲",
-      "type_name": "保甲"
+      "type_id": "league_巴拉甲",
+      "type_name": "巴拉甲"
     },
     {
-      "type_id": "league_哥伦乙",
-      "type_name": "哥伦乙"
+      "type_id": "league_NCAA",
+      "type_name": "NCAA"
     },
     {
-      "type_id": "league_智利甲",
-      "type_name": "智利甲"
+      "type_id": "league_世预美",
+      "type_name": "世预美"
     },
     {
-      "type_id": "league_玻利甲",
-      "type_name": "玻利甲"
+      "type_id": "league_哥斯乙",
+      "type_name": "哥斯乙"
     },
     {
-      "type_id": "league_美职业",
-      "type_name": "美职业"
-    },
-    {
-      "type_id": "league_厄瓜甲",
-      "type_name": "厄瓜甲"
+      "type_id": "league_委内超",
+      "type_name": "委内超"
     },
     {
       "type_id": "replay_all",
@@ -53,63 +45,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L21",
-      "vod_name": "NBA 篮网 vs 黄蜂 - 直播21",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png",
+      "vod_id": "L458",
+      "vod_name": "NBA 凯尔特人 vs 马刺 - 中文解说54",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L216",
-      "vod_name": "NBA 篮网 vs 黄蜂 - 原声12",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png",
+      "vod_id": "L26",
+      "vod_name": "NBA 凯尔特人 vs 马刺 - 直播26",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L442",
-      "vod_name": "NBA 魔术 vs 奇才 - 中文解说38",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png",
+      "vod_id": "L241",
+      "vod_name": "NBA 凯尔特人 vs 马刺 - 原声37",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L30",
+      "vod_name": "NBA 太阳 vs 爵士 - 直播30",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L208",
-      "vod_name": "NBA 魔术 vs 奇才 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png",
+      "vod_name": "NBA 太阳 vs 爵士 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L22",
-      "vod_name": "NCAA 加州大学尔湾分校 vs 西雅图大学 - 直播22",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/da61c47ee62997dbf0b7c3f4555c5a7a.png",
+      "vod_id": "L461",
+      "vod_name": "NBA 掘金 vs 猛龙 - 中文解说57",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L217",
-      "vod_name": "NCAA 加州大学尔湾分校 vs 西雅图大学 - 原声13",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/da61c47ee62997dbf0b7c3f4555c5a7a.png",
+      "vod_id": "L32",
+      "vod_name": "NBA 掘金 vs 猛龙 - 直播32",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L27",
-      "vod_name": "NCAA 北亚利桑那大学 vs 加州贝克斯菲尔德 - 直播27",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/40461066b01f4dbba202ca2f01edda41.png",
+      "vod_id": "L227",
+      "vod_name": "NBA 掘金 vs 猛龙 - 原声23",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L222",
-      "vod_name": "NCAA 北亚利桑那大学 vs 加州贝克斯菲尔德 - 原声18",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/40461066b01f4dbba202ca2f01edda41.png",
+      "vod_id": "L457",
+      "vod_name": "NBA 湖人 vs 灰熊 - 中文解说53",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L1",
-      "vod_name": "NCAA 奥斯汀皮耶州立 vs 弗尔曼大学 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/74521f97bf0d47c9b4548ba51533bda6.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L13",
-      "vod_name": "NCAA 德雷塞尔大学 vs 圣玛丽山大学 - 直播13",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/d7427f817a999ec7888d53f493566ba5.png",
+      "vod_id": "L23",
+      "vod_name": "NBA 湖人 vs 灰熊 - 直播23",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png",
       "vod_remarks": "直播中"
     }
   ]

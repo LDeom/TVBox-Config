@@ -4,296 +4,16 @@
   "page": 1,
   "pagecount": 1158,
   "limit": 30,
-  "total": 34726,
+  "total": 34732,
   "list": [
     {
-      "vod_id": 158146,
-      "vod_name": "朱色的面具",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "zhusedemianju",
-      "vod_time": "2026-11-28 20:56:25",
-      "vod_remarks": "更新至第08集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158669,
-      "vod_name": "理智与情感（1995）",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "lizhiyuqinggan1995",
-      "vod_time": "2026-11-28 20:35:04",
-      "vod_remarks": "正片",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158668,
-      "vod_name": "理智与情感",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "lizhiyuqinggan",
-      "vod_time": "2026-11-28 20:35:03",
-      "vod_remarks": "正片",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 157821,
-      "vod_name": "末誓",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "moshi",
-      "vod_time": "2026-11-28 20:18:23",
-      "vod_remarks": "全24集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158660,
-      "vod_name": "风生水起",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "fengshengshuiqi",
-      "vod_time": "2026-11-28 20:18:22",
-      "vod_remarks": "更新至第08集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158615,
-      "vod_name": "庶女",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "shunv",
-      "vod_time": "2026-11-28 20:18:22",
-      "vod_remarks": "更新至第14集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158557,
-      "vod_name": "繁华落尽第二季",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "fanhualuojindi2ji",
-      "vod_time": "2026-11-28 20:18:22",
-      "vod_remarks": "更新至第19集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158554,
-      "vod_name": "凤起微月",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "fengqiweiyue",
-      "vod_time": "2026-11-28 20:18:22",
-      "vod_remarks": "更新至第23集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158650,
-      "vod_name": "不为人知的故事",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "buweirenzhidegushi",
-      "vod_time": "2026-11-28 20:18:21",
-      "vod_remarks": "更新至第08集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158581,
-      "vod_name": "两京十五日",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "liangjingshiwuri",
-      "vod_time": "2026-11-28 20:18:21",
-      "vod_remarks": "更新至第20集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158556,
-      "vod_name": "无声的回响",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wushengdehuixiang",
-      "vod_time": "2026-11-28 20:18:21",
-      "vod_remarks": "更新至第11集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158524,
-      "vod_name": "宝珠",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "baozhu",
-      "vod_time": "2026-11-28 20:18:21",
-      "vod_remarks": "更新至第20集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158473,
-      "vod_name": "多喜一家人",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "duoxiyijiaren",
-      "vod_time": "2026-11-28 20:18:21",
-      "vod_remarks": "更新至第20集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158424,
-      "vod_name": "十万狂花入梦来",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "shiwankuanghuarumenglai",
-      "vod_time": "2026-11-28 20:18:20",
-      "vod_remarks": "更新至第24集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158662,
-      "vod_name": "误杀瞒天记3",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "wushamantianji3",
-      "vod_time": "2026-11-28 19:58:24",
-      "vod_remarks": "正片",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158661,
-      "vod_name": "街头霸王",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "jietoubawang",
-      "vod_time": "2026-11-28 19:58:24",
-      "vod_remarks": "正片",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158651,
-      "vod_name": "蚊子杯：最后一役",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "wenzibeizuihouyiyi",
-      "vod_time": "2026-11-28 19:58:24",
-      "vod_remarks": "正片",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158667,
-      "vod_name": "逝去的孩子",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "shiqudehaizi",
-      "vod_time": "2026-11-28 19:57:10",
-      "vod_remarks": "正片",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158666,
-      "vod_name": "卡西莫多：巴黎灵魂",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "kaximoduobalilinghun",
-      "vod_time": "2026-11-28 19:57:10",
-      "vod_remarks": "正片",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158523,
-      "vod_name": "重生密码",
-      "type_id": 30,
-      "type_name": "台湾剧",
-      "vod_en": "zhongshengmima",
-      "vod_time": "2026-11-28 19:57:10",
-      "vod_remarks": "全15集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158596,
-      "vod_name": "声生不息·天涯共此时",
-      "type_id": 34,
-      "type_name": "大陆综艺",
-      "vod_en": "shengshengbuxitianyagongcishi",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至2026-11-28",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158423,
-      "vod_name": "名侦探学院第10季",
-      "type_id": 34,
-      "type_name": "大陆综艺",
-      "vod_en": "mingzhentanxueyuandi10ji",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至2026-11-28",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158068,
-      "vod_name": "药屋少女的呢喃第三季",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "yaowushaonvdenenandi3ji",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 158067,
-      "vod_name": "东京复仇者三天战争篇",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "dongjingfuchouzhesantianzhanzhengpian",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 157901,
-      "vod_name": "打歌2026",
-      "type_id": 34,
-      "type_name": "大陆综艺",
-      "vod_en": "dage2026",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至2026-11-28",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 157825,
-      "vod_name": "对我来说太刻薄的经纪人-秘书镇第二季",
-      "type_id": 36,
-      "type_name": "日韩综艺",
-      "vod_en": "duiwolaishuotaikebaodejingjirenmishuzhendi2ji",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至2026-11-28",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 157795,
-      "vod_name": "花儿与少年第8季",
-      "type_id": 34,
-      "type_name": "大陆综艺",
-      "vod_en": "huaeryushaoniandi8ji",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至2026-11-28",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 157794,
-      "vod_name": "背后第二季",
-      "type_id": 34,
-      "type_name": "大陆综艺",
-      "vod_en": "beihoudi2ji",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至2026-11-28",
-      "vod_play_from": "mym3u8"
-    },
-    {
-      "vod_id": 157156,
-      "vod_name": "我家的弟弟们真是让您费心了",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "wojiadedidimenzhenshirangninfeixinliao",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至第21集",
+      "vod_id": 153509,
+      "vod_name": "仙逆",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "xianni",
+      "vod_time": "2026-11-29 20:21:38",
+      "vod_remarks": "更新至第169集",
       "vod_play_from": "mym3u8"
     },
     {
@@ -302,8 +22,288 @@
       "type_id": 34,
       "type_name": "大陆综艺",
       "vod_en": "xianzaijiuchufadi4ji",
-      "vod_time": "2026-11-28 16:43:02",
-      "vod_remarks": "更新至2026-11-28",
+      "vod_time": "2026-11-29 20:05:53",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 150441,
+      "vod_name": "惊人的星期六",
+      "type_id": 36,
+      "type_name": "日韩综艺",
+      "vod_en": "jingrendexingqiliu",
+      "vod_time": "2026-11-29 20:05:53",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158266,
+      "vod_name": "当家爸爸的聚会第二季",
+      "type_id": 34,
+      "type_name": "大陆综艺",
+      "vod_en": "dangjiababadejuhuidi2ji",
+      "vod_time": "2026-11-29 20:05:52",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 157901,
+      "vod_name": "打歌2026",
+      "type_id": 34,
+      "type_name": "大陆综艺",
+      "vod_en": "dage2026",
+      "vod_time": "2026-11-29 20:05:52",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 150442,
+      "vod_name": "认识的哥哥",
+      "type_id": 36,
+      "type_name": "日韩综艺",
+      "vod_en": "renshidegege",
+      "vod_time": "2026-11-29 20:05:52",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 157795,
+      "vod_name": "花儿与少年第8季",
+      "type_id": 34,
+      "type_name": "大陆综艺",
+      "vod_en": "huaeryushaoniandi8ji",
+      "vod_time": "2026-11-29 20:05:51",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 157766,
+      "vod_name": "我家那闺女2026",
+      "type_id": 34,
+      "type_name": "大陆综艺",
+      "vod_en": "wojianaguinv2026",
+      "vod_time": "2026-11-29 20:05:51",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 157452,
+      "vod_name": "家乡美食大赛",
+      "type_id": 34,
+      "type_name": "大陆综艺",
+      "vod_en": "jiaxiangmeishidasai",
+      "vod_time": "2026-11-29 20:05:51",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158676,
+      "vod_name": "古乐风华录",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "gulefenghualu",
+      "vod_time": "2026-11-29 19:37:50",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158424,
+      "vod_name": "十万狂花入梦来",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "shiwankuanghuarumenglai",
+      "vod_time": "2026-11-29 19:37:50",
+      "vod_remarks": "更新至第25集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 157821,
+      "vod_name": "末誓",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "moshi",
+      "vod_time": "2026-11-29 19:37:50",
+      "vod_remarks": "全24集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158473,
+      "vod_name": "多喜一家人",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "duoxiyijiaren",
+      "vod_time": "2026-11-29 19:37:49",
+      "vod_remarks": "更新至第21集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158556,
+      "vod_name": "无声的回响",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "wushengdehuixiang",
+      "vod_time": "2026-11-29 19:37:48",
+      "vod_remarks": "全14集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158660,
+      "vod_name": "风生水起",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fengshengshuiqi",
+      "vod_time": "2026-11-29 14:55:42",
+      "vod_remarks": "更新至第10集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158650,
+      "vod_name": "不为人知的故事",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "buweirenzhidegushi",
+      "vod_time": "2026-11-29 14:55:42",
+      "vod_remarks": "更新至第09集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158615,
+      "vod_name": "庶女",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "shunv",
+      "vod_time": "2026-11-29 14:55:42",
+      "vod_remarks": "更新至第15集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158581,
+      "vod_name": "两京十五日",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "liangjingshiwuri",
+      "vod_time": "2026-11-29 14:55:42",
+      "vod_remarks": "全26集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158557,
+      "vod_name": "繁华落尽第二季",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fanhualuojindi2ji",
+      "vod_time": "2026-11-29 14:55:42",
+      "vod_remarks": "更新至第20集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158554,
+      "vod_name": "凤起微月",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fengqiweiyue",
+      "vod_time": "2026-11-29 14:55:42",
+      "vod_remarks": "更新至第24集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158524,
+      "vod_name": "宝珠",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "baozhu",
+      "vod_time": "2026-11-29 14:55:42",
+      "vod_remarks": "更新至第21集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158675,
+      "vod_name": "武动乾坤第7季",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "wudongqiankundi7ji",
+      "vod_time": "2026-11-29 14:06:06",
+      "vod_remarks": "更新至第03集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158674,
+      "vod_name": "快乐老家第二季",
+      "type_id": 34,
+      "type_name": "大陆综艺",
+      "vod_en": "kuailelaojiadi2ji",
+      "vod_time": "2026-11-29 14:04:52",
+      "vod_remarks": "更新至2026-11-29",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 153144,
+      "vod_name": "只有我能用召唤术",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "zhiyouwonengyongzhaohuanshu",
+      "vod_time": "2026-11-29 14:03:53",
+      "vod_remarks": "更新至第128集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 147675,
+      "vod_name": "都市古仙医",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "dushiguxianyi",
+      "vod_time": "2026-11-29 14:03:53",
+      "vod_remarks": "更新至第233集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 144995,
+      "vod_name": "我真没想重生啊",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "wozhenmeixiangzhongshenga",
+      "vod_time": "2026-11-29 14:03:53",
+      "vod_remarks": "更新至第133集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 153225,
+      "vod_name": "规则怪谈？我选择叛逆",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "guizeguaitanwoxuanzepanni",
+      "vod_time": "2026-11-29 14:03:53",
+      "vod_remarks": "更新至第336集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 158069,
+      "vod_name": "绝世武神第九季",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "jueshiwushendijiuji",
+      "vod_time": "2026-11-29 14:03:52",
+      "vod_remarks": "更新至第20集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 157495,
+      "vod_name": "太古神尊",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "taigushenzun",
+      "vod_time": "2026-11-29 14:03:52",
+      "vod_remarks": "更新至第39集",
+      "vod_play_from": "mym3u8"
+    },
+    {
+      "vod_id": 134223,
+      "vod_name": "牧神记",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "mushenji",
+      "vod_time": "2026-11-29 14:03:52",
+      "vod_remarks": "更新至第111集",
       "vod_play_from": "mym3u8"
     }
   ],

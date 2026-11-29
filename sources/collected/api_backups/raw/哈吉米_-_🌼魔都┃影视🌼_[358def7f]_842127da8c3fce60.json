@@ -2,9 +2,9 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 4628,
+  "pagecount": 4631,
   "limit": "20",
-  "total": 92541,
+  "total": 92601,
   "list": [
     {
       "vod_id": 91743,
@@ -12,48 +12,28 @@
       "type_id": 28,
       "type_name": "韩国剧",
       "vod_en": "FinalTable",
-      "vod_time": "2026-11-29 00:12:59",
-      "vod_remarks": "更新至11集",
+      "vod_time": "2026-11-30 00:08:17",
+      "vod_remarks": "全12集",
       "vod_play_from": "modum3u8"
     },
     {
-      "vod_id": 93555,
-      "vod_name": "我爱你 老板",
+      "vod_id": 72966,
+      "vod_name": "丰臣兄弟！",
+      "type_id": 31,
+      "type_name": "日本剧",
+      "vod_en": "fengchenxiongdi",
+      "vod_time": "2026-11-30 00:01:56",
+      "vod_remarks": "更新至46集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 92520,
+      "vod_name": "爱的烙印",
       "type_id": 33,
       "type_name": "泰国剧",
-      "vod_en": "woainilaoban",
-      "vod_time": "2026-11-29 00:08:32",
-      "vod_remarks": "更新至01集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 93554,
-      "vod_name": "周游记第四季",
-      "type_id": 34,
-      "type_name": "大陆综艺",
-      "vod_en": "zhouyoujidisiji",
-      "vod_time": "2026-11-28 23:50:58",
-      "vod_remarks": "更新至20261128期",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 90636,
-      "vod_name": "黑色五叶草第二季",
-      "type_id": 2,
-      "type_name": "日韩动漫",
-      "vod_en": "heisewuyecaodierji",
-      "vod_time": "2026-11-28 23:43:45",
-      "vod_remarks": "更新至10集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 91453,
-      "vod_name": "大富翁世界旅行4",
-      "type_id": 36,
-      "type_name": "日韩综艺",
-      "vod_en": "dafuwengshijielvxing4",
-      "vod_time": "2026-11-28 23:43:13",
-      "vod_remarks": "更新至06集",
+      "vod_en": "aidelaoyin",
+      "vod_time": "2026-11-29 23:59:16",
+      "vod_remarks": "更新至04集",
       "vod_play_from": "modum3u8"
     },
     {
@@ -62,118 +42,18 @@
       "type_id": 28,
       "type_name": "韩国剧",
       "vod_en": "buzhuobianjideni",
-      "vod_time": "2026-11-28 23:32:28",
-      "vod_remarks": "更新至11集",
+      "vod_time": "2026-11-29 23:55:51",
+      "vod_remarks": "更新至12集",
       "vod_play_from": "modum3u8"
     },
     {
-      "vod_id": 92094,
-      "vod_name": "我的甜蜜家园",
-      "type_id": 31,
-      "type_name": "日本剧",
-      "vod_en": "wodetianmijiayuan",
-      "vod_time": "2026-11-28 23:31:45",
-      "vod_remarks": "更新至05集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 93553,
-      "vod_name": "一路前行第三季",
-      "type_id": 24,
-      "type_name": "记录片",
-      "vod_en": "yiluqianxingdisanji",
-      "vod_time": "2026-11-28 23:26:24",
-      "vod_remarks": "更新至05集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 92049,
-      "vod_name": "谎言",
-      "type_id": 28,
-      "type_name": "韩国剧",
-      "vod_en": "huangyan",
-      "vod_time": "2026-11-28 23:23:55",
-      "vod_remarks": "更新至10集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 92803,
-      "vod_name": "文武",
-      "type_id": 28,
-      "type_name": "韩国剧",
-      "vod_en": "wenwu",
-      "vod_time": "2026-11-28 23:22:55",
-      "vod_remarks": "更新至05集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 93116,
-      "vod_name": "好搭档2",
-      "type_id": 28,
-      "type_name": "韩国剧",
-      "vod_en": "haodadang2",
-      "vod_time": "2026-11-28 23:22:09",
-      "vod_remarks": "更新至04集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 92461,
-      "vod_name": "氧毒素：耀眼的星",
-      "type_id": 33,
-      "type_name": "泰国剧",
-      "vod_en": "yangdusuyaoyandexing",
-      "vod_time": "2026-11-28 23:15:36",
-      "vod_remarks": "更新至04集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 79784,
-      "vod_name": "职来职往2026",
-      "type_id": 34,
-      "type_name": "大陆综艺",
-      "vod_en": "zhilaizhiwang2026",
-      "vod_time": "2026-11-28 23:04:02",
-      "vod_remarks": "更新至20261128期",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 90294,
-      "vod_name": "野生的大魔王出现了！第二季",
+      "vod_id": 90335,
+      "vod_name": "转生贵族凭鉴定技能扭转人生第三季",
       "type_id": 2,
       "type_name": "日韩动漫",
-      "vod_en": "yeshengdedamowangchuxianliaodierji",
-      "vod_time": "2026-11-28 22:52:38",
+      "vod_en": "zhuanshengguizupingjiandingjinengniuzhuanrenshengdisanji",
+      "vod_time": "2026-11-29 23:40:45",
       "vod_remarks": "更新至10集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 90634,
-      "vod_name": "转生了的大圣女，拼死隐瞒自己身为圣女",
-      "type_id": 2,
-      "type_name": "日韩动漫",
-      "vod_en": "zhuanshengliaodedashengnvpinsiyinmanzijishenweishengnv",
-      "vod_time": "2026-11-28 22:50:57",
-      "vod_remarks": "更新至10集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 90691,
-      "vod_name": "罗梅莉亚战记",
-      "type_id": 2,
-      "type_name": "日韩动漫",
-      "vod_en": "luomeiliyazhanji",
-      "vod_time": "2026-11-28 22:50:35",
-      "vod_remarks": "更新至09集",
-      "vod_play_from": "modum3u8"
-    },
-    {
-      "vod_id": 92813,
-      "vod_name": "我和妈妈的长征",
-      "type_id": 26,
-      "type_name": "国产剧",
-      "vod_en": "wohemamadechangzheng",
-      "vod_time": "2026-11-28 22:50:17",
-      "vod_remarks": "更新至32集",
       "vod_play_from": "modum3u8"
     },
     {
@@ -182,28 +62,148 @@
       "type_id": 28,
       "type_name": "韩国剧",
       "vod_en": "bairihuangyan",
-      "vod_time": "2026-11-28 22:44:31",
-      "vod_remarks": "更新至15集",
+      "vod_time": "2026-11-29 23:17:43",
+      "vod_remarks": "全16集",
       "vod_play_from": "modum3u8"
     },
     {
-      "vod_id": 70147,
-      "vod_name": "笑有新生",
+      "vod_id": 92508,
+      "vod_name": "尤金尼亚之谜",
+      "type_id": 31,
+      "type_name": "日本剧",
+      "vod_en": "youjinniyazhimi",
+      "vod_time": "2026-11-29 23:17:15",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 91101,
+      "vod_name": "和没有信徒的女神大人一起攻略异世界",
+      "type_id": 2,
+      "type_name": "日韩动漫",
+      "vod_en": "hemeiyouxintudenvshendarenyiqigonglueyishijie",
+      "vod_time": "2026-11-29 23:05:15",
+      "vod_remarks": "更新至08集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 92803,
+      "vod_name": "文武",
+      "type_id": 28,
+      "type_name": "韩国剧",
+      "vod_en": "wenwu",
+      "vod_time": "2026-11-29 23:03:29",
+      "vod_remarks": "更新至06集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90701,
+      "vod_name": "弱气MAX的大小姐、居然接受了铁腕未婚夫的赌约",
+      "type_id": 2,
+      "type_name": "日韩动漫",
+      "vod_en": "ruoqiMAXdedaxiaojiejuranjieshouliaotiewanweihunfudeduyue",
+      "vod_time": "2026-11-29 23:03:08",
+      "vod_remarks": "更新至09集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 93172,
+      "vod_name": "奔跑吧·大湾区篇",
       "type_id": 34,
       "type_name": "大陆综艺",
-      "vod_en": "xiaoyouxinsheng",
-      "vod_time": "2026-11-28 22:36:06",
+      "vod_en": "benpaobadawanqupian",
+      "vod_time": "2026-11-29 22:57:55",
       "vod_remarks": "更新至20261128期",
       "vod_play_from": "modum3u8"
     },
     {
-      "vod_id": 92843,
-      "vod_name": "蜜谍",
+      "vod_id": 92813,
+      "vod_name": "我和妈妈的长征",
+      "type_id": 26,
+      "type_name": "国产剧",
+      "vod_en": "wohemamadechangzheng",
+      "vod_time": "2026-11-29 22:50:01",
+      "vod_remarks": "更新至34集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90699,
+      "vod_name": "一觉醒来坐拥神装和飞船，我决定以买一套独门独户的房子为目标作为佣兵自由地活下去",
+      "type_id": 2,
+      "type_name": "日韩动漫",
+      "vod_en": "yijuexinglaizuoyongshenzhuanghefeichuanwojuedingyimaiyitaodumenduhudefangziweimubiaozuoweiyongbingziyoudihuoxiaqu",
+      "vod_time": "2026-11-29 22:46:35",
+      "vod_remarks": "更新至09集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90704,
+      "vod_name": "魔法姐妹露露与莉莉2",
+      "type_id": 2,
+      "type_name": "日韩动漫",
+      "vod_en": "mofajiemeiluluyulili2",
+      "vod_time": "2026-11-29 22:38:27",
+      "vod_remarks": "更新至09集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 46859,
+      "vod_name": "拜托了冰箱2",
+      "type_id": 36,
+      "type_name": "日韩综艺",
+      "vod_en": "baituoliaobingxiang2",
+      "vod_time": "2026-11-29 22:37:33",
+      "vod_remarks": "更新至99集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90700,
+      "vod_name": "大叔喜欢可爱小玩意",
+      "type_id": 2,
+      "type_name": "日韩动漫",
+      "vod_en": "dashuxihuankeaixiaowanyi",
+      "vod_time": "2026-11-29 22:36:58",
+      "vod_remarks": "更新至09集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 93615,
+      "vod_name": "小镇魔发师第二季",
+      "type_id": 36,
+      "type_name": "日韩综艺",
+      "vod_en": "xiaozhenmofashidierji",
+      "vod_time": "2026-11-29 22:13:56",
+      "vod_remarks": "更新至01集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 92505,
+      "vod_name": "异能研究所第二季",
       "type_id": 29,
       "type_name": "欧美剧",
-      "vod_en": "midie",
-      "vod_time": "2026-11-28 22:32:22",
+      "vod_en": "yinengyanjiusuodierji",
+      "vod_time": "2026-11-29 21:56:45",
       "vod_remarks": "更新至04集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90921,
+      "vod_name": "你却爱着一个他泰语",
+      "type_id": 33,
+      "type_name": "泰国剧",
+      "vod_en": "niqueaizhuoyigetataiyu",
+      "vod_time": "2026-11-29 21:52:59",
+      "vod_remarks": "更新至16集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90922,
+      "vod_name": "你却爱着一个他国语",
+      "type_id": 33,
+      "type_name": "泰国剧",
+      "vod_en": "niqueaizhuoyigetaguoyu",
+      "vod_time": "2026-11-29 21:52:38",
+      "vod_remarks": "更新至14集",
       "vod_play_from": "modum3u8"
     }
   ],

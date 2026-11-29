@@ -2,28 +2,198 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 6322,
+  "pagecount": 6324,
   "limit": "20",
-  "total": 126421,
+  "total": 126463,
   "list": [
     {
-      "vod_id": 134771,
-      "vod_name": "11月28日 26-27赛季NBA常规赛 热火VS尼克斯",
-      "type_id": 49,
-      "type_name": "篮球",
-      "vod_en": "11yue28ri2627saijiNBAchangguisairehuoVSnikesi",
-      "vod_time": "2026-11-29 05:07:42",
+      "vod_id": 134640,
+      "vod_name": "骨鉴卿心",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "gujianqingxin",
+      "vod_time": "2026-11-30 05:10:39",
+      "vod_remarks": "更新第19集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 76701,
+      "vod_name": "第三调解室",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "disandiaojieshi",
+      "vod_time": "2026-11-30 05:10:10",
+      "vod_remarks": "更新202611019",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 134813,
+      "vod_name": "11月28日 26-27赛季英超第12轮 利兹联VS考文垂",
+      "type_id": 50,
+      "type_name": "足球",
+      "vod_en": "11yue28ri2627saijiyingchaodi12lunlizilianVSkaowenchui",
+      "vod_time": "2026-11-30 05:09:49",
       "vod_remarks": "更新国语",
       "vod_play_from": "nnm3u8"
     },
     {
-      "vod_id": 133229,
-      "vod_name": "大富翁世界旅行4",
+      "vod_id": 134812,
+      "vod_name": "11月29日 26-27赛季意甲第13轮 都灵VS拉齐奥",
+      "type_id": 50,
+      "type_name": "足球",
+      "vod_en": "11yue29ri2627saijiyijiadi13lundulingVSlaqiao",
+      "vod_time": "2026-11-30 04:36:37",
+      "vod_remarks": "更新国语",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 134005,
+      "vod_name": "异能研究所第二季",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "yinengyanjiusuodierji",
+      "vod_time": "2026-11-30 04:03:40",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 134787,
+      "vod_name": "定期闲聊会",
       "type_id": 26,
       "type_name": "日韩综艺",
-      "vod_en": "dafuwengshijielvxing4",
-      "vod_time": "2026-11-29 05:07:13",
-      "vod_remarks": "更新第06期",
+      "vod_en": "dingqixianliaohui",
+      "vod_time": "2026-11-30 04:03:19",
+      "vod_remarks": "更新第03集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 133189,
+      "vod_name": "不着边际的你",
+      "type_id": 15,
+      "type_name": "韩剧",
+      "vod_en": "buzhuobianjideni",
+      "vod_time": "2026-11-30 01:48:10",
+      "vod_remarks": "更新第12集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 133188,
+      "vod_name": "最后一桌",
+      "type_id": 15,
+      "type_name": "韩剧",
+      "vod_en": "zuihouyizhuo",
+      "vod_time": "2026-11-30 01:48:06",
+      "vod_remarks": "更新第12集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 132509,
+      "vod_name": "和没有信徒的女神大人一起攻略异世界",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "hemeiyouxintudenvshendarenyiqigonglueyishijie",
+      "vod_time": "2026-11-30 00:42:09",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 132126,
+      "vod_name": "大叔喜欢可爱小玩意2026",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "dashuxihuankeaixiaowanyi2026",
+      "vod_time": "2026-11-30 00:42:08",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 132124,
+      "vod_name": "弱气MAX的大小姐、居然接受了铁腕未婚夫的赌约",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "ruoqiMAXdedaxiaojiejuranjieshouliaotiewanweihunfudeduyue",
+      "vod_time": "2026-11-30 00:42:07",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 132179,
+      "vod_name": "战车椅子",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "zhancheyizi",
+      "vod_time": "2026-11-30 00:42:06",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 132125,
+      "vod_name": "魔法姐妹露露与莉莉2",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "mofajiemeiluluyulili2",
+      "vod_time": "2026-11-30 00:42:05",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 134012,
+      "vod_name": "尤金尼亚之谜",
+      "type_id": 16,
+      "type_name": "日剧",
+      "vod_en": "youjinniyazhimi",
+      "vod_time": "2026-11-30 00:42:04",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 132431,
+      "vod_name": "百日谎言",
+      "type_id": 15,
+      "type_name": "韩剧",
+      "vod_en": "bairihuangyan",
+      "vod_time": "2026-11-30 00:42:03",
+      "vod_remarks": "更新第16集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 134456,
+      "vod_name": "文武",
+      "type_id": 15,
+      "type_name": "韩剧",
+      "vod_en": "wenwu",
+      "vod_time": "2026-11-30 00:42:02",
+      "vod_remarks": "更新第06集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 132127,
+      "vod_name": "一觉醒来坐拥神装和飞船，我决定以买一套独门独户的房子为目标作为佣兵自由地活下去",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "yijuexinglaizuoyongshenzhuanghefeichuanwojuedingyimaiyitaodumenduhudefangziweimubiaozuoweiyongbingziyoudihuoxiaqu",
+      "vod_time": "2026-11-30 00:42:01",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 96267,
+      "vod_name": "拜托了冰箱",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "baituoliaobingxiang",
+      "vod_time": "2026-11-30 00:42:00",
+      "vod_remarks": "更新第99集",
+      "vod_play_from": "nnm3u8"
+    },
+    {
+      "vod_id": 84588,
+      "vod_name": "卧龙",
+      "type_id": 23,
+      "type_name": "海外剧",
+      "vod_en": "wolong",
+      "vod_time": "2026-11-30 00:41:59",
+      "vod_remarks": "更新第13集",
       "vod_play_from": "nnm3u8"
     },
     {
@@ -32,178 +202,8 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "wenchengchuanqi",
-      "vod_time": "2026-11-29 05:07:10",
-      "vod_remarks": "更新第24集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134363,
-      "vod_name": "声生不息·天涯共此时",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "shengshengbuxitianyagongcishi",
-      "vod_time": "2026-11-29 03:28:09",
-      "vod_remarks": "更新20261128加更版第2期",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 133166,
-      "vod_name": "真田十勇士：十忍之影",
-      "type_id": 16,
-      "type_name": "日剧",
-      "vod_en": "zhentianshiyongshishirenzhiying",
-      "vod_time": "2026-11-29 03:24:48",
-      "vod_remarks": "更新第06集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134741,
-      "vod_name": "反诈对决",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "fanzhaduijue",
-      "vod_time": "2026-11-29 03:24:38",
-      "vod_remarks": "更新第06集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134770,
-      "vod_name": "逝去的孩子",
-      "type_id": 71,
-      "type_name": "Netflix电影",
-      "vod_en": "shiqudehaizi",
-      "vod_time": "2026-11-29 03:24:12",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 133356,
-      "vod_name": "厨房谋杀案",
-      "type_id": 19,
-      "type_name": "泰剧",
-      "vod_en": "chufangmoushaan",
-      "vod_time": "2026-11-29 03:24:10",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134769,
-      "vod_name": "我家猫咪会破案第三季",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "wojiamaomihuipoandisanji",
-      "vod_time": "2026-11-29 02:20:15",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134768,
-      "vod_name": "无敌铁拳妈妈，强力护崽",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "wuditiequanmamaqianglihuzai",
-      "vod_time": "2026-11-29 02:20:04",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134767,
-      "vod_name": "梁总，你找错孩子妈妈了",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "liangzongnizhaocuohaizimamaliao",
-      "vod_time": "2026-11-29 02:19:54",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134766,
-      "vod_name": "纵入危情",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "zongruweiqing",
-      "vod_time": "2026-11-29 02:19:38",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134765,
-      "vod_name": "老公非要AA制婚姻",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "laogongfeiyaoAAzhihunyin",
-      "vod_time": "2026-11-29 02:19:30",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134260,
-      "vod_name": "我和妈妈的长征",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wohemamadechangzheng",
-      "vod_time": "2026-11-29 01:10:29",
-      "vod_remarks": "更新第32集",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 77044,
-      "vod_name": "金牌调解",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "jinpaidiaojie",
-      "vod_time": "2026-11-29 01:10:19",
-      "vod_remarks": "更新20261128",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134764,
-      "vod_name": "卡西莫多：巴黎灵魂",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "kaximoduobalilinghun",
-      "vod_time": "2026-11-29 00:37:24",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134763,
-      "vod_name": "圣诞节的最后一天",
-      "type_id": 10,
-      "type_name": "恐怖片",
-      "vod_en": "shengdanjiedezuihouyitian",
-      "vod_time": "2026-11-29 00:37:13",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 76804,
-      "vod_name": "京城美食地图",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "jingchengmeishiditu",
-      "vod_time": "2026-11-29 00:37:10",
-      "vod_remarks": "更新200251122",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 134455,
-      "vod_name": "奔跑吧·大湾区篇",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "benpaobadawanqupian",
-      "vod_time": "2026-11-29 00:37:09",
-      "vod_remarks": "更新20261128",
-      "vod_play_from": "nnm3u8"
-    },
-    {
-      "vod_id": 132063,
-      "vod_name": "转生了的大圣女，拼死隐瞒自己身为圣女",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "zhuanshengliaodedashengnvpinsiyinmanzijishenweishengnv",
-      "vod_time": "2026-11-29 00:37:03",
-      "vod_remarks": "更新第10集",
+      "vod_time": "2026-11-29 23:35:13",
+      "vod_remarks": "更新第26集",
       "vod_play_from": "nnm3u8"
     }
   ],
