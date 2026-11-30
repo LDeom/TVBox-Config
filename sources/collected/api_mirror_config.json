@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-11-29T10:43:30.142429+00:00",
+  "generated_at": "2026-11-30T11:57:31.475741+00:00",
   "sites": [
     {
       "key": "百度",
@@ -24,7 +24,7 @@
       "key": "非凡",
       "name": "非凡┃采集",
       "type": 0,
-      "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -403,6 +403,24 @@
       "name": "clun - 速播 采集 [99bb76a7]",
       "type": 0,
       "api": "https://subocaiji.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clun - 艾旦 采集 [5a4d3c4b]",
+      "name": "clun - 艾旦 采集 [5a4d3c4b]",
+      "type": 0,
+      "api": "https://www.lovedan.net/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clun - 创享 采集 [46f00a4e]",
+      "name": "clun - 创享 采集 [46f00a4e]",
+      "type": 0,
+      "api": "https://ys.cxkjg.cn/api/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -858,6 +876,15 @@
       "filterable": 1
     },
     {
+      "key": "clu  - 创享   采集",
+      "name": "clu  - 创享   采集",
+      "type": 0,
+      "api": "https://ys.cxkjg.cn/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "clu  - 新浪   采集",
       "name": "clu  - 新浪   采集",
       "type": 0,
@@ -871,6 +898,15 @@
       "name": "clu  - 无尽   采集",
       "type": 0,
       "api": "https://api.wujinapi.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 艾旦   采集",
+      "name": "clu  - 艾旦   采集",
+      "type": 0,
+      "api": "https://www.lovedan.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1243,7 +1279,7 @@
     ],
     "非凡": [
       "http://cj.ffzyapi.com/api.php/provide/vod",
-      "http://ffzy.tv/api.php/provide/vod/"
+      "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [
       "https://bfzyapi.com/api.php/provide/vod/?ac=list"

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T10:43:30.010574+00:00",
+  "generated_at": "2026-11-30T11:57:31.298220+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 48,
-  "failed_config_count": 28,
-  "tested_vod_api_count": 102,
-  "valid_vod_api_count": 65,
+  "valid_config_count": 44,
+  "failed_config_count": 32,
+  "tested_vod_api_count": 96,
+  "valid_vod_api_count": 67,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -41,8 +41,8 @@
     {
       "group": "饭太硬",
       "url": "http://www.饭太硬.art/tv",
-      "status": "配置读取失败",
-      "detail": "HTTP 404"
+      "status": "配置有效",
+      "site_count": 0
     },
     {
       "group": "饭太硬",
@@ -89,8 +89,8 @@
     {
       "group": "肥猫",
       "url": "http://肥猫.net/tv",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='xn--z7x900a.net', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "肥猫",
@@ -101,20 +101,20 @@
     {
       "group": "肥猫",
       "url": "http://肥猫.net",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='xn--z7x900a.net', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "肥猫",
       "url": "http://hello.肥猫.net",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='hello.xn--z7x900a.net', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "肥猫",
       "url": "http://hello.肥猫.net/tv",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='hello.xn--z7x900a.net', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "肥猫",
@@ -228,13 +228,13 @@
       "group": "潇洒",
       "url": "https://9877.kstore.space/one.json",
       "status": "配置读取失败",
-      "detail": "HTTP 502"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "潇洒",
       "url": "https://9877.kstore.space/ONE/one.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
+      "detail": "HTTP 502"
     },
     {
       "group": "嗨哥魔改",
@@ -329,8 +329,8 @@
     {
       "group": "夏夏影视",
       "url": "https://11405.kstore.space/xiaye/qk4k.json",
-      "status": "配置有效",
-      "site_count": 6
+      "status": "配置读取失败",
+      "detail": "HTTP 401"
     },
     {
       "group": "凯弟3线",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7ece3dd28440>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x71e6a5b17e90>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -978,7 +978,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 682604040792 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 52475153522 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
       "valid": false
     },
     {
@@ -1070,10 +1070,10 @@
       "api": "https://ys.cxkjg.cn/api/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "JSON 无影视数据",
+      "status": "有效影视 JSON",
       "http": 200,
-      "detail": "列表项目数≥0; 字段=无",
-      "valid": false
+      "detail": "列表项目数≥20; 字段=name,vod_id,vod_name,vod_pic",
+      "valid": true
     },
     {
       "name": "非凡 | 采集",
@@ -1176,8 +1176,10 @@
       "api": "https://www.lovedan.net/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "四圈 | 采集",
@@ -1195,65 +1197,6 @@
       "group": "clun",
       "status": "请求失败",
       "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='mtzy.me', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))",
-      "valid": false
-    },
-    {
-      "name": "移动｜星源",
-      "api": "https://xy.183933.xyz/php/pt.php/provide/vod/",
-      "type": "1",
-      "group": "夏夏影视",
-      "status": "JSON 无影视数据",
-      "http": 200,
-      "detail": "列表项目数≥0; 字段=无",
-      "valid": false
-    },
-    {
-      "name": "酷我｜音乐",
-      "api": "https://xy.183933.xyz/php/kuwo.php/provide/vod",
-      "type": "1",
-      "group": "夏夏影视",
-      "status": "JSON 无影视数据",
-      "http": 200,
-      "detail": "列表项目数≥0; 字段=name",
-      "valid": false
-    },
-    {
-      "name": "咪咕｜音乐",
-      "api": "https://xy.183933.xyz/php/miguyy.php/provide/vod",
-      "type": "1",
-      "group": "夏夏影视",
-      "status": "JSON 无影视数据",
-      "http": 200,
-      "detail": "列表项目数≥0; 字段=name",
-      "valid": false
-    },
-    {
-      "name": "A站｜星源",
-      "api": "https://xy.183933.xyz/php/acfun.php/provide/vod",
-      "type": "1",
-      "group": "夏夏影视",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='xy.183933.xyz', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
-    },
-    {
-      "name": "小咕｜星源",
-      "api": "https://xy.183933.xyz/php/咪咕.php",
-      "type": "1",
-      "group": "夏夏影视",
-      "status": "JSON 无影视数据",
-      "http": 200,
-      "detail": "列表项目数≥0; 字段=无",
-      "valid": false
-    },
-    {
-      "name": "小乐｜星源",
-      "api": "https://xy.183933.xyz/php/ls.php/vod",
-      "type": "1",
-      "group": "夏夏影视",
-      "status": "JSON 无影视数据",
-      "http": 200,
-      "detail": "列表项目数≥0; 字段=无",
       "valid": false
     },
     {
@@ -1329,7 +1272,7 @@
       "group": "哈吉米",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 576834835305 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 795117330774 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {

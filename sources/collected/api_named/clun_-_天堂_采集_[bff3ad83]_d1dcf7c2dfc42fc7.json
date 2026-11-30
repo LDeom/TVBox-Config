@@ -2,168 +2,48 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 4268,
+  "pagecount": 4269,
   "limit": "20",
-  "total": 85352,
+  "total": 85362,
   "list": [
+    {
+      "vod_id": 85534,
+      "vod_name": "多喜一家人",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "duoxiyijiaren",
+      "vod_time": "2026-11-30 19:23:17",
+      "vod_remarks": "更新至第22集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 85623,
+      "vod_name": "妈祖在人间",
+      "type_id": 21,
+      "type_name": "台湾剧",
+      "vod_en": "mazuzairenjian",
+      "vod_time": "2026-11-30 19:23:05",
+      "vod_remarks": "更新至第07集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 9090,
+      "vod_name": "吞噬星空",
+      "type_id": 29,
+      "type_name": "国产动漫",
+      "vod_en": "tunshixingkong",
+      "vod_time": "2026-11-30 18:58:54",
+      "vod_remarks": "更新至第252集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
     {
       "vod_id": 85697,
       "vod_name": "古乐风华录",
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "gulefenghualu",
-      "vod_time": "2026-11-29 18:06:39",
-      "vod_remarks": "更新至第03集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 25022,
-      "vod_name": "男生女生向前冲",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "nanshengnvshengxiangqianchong",
-      "vod_time": "2026-11-29 17:48:04",
-      "vod_remarks": "更新至20261129期",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 8711,
-      "vod_name": "惊人的星期六",
-      "type_id": 27,
-      "type_name": "日韩综艺",
-      "vod_en": "jingrendexingqiliu",
-      "vod_time": "2026-11-29 17:47:38",
-      "vod_remarks": "更新至20261128期",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 9325,
-      "vod_name": "武神主宰",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "wushenzhuzai",
-      "vod_time": "2026-11-29 17:39:42",
-      "vod_remarks": "更新至第713集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 85696,
-      "vod_name": "误杀瞒天记2",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "wushamantianji2",
-      "vod_time": "2026-11-29 17:33:49",
-      "vod_remarks": "HD中字",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 84626,
-      "vod_name": "青之芦苇第二季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "qingzhiluweidierji",
-      "vod_time": "2026-11-29 17:28:01",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 80941,
-      "vod_name": "钻石王牌第四季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "zuanshiwangpaidisiji",
-      "vod_time": "2026-11-29 17:22:50",
-      "vod_remarks": "更新至第21集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 81059,
-      "vod_name": "夜樱家的大作战第2季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "yeyingjiadedazuozhandi2ji",
-      "vod_time": "2026-11-29 17:16:13",
-      "vod_remarks": "更新至第20集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 84627,
-      "vod_name": "青之箱第二季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "qingzhixiangdierji",
-      "vod_time": "2026-11-29 17:15:17",
-      "vod_remarks": "更新至第08集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 85611,
-      "vod_name": "岁岁沉香",
-      "type_id": 21,
-      "type_name": "台湾剧",
-      "vod_en": "suisuichenxiang",
-      "vod_time": "2026-11-29 14:33:00",
-      "vod_remarks": "更新至第05集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 85578,
-      "vod_name": "无声的回响",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wushengdehuixiang",
-      "vod_time": "2026-11-29 14:32:06",
-      "vod_remarks": "已完结",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 84695,
-      "vod_name": "重生的钿女",
-      "type_id": 22,
-      "type_name": "日本剧",
-      "vod_en": "zhongshengdediannv",
-      "vod_time": "2026-11-29 14:18:56",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 83537,
-      "vod_name": "角醒猎人欧米茄号角",
-      "type_id": 22,
-      "type_name": "日本剧",
-      "vod_en": "jiaoxinglierenoumiqiehaojiao",
-      "vod_time": "2026-11-29 14:18:53",
-      "vod_remarks": "更新至第18集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 84625,
-      "vod_name": "TTFC补完系列 角醒猎人 欧米茄号角 猎人们的默秘录 with卡邦",
-      "type_id": 22,
-      "type_name": "日本剧",
-      "vod_en": "TTFCbuwanxiliejiaoxinglierenoumiqiehaojiaolierenmendemomiluwithkabang",
-      "vod_time": "2026-11-29 14:18:50",
-      "vod_remarks": "更新至第18集",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 12155,
-      "vod_name": "综艺新时代",
-      "type_id": 26,
-      "type_name": "港台综艺",
-      "vod_en": "zongyixinshidai",
-      "vod_time": "2026-11-29 14:17:22",
-      "vod_remarks": "更新至20261127期",
-      "vod_play_from": "dytt,dyttm3u8"
-    },
-    {
-      "vod_id": 85584,
-      "vod_name": "两京十五日",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "liangjingshiwuri",
-      "vod_time": "2026-11-29 14:12:18",
-      "vod_remarks": "已完结",
+      "vod_time": "2026-11-30 18:40:32",
+      "vod_remarks": "更新至第06集",
       "vod_play_from": "dytt,dyttm3u8"
     },
     {
@@ -172,8 +52,18 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "baijiajiangtan",
-      "vod_time": "2026-11-29 13:51:54",
-      "vod_remarks": "更新至20261129期",
+      "vod_time": "2026-11-30 18:17:35",
+      "vod_remarks": "更新至20261130期",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 85707,
+      "vod_name": "西北偏北",
+      "type_id": 10,
+      "type_name": "恐怖片",
+      "vod_en": "xibeipianbei",
+      "vod_time": "2026-11-30 18:17:31",
+      "vod_remarks": "HD中字",
       "vod_play_from": "dytt,dyttm3u8"
     },
     {
@@ -182,8 +72,108 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "disandiaojieshi",
-      "vod_time": "2026-11-29 13:46:04",
-      "vod_remarks": "更新至20261129期",
+      "vod_time": "2026-11-30 18:17:17",
+      "vod_remarks": "更新至20261130期",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 25022,
+      "vod_name": "男生女生向前冲",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "nanshengnvshengxiangqianchong",
+      "vod_time": "2026-11-30 18:16:54",
+      "vod_remarks": "更新至20261130期",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 84947,
+      "vod_name": "骤雨2026",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "zhouyu2026",
+      "vod_time": "2026-11-30 15:05:46",
+      "vod_remarks": "更新至第07集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 5983,
+      "vod_name": "小哥斯拉的逆袭",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "xiaogesiladenixi",
+      "vod_time": "2026-11-30 15:02:24",
+      "vod_remarks": "更新至第121集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 11219,
+      "vod_name": "无上神帝",
+      "type_id": 29,
+      "type_name": "国产动漫",
+      "vod_en": "wushangshendi",
+      "vod_time": "2026-11-30 15:01:20",
+      "vod_remarks": "更新至第662集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 85706,
+      "vod_name": "蜡笔小新2026",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "labixiaoxin2026",
+      "vod_time": "2026-11-30 14:37:28",
+      "vod_remarks": "更新至第1362集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 85382,
+      "vod_name": "尤金尼亚之谜",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "youjinniyazhimi",
+      "vod_time": "2026-11-30 14:30:52",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 85385,
+      "vod_name": "爱的烙印",
+      "type_id": 24,
+      "type_name": "泰国剧",
+      "vod_en": "aidelaoyin",
+      "vod_time": "2026-11-30 14:30:44",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 84174,
+      "vod_name": "卧龙2026",
+      "type_id": 23,
+      "type_name": "海外剧",
+      "vod_en": "wolong2026",
+      "vod_time": "2026-11-30 14:30:39",
+      "vod_remarks": "已完结",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 84637,
+      "vod_name": "致命厨房",
+      "type_id": 24,
+      "type_name": "泰国剧",
+      "vod_en": "zhimingchufang",
+      "vod_time": "2026-11-30 14:30:35",
+      "vod_remarks": "已完结",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 85705,
+      "vod_name": "有爱我们床上谈",
+      "type_id": 21,
+      "type_name": "台湾剧",
+      "vod_en": "youaiwomenchuangshangtan",
+      "vod_time": "2026-11-30 14:07:23",
+      "vod_remarks": "更新至第02集",
       "vod_play_from": "dytt,dyttm3u8"
     },
     {
@@ -192,8 +182,8 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "xianzaijiuchufadisiji",
-      "vod_time": "2026-11-29 13:45:42",
-      "vod_remarks": "更新至20261129期",
+      "vod_time": "2026-11-30 13:31:32",
+      "vod_remarks": "更新至20261130期",
       "vod_play_from": "dytt,dyttm3u8"
     },
     {
@@ -202,8 +192,18 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "zhuibo2026",
-      "vod_time": "2026-11-29 13:12:51",
-      "vod_remarks": "更新至第18集",
+      "vod_time": "2026-11-30 13:24:17",
+      "vod_remarks": "更新至第23集",
+      "vod_play_from": "dytt,dyttm3u8"
+    },
+    {
+      "vod_id": 85656,
+      "vod_name": "骨鉴卿心",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "gujianqingxin",
+      "vod_time": "2026-11-30 13:23:56",
+      "vod_remarks": "已完结",
       "vod_play_from": "dytt,dyttm3u8"
     }
   ],
