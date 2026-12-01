@@ -5,34 +5,6 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_NBA",
-      "type_name": "NBA"
-    },
-    {
-      "type_id": "league_巴西甲",
-      "type_name": "巴西甲"
-    },
-    {
-      "type_id": "league_巴拉甲",
-      "type_name": "巴拉甲"
-    },
-    {
-      "type_id": "league_NCAA",
-      "type_name": "NCAA"
-    },
-    {
-      "type_id": "league_世预美",
-      "type_name": "世预美"
-    },
-    {
-      "type_id": "league_哥斯乙",
-      "type_name": "哥斯乙"
-    },
-    {
-      "type_id": "league_委内超",
-      "type_name": "委内超"
-    },
-    {
       "type_id": "replay_all",
       "type_name": "📺 赛事回放"
     }
@@ -43,66 +15,6 @@
       "vod_name": "☁️官网jsnzkpg.com",
       "vod_pic": "https://jsnz.pages.dev/f/5ab7e916.gif",
       "vod_remarks": "置顶🔥"
-    },
-    {
-      "vod_id": "L458",
-      "vod_name": "NBA 凯尔特人 vs 马刺 - 中文解说54",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L26",
-      "vod_name": "NBA 凯尔特人 vs 马刺 - 直播26",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L241",
-      "vod_name": "NBA 凯尔特人 vs 马刺 - 原声37",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L30",
-      "vod_name": "NBA 太阳 vs 爵士 - 直播30",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L208",
-      "vod_name": "NBA 太阳 vs 爵士 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L461",
-      "vod_name": "NBA 掘金 vs 猛龙 - 中文解说57",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L32",
-      "vod_name": "NBA 掘金 vs 猛龙 - 直播32",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L227",
-      "vod_name": "NBA 掘金 vs 猛龙 - 原声23",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L457",
-      "vod_name": "NBA 湖人 vs 灰熊 - 中文解说53",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L23",
-      "vod_name": "NBA 湖人 vs 灰熊 - 直播23",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png",
-      "vod_remarks": "直播中"
     }
   ]
 }
