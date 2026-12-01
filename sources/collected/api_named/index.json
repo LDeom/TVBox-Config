@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:57:51.506775+00:00",
+  "generated_at": "2026-12-01T19:38:31.251089+00:00",
   "source_index": "sources/collected/api_index.json",
   "group_count": 171,
   "success_count": 141,
@@ -12,29 +12,42 @@
   },
   "results": [
     {
-      "id": "d57c16091030d7b5",
-      "key": "暴風",
-      "name": "暴風┃采集",
+      "id": "455ece81de5605d8",
+      "key": "百度",
+      "name": "百度┃采集",
       "status": "命名快照已更新",
-      "source_url": "https://bfzyapi.com/api.php/provide/vod",
-      "source_file": "sources/collected/api/8e529b20899aa1c4.json",
-      "saved_file": "sources/collected/api_named/暴風┃采集_d57c16091030d7b5.json",
+      "source_url": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/1a9ed2acc377051a.json",
+      "saved_file": "sources/collected/api_named/百度┃采集_455ece81de5605d8.json",
       "format": "有效影视 JSON",
-      "bytes": 19255,
-      "sha256": "cd5357983807f7734836be1a42934de758f22dacc9acdb70c9bdf53f955b31a1",
-      "mirror_count": 2
+      "bytes": 9467,
+      "sha256": "dcfb113be2239c0bc2020b2bfbe6e8831781eb07228bd870a2520e29ce16e80f",
+      "mirror_count": 1
     },
     {
       "id": "65d8248237a24b83",
       "key": "索尼",
       "name": "索尼┃采集",
       "status": "命名快照已更新",
-      "source_url": "https://suoniapi.com/api.php/provide/vod",
-      "source_file": "sources/collected/api/3c340030770c0794.json",
-      "saved_file": "sources/collected/api_named/索尼┃采集_65d8248237a24b83.json",
+      "source_url": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+      "source_file": "sources/collected/api/5ae21dcb4b5630fa.xml",
+      "saved_file": "sources/collected/api_named/索尼┃采集_65d8248237a24b83.xml",
+      "format": "有效影视 XML",
+      "bytes": 5819,
+      "sha256": "3fb18e77b2f20d44daf2346327d333f90f9a16c4acb6e78e5dc918445d18695c",
+      "mirror_count": 2
+    },
+    {
+      "id": "d57c16091030d7b5",
+      "key": "暴風",
+      "name": "暴風┃采集",
+      "status": "命名快照已更新",
+      "source_url": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/3244395857987950.json",
+      "saved_file": "sources/collected/api_named/暴風┃采集_d57c16091030d7b5.json",
       "format": "有效影视 JSON",
-      "bytes": 10522,
-      "sha256": "799dc2dae33fbd06d17023ba5fd772b7c0b7e4a81bba929120e812ac34fd944a",
+      "bytes": 18603,
+      "sha256": "440130a25214c06e82fc5ed82690b559bac55a0b0a487a7fd6d9f3baa7e5313f",
       "mirror_count": 2
     },
     {
@@ -48,19 +61,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "455ece81de5605d8",
-      "key": "百度",
-      "name": "百度┃采集",
-      "status": "命名快照已更新",
-      "source_url": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/1a9ed2acc377051a.json",
-      "saved_file": "sources/collected/api_named/百度┃采集_455ece81de5605d8.json",
-      "format": "有效影视 JSON",
-      "bytes": 9253,
-      "sha256": "d6919f6f9cf16a7e10ef0a6868273e8bb149aa584d75666a49a2552736b2d038",
-      "mirror_count": 1
-    },
-    {
       "id": "d32ccfaa052bfb19",
       "key": "非凡",
       "name": "非凡",
@@ -69,48 +69,22 @@
       "source_file": "sources/collected/api/ae181e1d20cffae0.json",
       "saved_file": "sources/collected/api_named/非凡_d32ccfaa052bfb19.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
       "mirror_count": 3
     },
     {
       "id": "14ed0de6a1dc8f22",
       "key": "量子",
-      "name": "量子",
+      "name": "量子┃采集",
       "status": "命名快照已更新",
-      "source_url": "https://cj.lziapi.com/api.php/provide/vod",
-      "source_file": "sources/collected/api/c95160479ba0bb3b.json",
-      "saved_file": "sources/collected/api_named/量子_14ed0de6a1dc8f22.json",
+      "source_url": "https://cj.lziapi.com/api.php/provide/vod/",
+      "source_file": "sources/collected/api/6c7ff7fdb0835759.json",
+      "saved_file": "sources/collected/api_named/量子┃采集_14ed0de6a1dc8f22.json",
       "format": "有效影视 JSON",
-      "bytes": 19133,
-      "sha256": "d42642b33659b86406a96ab7c2e5478983422b7571a09e9dca56393f0d11668f",
+      "bytes": 17167,
+      "sha256": "00fc5282392af0a0ace36679db99c24eaaa39f5e52e9d82bb01f320f501870cd",
       "mirror_count": 3
-    },
-    {
-      "id": "f5848f677ae07eaf",
-      "key": "155zy.com",
-      "name": "♥155(直连)",
-      "status": "命名快照已更新",
-      "source_url": "https://155api.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/a7480ea9021ab5cc.json",
-      "saved_file": "sources/collected/api_named/♥155(直连)_f5848f677ae07eaf.json",
-      "format": "有效影视 JSON",
-      "bytes": 17277,
-      "sha256": "cdeee4f0167797e8a843f68527939b94826bcd2f4ac1e2640794bd3956bf8320",
-      "mirror_count": 1
-    },
-    {
-      "id": "4236eb1e86c75fb7",
-      "key": "jkunzy.com",
-      "name": "💕jkun(直连)",
-      "status": "命名快照已更新",
-      "source_url": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/406fb9b122177d41.json",
-      "saved_file": "sources/collected/api_named/💕jkun(直连)_4236eb1e86c75fb7.json",
-      "format": "有效影视 JSON",
-      "bytes": 8174,
-      "sha256": "f9fc3afc6e89492858caa667e6897ed23cab4d11a9a07ee53837b3264cfff46e",
-      "mirror_count": 1
     },
     {
       "id": "7d2ec9de9920372e",
@@ -123,6 +97,32 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
+      "id": "f5848f677ae07eaf",
+      "key": "155zy.com",
+      "name": "♥155(直连)",
+      "status": "命名快照已更新",
+      "source_url": "https://155api.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/a7480ea9021ab5cc.json",
+      "saved_file": "sources/collected/api_named/♥155(直连)_f5848f677ae07eaf.json",
+      "format": "有效影视 JSON",
+      "bytes": 16385,
+      "sha256": "50516cb76a34b18dd73167c7d9845445e8a9ada434e9f5f7811d2d445a544214",
+      "mirror_count": 1
+    },
+    {
+      "id": "4236eb1e86c75fb7",
+      "key": "jkunzy.com",
+      "name": "💕jkun(直连)",
+      "status": "命名快照已更新",
+      "source_url": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/406fb9b122177d41.json",
+      "saved_file": "sources/collected/api_named/💕jkun(直连)_4236eb1e86c75fb7.json",
+      "format": "有效影视 JSON",
+      "bytes": 8092,
+      "sha256": "982b7ae8431fdc47e25f6d1f2db862e7da44713824a8feab4e463a9a854d24a0",
+      "mirror_count": 1
+    },
+    {
       "id": "15760a7439b6452c",
       "key": "haiwaikan",
       "name": "海外看┃采集",
@@ -133,19 +133,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "9de0ce7a8c5d20b1",
-      "key": "didizy.com",
-      "name": "♥滴滴(直连)",
-      "status": "命名快照已更新",
-      "source_url": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/0d469d73be1222d1.json",
-      "saved_file": "sources/collected/api_named/♥滴滴(直连)_9de0ce7a8c5d20b1.json",
-      "format": "有效影视 JSON",
-      "bytes": 11191,
-      "sha256": "7ec985bebdb82c98ce08a7d51225effe1aea2cabb580c70547dba747394a4722",
-      "mirror_count": 1
-    },
-    {
       "id": "0833fe9890871fd9",
       "key": "vnzyz.com",
       "name": "💕越南(直连)",
@@ -154,8 +141,21 @@
       "source_file": "sources/collected/api/23c265f3d979433b.json",
       "saved_file": "sources/collected/api_named/💕越南(直连)_0833fe9890871fd9.json",
       "format": "有效影视 JSON",
-      "bytes": 8554,
-      "sha256": "be24070ca098a08548d6b8640e743db4bd8eafa45786682d46307ca958219093",
+      "bytes": 8523,
+      "sha256": "75fb7a3db522c49658f90ce8fee95ff0146fe9bd56783778bdb9c1bec3e19fa2",
+      "mirror_count": 1
+    },
+    {
+      "id": "56cff54e05153963",
+      "key": "laosebizy.com",
+      "name": "💕老色逼(直连)",
+      "status": "命名快照已更新",
+      "source_url": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/4764beb34b75d29e.json",
+      "saved_file": "sources/collected/api_named/💕老色逼(直连)_56cff54e05153963.json",
+      "format": "有效影视 JSON",
+      "bytes": 6143,
+      "sha256": "d1fb0287634ced8226efd6a12261cd3d3e267e93d8ea0a38e00fbf5a9a3b75c4",
       "mirror_count": 1
     },
     {
@@ -167,8 +167,21 @@
       "source_file": "sources/collected/api/40a4bbbd03e94fe7.json",
       "saved_file": "sources/collected/api_named/♥森林(直连)_3c6e155c1a763ad8.json",
       "format": "有效影视 JSON",
-      "bytes": 18095,
-      "sha256": "61756663f5268b61df1246f5f751ab02194c6a14c1bfb1e6bc5475a84a0b3ef6",
+      "bytes": 18455,
+      "sha256": "c8b836b133fc82fbf54158da3aeae5f2715d6437ae2708be4b40f720110e47f5",
+      "mirror_count": 1
+    },
+    {
+      "id": "9de0ce7a8c5d20b1",
+      "key": "didizy.com",
+      "name": "♥滴滴(直连)",
+      "status": "命名快照已更新",
+      "source_url": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/0d469d73be1222d1.json",
+      "saved_file": "sources/collected/api_named/♥滴滴(直连)_9de0ce7a8c5d20b1.json",
+      "format": "有效影视 JSON",
+      "bytes": 11745,
+      "sha256": "ccbd664a9d724a17f95f42d157df7ece77e9a841768ba3a20b2013f8dfeb8817",
       "mirror_count": 1
     },
     {
@@ -185,19 +198,6 @@
       "mirror_count": 1
     },
     {
-      "id": "56cff54e05153963",
-      "key": "laosebizy.com",
-      "name": "💕老色逼(直连)",
-      "status": "命名快照已更新",
-      "source_url": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/4764beb34b75d29e.json",
-      "saved_file": "sources/collected/api_named/💕老色逼(直连)_56cff54e05153963.json",
-      "format": "有效影视 JSON",
-      "bytes": 6423,
-      "sha256": "ea238d8bd369a72acf965fa3552cbd570f0d29ff683f47dc1b7ce5ee5db2e99f",
-      "mirror_count": 1
-    },
-    {
       "id": "a8148db8942a4ecf",
       "key": "semaozy.com",
       "name": "色猫(FQ)",
@@ -208,6 +208,19 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
+      "id": "75e25c72f73fc7b3",
+      "key": "lebozy.com",
+      "name": "💕乐播(直连)",
+      "status": "命名快照已更新",
+      "source_url": "https://lbapi9.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/386298fce90d0b62.json",
+      "saved_file": "sources/collected/api_named/💕乐播(直连)_75e25c72f73fc7b3.json",
+      "format": "有效影视 JSON",
+      "bytes": 15851,
+      "sha256": "1d63c88a0910da46d1d2b6bce3a8174decd769c6d80155bcc8ce63e769acd64c",
+      "mirror_count": 1
+    },
+    {
       "id": "cd2f6691b3d79b7e",
       "key": "ffzy.tv",
       "name": "非凡2",
@@ -216,8 +229,8 @@
       "source_file": "sources/collected/api/78e57fae99009914.json",
       "saved_file": "sources/collected/api_named/非凡2_cd2f6691b3d79b7e.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
       "mirror_count": 1
     },
     {
@@ -229,8 +242,8 @@
       "source_file": "sources/collected/api/24b412899ce34262.xml",
       "saved_file": "sources/collected/api_named/玉兔资源_00bf58d123bc5196.xml",
       "format": "有效影视 XML",
-      "bytes": 3382,
-      "sha256": "f824f1ce471228936fad7ccf86a8dd0f9f8db4325d270151141e4728b7d87989",
+      "bytes": 3283,
+      "sha256": "dc96ac7a03d93ef249fd9fde3020e7e3bc0421e3511489337383a9235cf69373",
       "mirror_count": 1
     },
     {
@@ -242,21 +255,8 @@
       "source_file": "sources/collected/api/3778e6011f9bad27.json",
       "saved_file": "sources/collected/api_named/★废柴(直连)_f69aae03eeae7e39.json",
       "format": "有效影视 JSON",
-      "bytes": 16100,
-      "sha256": "da5ff62c9c90a9f368bad90baf4946d16d8cb6ff187ff553ae00bbfd409e61b5",
-      "mirror_count": 1
-    },
-    {
-      "id": "75e25c72f73fc7b3",
-      "key": "lebozy.com",
-      "name": "💕乐播(直连)",
-      "status": "命名快照已更新",
-      "source_url": "https://lbapi9.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/386298fce90d0b62.json",
-      "saved_file": "sources/collected/api_named/💕乐播(直连)_75e25c72f73fc7b3.json",
-      "format": "有效影视 JSON",
-      "bytes": 16118,
-      "sha256": "69808cae80f60e770ed086fc6da9777aee57617f34fbf3ac01363a6000d40185",
+      "bytes": 16045,
+      "sha256": "3162033922350b733255e350e5b5e00ff476018a3948e61e2412dd7fb569611c",
       "mirror_count": 1
     },
     {
@@ -270,19 +270,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "bd5d362732dbc7ab",
-      "key": "jingpinx.com",
-      "name": "★精品下(直连)",
-      "status": "命名快照已更新",
-      "source_url": "http://www.jingpinx.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/d973ae8d870e4ab3.json",
-      "saved_file": "sources/collected/api_named/★精品下(直连)_bd5d362732dbc7ab.json",
-      "format": "有效影视 JSON",
-      "bytes": 8310,
-      "sha256": "5651e61210e3a0b5b53d9446d01d9c427edca7dd1f6d28fb3a1b7c75fd4ffa8e",
-      "mirror_count": 1
-    },
-    {
       "id": "a21b6257d1cca307",
       "key": "91md.me",
       "name": "成人07",
@@ -291,8 +278,8 @@
       "source_file": "sources/collected/api/ca399780b2590f4e.json",
       "saved_file": "sources/collected/api_named/成人07_a21b6257d1cca307.json",
       "format": "有效影视 JSON",
-      "bytes": 11805,
-      "sha256": "3ddf6adf71f858510df80b95ea3c33a4b534eb31900af637a7be0abc130541e5",
+      "bytes": 12107,
+      "sha256": "a1fe1c118b7989a8100d0d1ffb7dfd9ecd8b5c4af3735b8ac4b11ee08e441a73",
       "mirror_count": 1
     },
     {
@@ -304,8 +291,8 @@
       "source_file": "sources/collected/api/c495f21504548cca.json",
       "saved_file": "sources/collected/api_named/成人06_9fe62aaebe0f3dcb.json",
       "format": "有效影视 JSON",
-      "bytes": 16537,
-      "sha256": "f532576efc4f08df9128edb7706d58ca616b31e050d7b31151ce08b661574429",
+      "bytes": 16613,
+      "sha256": "98bc4165b08623e671e6d804ab56577f9de5861458d8bd2f664ba053b9b95e2c",
       "mirror_count": 1
     },
     {
@@ -317,9 +304,61 @@
       "source_file": "sources/collected/api/b654424a40df0f22.json",
       "saved_file": "sources/collected/api_named/辣椒(FQ)_0188ccdc742089e3.json",
       "format": "有效影视 JSON",
-      "bytes": 16537,
-      "sha256": "f532576efc4f08df9128edb7706d58ca616b31e050d7b31151ce08b661574429",
+      "bytes": 16613,
+      "sha256": "98bc4165b08623e671e6d804ab56577f9de5861458d8bd2f664ba053b9b95e2c",
       "mirror_count": 1
+    },
+    {
+      "id": "bd5d362732dbc7ab",
+      "key": "jingpinx.com",
+      "name": "★精品下(直连)",
+      "status": "命名快照已更新",
+      "source_url": "http://www.jingpinx.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/d973ae8d870e4ab3.json",
+      "saved_file": "sources/collected/api_named/★精品下(直连)_bd5d362732dbc7ab.json",
+      "format": "有效影视 JSON",
+      "bytes": 8398,
+      "sha256": "a4fe64dee99e1ef88219dc9df402c5c320f444d97b58fcfcc941004aff6306a5",
+      "mirror_count": 1
+    },
+    {
+      "id": "9e661c1f688547cf",
+      "key": "api.11bat.com",
+      "name": "成人15",
+      "status": "命名快照已更新",
+      "source_url": "http://api.11bat.com/api.php/provide/vod/at/xml",
+      "source_file": "sources/collected/api/8dbdff81d109efe8.xml",
+      "saved_file": "sources/collected/api_named/成人15_9e661c1f688547cf.xml",
+      "format": "有效影视 XML",
+      "bytes": 5506,
+      "sha256": "d90dbcc03213167fcd95a697c83494486e00aa9d27d317b0f1d8924ed38c996a",
+      "mirror_count": 1
+    },
+    {
+      "id": "fd0d00eae68bb6b9",
+      "key": "dadiapi.com",
+      "name": "成人09",
+      "status": "命名快照已更新",
+      "source_url": "http://dadiapi.com/api.php",
+      "source_file": "sources/collected/api/b9046d9d0f1eaadd.xml",
+      "saved_file": "sources/collected/api_named/成人09_fd0d00eae68bb6b9.xml",
+      "format": "有效影视 XML",
+      "bytes": 5535,
+      "sha256": "6ea213707e5768ed522d46bab1d17ab2d0912104d82921986e91b596557d3ed0",
+      "mirror_count": 1
+    },
+    {
+      "id": "b6225ccaf1152ae0",
+      "key": "afasu.com",
+      "name": "成人25",
+      "status": "命名快照已更新",
+      "source_url": "http://www.afasu.com/api/xml.php",
+      "source_file": "sources/collected/api/14e6ae45581b8910.xml",
+      "saved_file": "sources/collected/api_named/成人25_b6225ccaf1152ae0.xml",
+      "format": "有效影视 XML",
+      "bytes": 5594,
+      "sha256": "90022868c87656ff5d4f97662597c081cc54c56193e9532281e851696c0c5b5a",
+      "mirror_count": 2
     },
     {
       "id": "621b9f147a4d6664",
@@ -332,32 +371,6 @@
       "format": "有效影视 XML",
       "bytes": 5801,
       "sha256": "e014e3f1eeda85ea32eb36538a002da8a1731cdd74c9d5043bf3478b64dc71d2",
-      "mirror_count": 1
-    },
-    {
-      "id": "fd0d00eae68bb6b9",
-      "key": "dadiapi.com",
-      "name": "成人09",
-      "status": "命名快照已更新",
-      "source_url": "http://dadiapi.com/api.php",
-      "source_file": "sources/collected/api/b9046d9d0f1eaadd.xml",
-      "saved_file": "sources/collected/api_named/成人09_fd0d00eae68bb6b9.xml",
-      "format": "有效影视 XML",
-      "bytes": 5507,
-      "sha256": "e291963f1de28c3dea1c4836ac2079d6b52242c7c2aa3e2c01ff94fd260959f7",
-      "mirror_count": 1
-    },
-    {
-      "id": "9e661c1f688547cf",
-      "key": "api.11bat.com",
-      "name": "成人15",
-      "status": "命名快照已更新",
-      "source_url": "http://api.11bat.com/api.php/provide/vod/at/xml",
-      "source_file": "sources/collected/api/8dbdff81d109efe8.xml",
-      "saved_file": "sources/collected/api_named/成人15_9e661c1f688547cf.xml",
-      "format": "有效影视 XML",
-      "bytes": 5487,
-      "sha256": "776e89948b2f7f3cb7389741b795401e54ed006d13dcb545ed9b50af5ae862cf",
       "mirror_count": 1
     },
     {
@@ -387,19 +400,6 @@
       "mirror_count": 1
     },
     {
-      "id": "b6225ccaf1152ae0",
-      "key": "afasu.com",
-      "name": "成人25",
-      "status": "命名快照已更新",
-      "source_url": "http://www.afasu.com/api/xml.php",
-      "source_file": "sources/collected/api/14e6ae45581b8910.xml",
-      "saved_file": "sources/collected/api_named/成人25_b6225ccaf1152ae0.xml",
-      "format": "有效影视 XML",
-      "bytes": 5594,
-      "sha256": "90022868c87656ff5d4f97662597c081cc54c56193e9532281e851696c0c5b5a",
-      "mirror_count": 2
-    },
-    {
       "id": "59a9096f1509d775",
       "key": "lbapi9.com",
       "name": "成人26",
@@ -408,19 +408,22 @@
       "source_file": "sources/collected/api/c1981e7620ca9b7e.json",
       "saved_file": "sources/collected/api_named/成人26_59a9096f1509d775.json",
       "format": "有效影视 JSON",
-      "bytes": 16118,
-      "sha256": "69808cae80f60e770ed086fc6da9777aee57617f34fbf3ac01363a6000d40185",
+      "bytes": 15851,
+      "sha256": "1d63c88a0910da46d1d2b6bce3a8174decd769c6d80155bcc8ce63e769acd64c",
       "mirror_count": 1
     },
     {
-      "id": "5cf8892dbe97b0ef",
-      "key": "api.maozyapi.com",
-      "name": "成人16",
-      "status": "没有可用快照",
-      "source_url": "",
-      "saved_file": "",
-      "mirror_count": 1,
-      "detail": "当前没有有效影视 JSON/XML 镜像"
+      "id": "19452b9d3610cab3",
+      "key": "bt4.cc",
+      "name": "★91麻豆②(直连)",
+      "status": "命名快照已更新",
+      "source_url": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
+      "source_file": "sources/collected/api/cc9fa4efbfd15e11.json",
+      "saved_file": "sources/collected/api_named/★91麻豆②(直连)_19452b9d3610cab3.json",
+      "format": "有效影视 JSON",
+      "bytes": 12107,
+      "sha256": "a1fe1c118b7989a8100d0d1ffb7dfd9ecd8b5c4af3735b8ac4b11ee08e441a73",
+      "mirror_count": 1
     },
     {
       "id": "0877b46e2b04d545",
@@ -436,17 +439,24 @@
       "mirror_count": 1
     },
     {
-      "id": "19452b9d3610cab3",
-      "key": "bt4.cc",
-      "name": "★91麻豆②(直连)",
-      "status": "命名快照已更新",
-      "source_url": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
-      "source_file": "sources/collected/api/cc9fa4efbfd15e11.json",
-      "saved_file": "sources/collected/api_named/★91麻豆②(直连)_19452b9d3610cab3.json",
-      "format": "有效影视 JSON",
-      "bytes": 11805,
-      "sha256": "3ddf6adf71f858510df80b95ea3c33a4b534eb31900af637a7be0abc130541e5",
-      "mirror_count": 1
+      "id": "5cf8892dbe97b0ef",
+      "key": "api.maozyapi.com",
+      "name": "成人16",
+      "status": "没有可用快照",
+      "source_url": "",
+      "saved_file": "",
+      "mirror_count": 1,
+      "detail": "当前没有有效影视 JSON/XML 镜像"
+    },
+    {
+      "id": "4172305356522028",
+      "key": "kkzy.me",
+      "name": "成人23",
+      "status": "没有可用快照",
+      "source_url": "",
+      "saved_file": "",
+      "mirror_count": 1,
+      "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
       "id": "7923035d46ad7f58",
@@ -480,8 +490,8 @@
       "source_file": "sources/collected/api/cc855a82f44a962d.json",
       "saved_file": "sources/collected/api_named/影视_•_电影天堂_79db5bcd651fa38e.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "40c5314e548205c28c4c00bba1c6f5111a64da12859fdd112556d99d683c3e39",
+      "bytes": 8746,
+      "sha256": "397328c82ce6c794296d3ecbf73322260341414a926bc00901e7ae1d8b909a37",
       "mirror_count": 1
     },
     {
@@ -493,19 +503,9 @@
       "source_file": "sources/collected/api/80e01e4f6eeaa2cc.json",
       "saved_file": "sources/collected/api_named/影视_•_天涯_f17eb19b4c09937f.json",
       "format": "有效影视 JSON",
-      "bytes": 8306,
-      "sha256": "ce6bdf4fa950b5ef479b3ecede9dea4aced471a00fe00a28b25cfebe9ac1f297",
+      "bytes": 8317,
+      "sha256": "37b7de10f626732817cf661b70d3e706b663c10cd1f74a750267574d9505d155",
       "mirror_count": 1
-    },
-    {
-      "id": "4172305356522028",
-      "key": "kkzy.me",
-      "name": "成人23",
-      "status": "没有可用快照",
-      "source_url": "",
-      "saved_file": "",
-      "mirror_count": 1,
-      "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
       "id": "e705bd0acfc950cf",
@@ -516,8 +516,8 @@
       "source_file": "sources/collected/api/fd8c4ba8b0d266b4.json",
       "saved_file": "sources/collected/api_named/成人24_e705bd0acfc950cf.json",
       "format": "有效影视 JSON",
-      "bytes": 16458,
-      "sha256": "6104bf7a2108e3070f90ee62df4b8331299997aef4ceb82c2261ccddd638c06f",
+      "bytes": 16588,
+      "sha256": "4b97c12a71c83bd012d4fc4aa69346b3f9bb7d1a36d2421e9ff011d95bfb7b3c",
       "mirror_count": 1
     },
     {
@@ -545,19 +545,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "ed008dc9ec77c371",
-      "key": "U酷资源風",
-      "name": "影视 • 尤酷[直连]",
-      "status": "命名快照已更新",
-      "source_url": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/30b06f7f23ac936f.json",
-      "saved_file": "sources/collected/api_named/影视_•_尤酷[直连]_ed008dc9ec77c371.json",
-      "format": "有效影视 JSON",
-      "bytes": 8941,
-      "sha256": "1dbb647d9a40439edba79a594075a82c01ebd5de46e6adecebf8455d8cf4ab64",
-      "mirror_count": 1
-    },
-    {
       "id": "13d8e157599a9c5f",
       "key": "api.apilyzy.com",
       "name": "成人27",
@@ -578,19 +565,22 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
+      "id": "ed008dc9ec77c371",
+      "key": "U酷资源風",
+      "name": "影视 • 尤酷[直连]",
+      "status": "命名快照已更新",
+      "source_url": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/30b06f7f23ac936f.json",
+      "saved_file": "sources/collected/api_named/影视_•_尤酷[直连]_ed008dc9ec77c371.json",
+      "format": "有效影视 JSON",
+      "bytes": 8841,
+      "sha256": "1f9877a2bcf32d067e9da7033aef75d42b5dc2df38002411ea1febf6148369be",
+      "mirror_count": 1
+    },
+    {
       "id": "155c531dba4f32f7",
       "key": "789采集",
       "name": "789采集",
-      "status": "没有可用快照",
-      "source_url": "",
-      "saved_file": "",
-      "mirror_count": 1,
-      "detail": "当前没有有效影视 JSON/XML 镜像"
-    },
-    {
-      "id": "a40d9a3f6af04b69",
-      "key": "小绵阳采集",
-      "name": "影视 • 小绵阳",
       "status": "没有可用快照",
       "source_url": "",
       "saved_file": "",
@@ -606,9 +596,19 @@
       "source_file": "sources/collected/api/7224b3eed48abdde.json",
       "saved_file": "sources/collected/api_named/影视_•_建安_bb8e87af053a49d2.json",
       "format": "有效影视 JSON",
-      "bytes": 7576,
-      "sha256": "b4a2df5cab613e5e997e65604dc0ad0c8e2d8085d150c9ca3a75b21b9844682a",
+      "bytes": 7549,
+      "sha256": "186d719b7a665befa9926a2f6ad9e744674dfd625d7cbb7b505071f8f072b9d5",
       "mirror_count": 1
+    },
+    {
+      "id": "a40d9a3f6af04b69",
+      "key": "小绵阳采集",
+      "name": "影视 • 小绵阳",
+      "status": "没有可用快照",
+      "source_url": "",
+      "saved_file": "",
+      "mirror_count": 1,
+      "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
       "id": "561fc9352b507176",
@@ -619,8 +619,8 @@
       "source_file": "sources/collected/api/662ecff9666ccdd6.json",
       "saved_file": "sources/collected/api_named/影视_•_率率[直连]_561fc9352b507176.json",
       "format": "有效影视 JSON",
-      "bytes": 10481,
-      "sha256": "0b9897e503f1b2d5b20161b067de13099c30eebdd87caa77ede8045045909922",
+      "bytes": 9995,
+      "sha256": "a2e9411c20e524dfda5e8d560aa28643ea9e1466a275931f2918c4a2e05df286",
       "mirror_count": 1
     },
     {
@@ -632,8 +632,8 @@
       "source_file": "sources/collected/api/bff3ad83a840181b.json",
       "saved_file": "sources/collected/api_named/clun_-_天堂_采集_[bff3ad83]_d1dcf7c2dfc42fc7.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "40c5314e548205c28c4c00bba1c6f5111a64da12859fdd112556d99d683c3e39",
+      "bytes": 8746,
+      "sha256": "397328c82ce6c794296d3ecbf73322260341414a926bc00901e7ae1d8b909a37",
       "mirror_count": 1
     },
     {
@@ -645,9 +645,19 @@
       "source_file": "sources/collected/api/ca48d7404cb8a2f6.json",
       "saved_file": "sources/collected/api_named/clun_-_无尽_采集_[ca48d740]_a29d1c4d2adc8928.json",
       "format": "有效影视 JSON",
-      "bytes": 10627,
-      "sha256": "1c0fed1a23ffd5162c2c417e7c583fc8dcdbb783398d951b018f1276714afb9e",
+      "bytes": 10119,
+      "sha256": "c6677d0eed658dee94abd4de36ca6625ea639fd8d53daf3ead09a8987be991e6",
       "mirror_count": 1
+    },
+    {
+      "id": "e2a636fdf1da0b78",
+      "key": "卧龙资源",
+      "name": "影视 • 卧龙资源[直连]",
+      "status": "没有可用快照",
+      "source_url": "",
+      "saved_file": "",
+      "mirror_count": 1,
+      "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
       "id": "76c1c75670e9c294",
@@ -658,21 +668,8 @@
       "source_file": "sources/collected/api/3c404db1d163bbc6.json",
       "saved_file": "sources/collected/api_named/clun_-_新浪_采集_[3c404db1]_76c1c75670e9c294.json",
       "format": "有效影视 JSON",
-      "bytes": 10694,
-      "sha256": "a0cb52f6544a5fe97b621f58e710121517c53323216a8e4d5e5e143226c69a14",
-      "mirror_count": 1
-    },
-    {
-      "id": "3b44f4648c1db8bb",
-      "key": "clun - 优质 采集 [e0dc5388]",
-      "name": "clun - 优质 采集 [e0dc5388]",
-      "status": "命名快照已更新",
-      "source_url": "https://api.yyzy-tv.vip/inc/apijson.php?ac=list",
-      "source_file": "sources/collected/api/e0dc5388a67e236d.json",
-      "saved_file": "sources/collected/api_named/clun_-_优质_采集_[e0dc5388]_3b44f4648c1db8bb.json",
-      "format": "有效影视 JSON",
-      "bytes": 10316,
-      "sha256": "ebc40eb8e76d1cc21527b72a8b24c8b2e1f9b8e0199dff03aee9cd5ad723593d",
+      "bytes": 10838,
+      "sha256": "a7227715fc2c3895cbd81eea9d8d24473ec1dd031ee360bd472c9fea2c6bda58",
       "mirror_count": 1
     },
     {
@@ -684,8 +681,8 @@
       "source_file": "sources/collected/api/c928c73b71d3aca1.json",
       "saved_file": "sources/collected/api_named/clun_-_ikun_采集_[c928c73b]_5e41ccf1632d226b.json",
       "format": "有效影视 JSON",
-      "bytes": 10277,
-      "sha256": "d96b51654c8b48e28716790f8f62501ec47071b4b7d9693b2a7a3a8dd7ee5e71",
+      "bytes": 10513,
+      "sha256": "41571f457ae8d3721302183fdf0283891cea1ea6ea2ec7de8c89292ecd1024ff",
       "mirror_count": 1
     },
     {
@@ -703,14 +700,17 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "e2a636fdf1da0b78",
-      "key": "卧龙资源",
-      "name": "影视 • 卧龙资源[直连]",
-      "status": "没有可用快照",
-      "source_url": "",
-      "saved_file": "",
-      "mirror_count": 1,
-      "detail": "当前没有有效影视 JSON/XML 镜像"
+      "id": "3b44f4648c1db8bb",
+      "key": "clun - 优质 采集 [e0dc5388]",
+      "name": "clun - 优质 采集 [e0dc5388]",
+      "status": "命名快照已更新",
+      "source_url": "https://api.yyzy-tv.vip/inc/apijson.php?ac=list",
+      "source_file": "sources/collected/api/e0dc5388a67e236d.json",
+      "saved_file": "sources/collected/api_named/clun_-_优质_采集_[e0dc5388]_3b44f4648c1db8bb.json",
+      "format": "有效影视 JSON",
+      "bytes": 10616,
+      "sha256": "ecfdd4026221c6f82ab4c013c4f1f6f2a2c9ac0828c2469db891a1462db370bc",
+      "mirror_count": 1
     },
     {
       "id": "26d3ad74bbd0c42e",
@@ -721,21 +721,8 @@
       "source_file": "sources/collected/api/99bb76a7665cdefd.json",
       "saved_file": "sources/collected/api_named/clun_-_速播_采集_[99bb76a7]_26d3ad74bbd0c42e.json",
       "format": "有效影视 JSON",
-      "bytes": 9866,
-      "sha256": "2736cadb6a7932318cfa25c582bea566c2eeb7175ae1ba5fa9e7defebfb16157",
-      "mirror_count": 1
-    },
-    {
-      "id": "75ab62d45f62f495",
-      "key": "clun - 非凡 采集 [3a5651c0]",
-      "name": "clun - 非凡 采集 [3a5651c0]",
-      "status": "命名快照已更新",
-      "source_url": "https://cj.ffzyapi.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/3a5651c01644757c.json",
-      "saved_file": "sources/collected/api_named/clun_-_非凡_采集_[3a5651c0]_75ab62d45f62f495.json",
-      "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 10002,
+      "sha256": "064a68a1f2788761cb77d5ed775aa2c2ab20573901bd84f17257bc2017d2beb3",
       "mirror_count": 1
     },
     {
@@ -747,21 +734,8 @@
       "source_file": "sources/collected/api/78b9301852fabc01.json",
       "saved_file": "sources/collected/api_named/clun_-_量子_采集_[78b93018]_4c4a3b8e0914c97a.json",
       "format": "有效影视 JSON",
-      "bytes": 19133,
-      "sha256": "d42642b33659b86406a96ab7c2e5478983422b7571a09e9dca56393f0d11668f",
-      "mirror_count": 1
-    },
-    {
-      "id": "efa2098dc103e084",
-      "key": "FongMI线路 - 暴風 [be5bd31f]",
-      "name": "FongMI线路 - 暴風 [be5bd31f]",
-      "status": "命名快照已更新",
-      "source_url": "https://bfzyapi.com/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/be5bd31fde09ad98.json",
-      "saved_file": "sources/collected/api_named/FongMI线路_-_暴風_[be5bd31f]_efa2098dc103e084.json",
-      "format": "有效影视 JSON",
-      "bytes": 19255,
-      "sha256": "cd5357983807f7734836be1a42934de758f22dacc9acdb70c9bdf53f955b31a1",
+      "bytes": 17167,
+      "sha256": "00fc5282392af0a0ace36679db99c24eaaa39f5e52e9d82bb01f320f501870cd",
       "mirror_count": 1
     },
     {
@@ -773,21 +747,34 @@
       "source_file": "sources/collected/api/9bba324edd62587d.json",
       "saved_file": "sources/collected/api_named/clun_-_360_采集_[9bba324e]_5d693073a9668c08.json",
       "format": "有效影视 JSON",
-      "bytes": 10318,
-      "sha256": "46544d4d6bdde5448e7d8f03424ceabe4ce95e540386d7d67a84fc09dbfbb30f",
+      "bytes": 10368,
+      "sha256": "163039aef68fcd1d1175a4991fac57d56b3dd56fdff85c9e96c7e5d0738b8bfe",
       "mirror_count": 1
     },
     {
-      "id": "077be66d6bbdb68c",
-      "key": "FongMI线路 - 索尼 [7020fbbb]",
-      "name": "FongMI线路 - 索尼 [7020fbbb]",
+      "id": "efa2098dc103e084",
+      "key": "FongMI线路 - 暴風 [be5bd31f]",
+      "name": "FongMI线路 - 暴風 [be5bd31f]",
       "status": "命名快照已更新",
-      "source_url": "https://suoniapi.com/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/7020fbbb08b6f26d.json",
-      "saved_file": "sources/collected/api_named/FongMI线路_-_索尼_[7020fbbb]_077be66d6bbdb68c.json",
+      "source_url": "https://bfzyapi.com/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/be5bd31fde09ad98.json",
+      "saved_file": "sources/collected/api_named/FongMI线路_-_暴風_[be5bd31f]_efa2098dc103e084.json",
       "format": "有效影视 JSON",
-      "bytes": 10522,
-      "sha256": "799dc2dae33fbd06d17023ba5fd772b7c0b7e4a81bba929120e812ac34fd944a",
+      "bytes": 18603,
+      "sha256": "440130a25214c06e82fc5ed82690b559bac55a0b0a487a7fd6d9f3baa7e5313f",
+      "mirror_count": 1
+    },
+    {
+      "id": "75ab62d45f62f495",
+      "key": "clun - 非凡 采集 [3a5651c0]",
+      "name": "clun - 非凡 采集 [3a5651c0]",
+      "status": "命名快照已更新",
+      "source_url": "https://cj.ffzyapi.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/3a5651c01644757c.json",
+      "saved_file": "sources/collected/api_named/clun_-_非凡_采集_[3a5651c0]_75ab62d45f62f495.json",
+      "format": "有效影视 JSON",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
       "mirror_count": 1
     },
     {
@@ -799,8 +786,8 @@
       "source_file": "sources/collected/api/46f00a4e739f7c7d.json",
       "saved_file": "sources/collected/api_named/clun_-_创享_采集_[46f00a4e]_3eec22b5518dc4af.json",
       "format": "有效影视 JSON",
-      "bytes": 33633,
-      "sha256": "8184c0808b8c8c21844c691b0edb56f457fb1dc2d38f4dddf9b1afdaacb25078",
+      "bytes": 33647,
+      "sha256": "5fafce435e05073ecb138ccb2d6996f4f9e5f0b91573707058da4dcbd60031ee",
       "mirror_count": 1
     },
     {
@@ -812,47 +799,21 @@
       "source_file": "sources/collected/api/dd341e13e3fd3158.json",
       "saved_file": "sources/collected/api_named/东篱_-_🍀｜天堂｜采集_[dd341e13]_970f6da4039a2308.json",
       "format": "有效影视 JSON",
-      "bytes": 8465,
-      "sha256": "1c4272464055e1cb08e6c1d2851a9cbf9aa346792817e90920f061932b54a36e",
+      "bytes": 8646,
+      "sha256": "484c6c7f32defee05a094a9c7ea3dfa67e12b6f430f7d64eaeb6319d459cb517",
       "mirror_count": 1
     },
     {
-      "id": "963df6f1dc684880",
-      "key": "FongMI线路 - 非凡 [ebcba2a3]",
-      "name": "FongMI线路 - 非凡 [ebcba2a3]",
+      "id": "077be66d6bbdb68c",
+      "key": "FongMI线路 - 索尼 [7020fbbb]",
+      "name": "FongMI线路 - 索尼 [7020fbbb]",
       "status": "命名快照已更新",
-      "source_url": "http://cj.ffzyapi.com/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/ebcba2a36771f9ff.json",
-      "saved_file": "sources/collected/api_named/FongMI线路_-_非凡_[ebcba2a3]_963df6f1dc684880.json",
+      "source_url": "https://suoniapi.com/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/7020fbbb08b6f26d.json",
+      "saved_file": "sources/collected/api_named/FongMI线路_-_索尼_[7020fbbb]_077be66d6bbdb68c.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
-      "mirror_count": 1
-    },
-    {
-      "id": "f146223b7a6ddf9b",
-      "key": "clun - 艾旦 采集 [5a4d3c4b]",
-      "name": "clun - 艾旦 采集 [5a4d3c4b]",
-      "status": "命名快照已更新",
-      "source_url": "https://www.lovedan.net/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/5a4d3c4b893ee535.json",
-      "saved_file": "sources/collected/api_named/clun_-_艾旦_采集_[5a4d3c4b]_f146223b7a6ddf9b.json",
-      "format": "有效影视 JSON",
-      "bytes": 11399,
-      "sha256": "b8359d7e8c631c71609410a1628a1e1da321ad779aef4e9d13d015ff4fc4bf4c",
-      "mirror_count": 1
-    },
-    {
-      "id": "170558c0193b89a2",
-      "key": "东篱 - 🍀｜非凡｜采集 [da10d25f]",
-      "name": "东篱 - 🍀｜非凡｜采集 [da10d25f]",
-      "status": "命名快照已更新",
-      "source_url": "http://cj.ffzyapi.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/da10d25f78444058.json",
-      "saved_file": "sources/collected/api_named/东篱_-_🍀｜非凡｜采集_[da10d25f]_170558c0193b89a2.json",
-      "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 9995,
+      "sha256": "a2e9411c20e524dfda5e8d560aa28643ea9e1466a275931f2918c4a2e05df286",
       "mirror_count": 1
     },
     {
@@ -864,21 +825,21 @@
       "source_file": "sources/collected/api/4711ff50b17cc29e.json",
       "saved_file": "sources/collected/api_named/FongMI线路_-_量子_[4711ff50]_89b1dc3764b8ee1f.json",
       "format": "有效影视 JSON",
-      "bytes": 19133,
-      "sha256": "d42642b33659b86406a96ab7c2e5478983422b7571a09e9dca56393f0d11668f",
+      "bytes": 17167,
+      "sha256": "00fc5282392af0a0ace36679db99c24eaaa39f5e52e9d82bb01f320f501870cd",
       "mirror_count": 1
     },
     {
-      "id": "0c87081b30789027",
-      "key": "哈吉米 - 烂大街！ [986ffe9b]",
-      "name": "哈吉米 - 烂大街！ [986ffe9b]",
+      "id": "f146223b7a6ddf9b",
+      "key": "clun - 艾旦 采集 [5a4d3c4b]",
+      "name": "clun - 艾旦 采集 [5a4d3c4b]",
       "status": "命名快照已更新",
-      "source_url": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/986ffe9b2ad48314.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_烂大街！_[986ffe9b]_0c87081b30789027.json",
+      "source_url": "https://www.lovedan.net/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/5a4d3c4b893ee535.json",
+      "saved_file": "sources/collected/api_named/clun_-_艾旦_采集_[5a4d3c4b]_f146223b7a6ddf9b.json",
       "format": "有效影视 JSON",
-      "bytes": 9253,
-      "sha256": "d6919f6f9cf16a7e10ef0a6868273e8bb149aa584d75666a49a2552736b2d038",
+      "bytes": 11313,
+      "sha256": "b1337c0ff7f8ecf27cd17313de77258d6476355c69815ccff8fb868b101199ab",
       "mirror_count": 1
     },
     {
@@ -890,8 +851,47 @@
       "source_file": "sources/collected/api/8919ff651a33d9f0.json",
       "saved_file": "sources/collected/api_named/哈吉米_-_🌼非凡┃资源🌼_[8919ff65]_d578c0d2afd41630.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
+      "mirror_count": 1
+    },
+    {
+      "id": "963df6f1dc684880",
+      "key": "FongMI线路 - 非凡 [ebcba2a3]",
+      "name": "FongMI线路 - 非凡 [ebcba2a3]",
+      "status": "命名快照已更新",
+      "source_url": "http://cj.ffzyapi.com/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/ebcba2a36771f9ff.json",
+      "saved_file": "sources/collected/api_named/FongMI线路_-_非凡_[ebcba2a3]_963df6f1dc684880.json",
+      "format": "有效影视 JSON",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
+      "mirror_count": 1
+    },
+    {
+      "id": "170558c0193b89a2",
+      "key": "东篱 - 🍀｜非凡｜采集 [da10d25f]",
+      "name": "东篱 - 🍀｜非凡｜采集 [da10d25f]",
+      "status": "命名快照已更新",
+      "source_url": "http://cj.ffzyapi.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/da10d25f78444058.json",
+      "saved_file": "sources/collected/api_named/东篱_-_🍀｜非凡｜采集_[da10d25f]_170558c0193b89a2.json",
+      "format": "有效影视 JSON",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
+      "mirror_count": 1
+    },
+    {
+      "id": "0c87081b30789027",
+      "key": "哈吉米 - 烂大街！ [986ffe9b]",
+      "name": "哈吉米 - 烂大街！ [986ffe9b]",
+      "status": "命名快照已更新",
+      "source_url": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/986ffe9b2ad48314.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_烂大街！_[986ffe9b]_0c87081b30789027.json",
+      "format": "有效影视 JSON",
+      "bytes": 9467,
+      "sha256": "dcfb113be2239c0bc2020b2bfbe6e8831781eb07228bd870a2520e29ce16e80f",
       "mirror_count": 1
     },
     {
@@ -903,8 +903,8 @@
       "source_file": "sources/collected/api/208e6061dd01b5ac.json",
       "saved_file": "sources/collected/api_named/哈吉米_-_采集_[208e6061]_acb971e97d352768.json",
       "format": "有效影视 JSON",
-      "bytes": 9766,
-      "sha256": "e65c1859f881b235507c71645b9ab07188abfe10868a6f2eabca84a53d803be0",
+      "bytes": 9879,
+      "sha256": "380ad704a68bf2e8a3ab6c2ebfefa4865eea636b3eb3853d52f44cf828b13de2",
       "mirror_count": 1
     },
     {
@@ -916,8 +916,8 @@
       "source_file": "sources/collected/api/fdab5a3ea448d866.json",
       "saved_file": "sources/collected/api_named/哈吉米_-_🌼电影┃天堂🌼_[fdab5a3e]_59fed3604db31d25.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "40c5314e548205c28c4c00bba1c6f5111a64da12859fdd112556d99d683c3e39",
+      "bytes": 8746,
+      "sha256": "397328c82ce6c794296d3ecbf73322260341414a926bc00901e7ae1d8b909a37",
       "mirror_count": 1
     },
     {
@@ -929,8 +929,21 @@
       "source_file": "sources/collected/api/9ef17e00abb88247.json",
       "saved_file": "sources/collected/api_named/东篱_-_🍀｜360｜采集_[9ef17e00]_15e9ae9f57bced57.json",
       "format": "有效影视 JSON",
-      "bytes": 10318,
-      "sha256": "46544d4d6bdde5448e7d8f03424ceabe4ce95e540386d7d67a84fc09dbfbb30f",
+      "bytes": 10368,
+      "sha256": "163039aef68fcd1d1175a4991fac57d56b3dd56fdff85c9e96c7e5d0738b8bfe",
+      "mirror_count": 1
+    },
+    {
+      "id": "1264ca3b7dbf53a4",
+      "key": "哈吉米 - 🌼如意┃影视🌼 [c35cbae0]",
+      "name": "哈吉米 - 🌼如意┃影视🌼 [c35cbae0]",
+      "status": "命名快照已更新",
+      "source_url": "http://cj.rycjapi.com/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/c35cbae0de468c43.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_🌼如意┃影视🌼_[c35cbae0]_1264ca3b7dbf53a4.json",
+      "format": "有效影视 JSON",
+      "bytes": 9324,
+      "sha256": "4ac97d87f379cf50f42a47d59370032604400d92af0ccb852a1bf118b81e6f25",
       "mirror_count": 1
     },
     {
@@ -948,19 +961,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "842127da8c3fce60",
-      "key": "哈吉米 - 🌼魔都┃影视🌼 [358def7f]",
-      "name": "哈吉米 - 🌼魔都┃影视🌼 [358def7f]",
-      "status": "命名快照已更新",
-      "source_url": "https://www.mdzyapi.com/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/358def7f8e2b87f7.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_🌼魔都┃影视🌼_[358def7f]_842127da8c3fce60.json",
-      "format": "有效影视 JSON",
-      "bytes": 9385,
-      "sha256": "7752d9166e27eebb84e24b7b058b119f0cf9a8118b7125da2dafc1f2ad56bef2",
-      "mirror_count": 1
-    },
-    {
       "id": "7ec3ce68ab56eb4f",
       "key": "哈吉米 - 三六零 [d6d7d187]",
       "name": "哈吉米 - 三六零 [d6d7d187]",
@@ -969,21 +969,8 @@
       "source_file": "sources/collected/api/d6d7d18711602d02.json",
       "saved_file": "sources/collected/api_named/哈吉米_-_三六零_[d6d7d187]_7ec3ce68ab56eb4f.json",
       "format": "有效影视 JSON",
-      "bytes": 10318,
-      "sha256": "46544d4d6bdde5448e7d8f03424ceabe4ce95e540386d7d67a84fc09dbfbb30f",
-      "mirror_count": 1
-    },
-    {
-      "id": "2c0d1ce399905850",
-      "key": "宝盒 - 非凡┃镜像 [00f0be9b]",
-      "name": "宝盒 - 非凡┃镜像 [00f0be9b]",
-      "status": "命名快照已更新",
-      "source_url": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/00f0be9b350da17b.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_非凡┃镜像_[00f0be9b]_2c0d1ce399905850.json",
-      "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 10368,
+      "sha256": "163039aef68fcd1d1175a4991fac57d56b3dd56fdff85c9e96c7e5d0738b8bfe",
       "mirror_count": 1
     },
     {
@@ -995,21 +982,21 @@
       "source_file": "sources/collected/api/e2b616cdabb16143.json",
       "saved_file": "sources/collected/api_named/哈吉米_-_🌼量子┃影视🌼_[e2b616cd]_a0a2cdcd6751ba85.json",
       "format": "有效影视 JSON",
-      "bytes": 18973,
-      "sha256": "55f3450bdeac99580075c7e5f279732802113b7a2abfa0e811dd65cb742bd8f8",
+      "bytes": 17007,
+      "sha256": "a2a297aaf51c80f154786968bc71c496250aa8a8bdff80b3280d337b80b30ef8",
       "mirror_count": 1
     },
     {
-      "id": "744a90f31095fa14",
-      "key": "宝盒 - 量子┃资源 [04f83559]",
-      "name": "宝盒 - 量子┃资源 [04f83559]",
+      "id": "842127da8c3fce60",
+      "key": "哈吉米 - 🌼魔都┃影视🌼 [358def7f]",
+      "name": "哈吉米 - 🌼魔都┃影视🌼 [358def7f]",
       "status": "命名快照已更新",
-      "source_url": "http://cj.lziapi.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/04f83559185c77df.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_量子┃资源_[04f83559]_744a90f31095fa14.json",
+      "source_url": "https://www.mdzyapi.com/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/358def7f8e2b87f7.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_🌼魔都┃影视🌼_[358def7f]_842127da8c3fce60.json",
       "format": "有效影视 JSON",
-      "bytes": 19133,
-      "sha256": "d42642b33659b86406a96ab7c2e5478983422b7571a09e9dca56393f0d11668f",
+      "bytes": 9628,
+      "sha256": "19b7a4ccaf2e05707a5da8e50bd2466669d5011ce8d5d69607d3a98adb01f796",
       "mirror_count": 1
     },
     {
@@ -1021,8 +1008,34 @@
       "source_file": "sources/collected/api/54927a416cfba1e9.json",
       "saved_file": "sources/collected/api_named/宝盒_-_闪电┃资源_[54927a41]_057db038247c9eb4.json",
       "format": "有效影视 JSON",
-      "bytes": 9771,
-      "sha256": "0571b1f3ff069b384365d791175cc1a069da59d898e6957ec3902880f538a29b",
+      "bytes": 9616,
+      "sha256": "1e4647346686e21deb803194804f2e487978ab5827d987a2da9e66ea0df05da3",
+      "mirror_count": 1
+    },
+    {
+      "id": "744a90f31095fa14",
+      "key": "宝盒 - 量子┃资源 [04f83559]",
+      "name": "宝盒 - 量子┃资源 [04f83559]",
+      "status": "命名快照已更新",
+      "source_url": "http://cj.lziapi.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/04f83559185c77df.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_量子┃资源_[04f83559]_744a90f31095fa14.json",
+      "format": "有效影视 JSON",
+      "bytes": 17167,
+      "sha256": "00fc5282392af0a0ace36679db99c24eaaa39f5e52e9d82bb01f320f501870cd",
+      "mirror_count": 1
+    },
+    {
+      "id": "2c0d1ce399905850",
+      "key": "宝盒 - 非凡┃镜像 [00f0be9b]",
+      "name": "宝盒 - 非凡┃镜像 [00f0be9b]",
+      "status": "命名快照已更新",
+      "source_url": "http://ffzy5.tv/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/00f0be9b350da17b.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_非凡┃镜像_[00f0be9b]_2c0d1ce399905850.json",
+      "format": "有效影视 JSON",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
       "mirror_count": 1
     },
     {
@@ -1034,8 +1047,8 @@
       "source_file": "sources/collected/api/380300b89ac61fb2.json",
       "saved_file": "sources/collected/api_named/宝盒_-_无尽┃资源_[380300b8]_5ec11b113f6b7458.json",
       "format": "有效影视 JSON",
-      "bytes": 10627,
-      "sha256": "1c0fed1a23ffd5162c2c417e7c583fc8dcdbb783398d951b018f1276714afb9e",
+      "bytes": 10119,
+      "sha256": "c6677d0eed658dee94abd4de36ca6625ea639fd8d53daf3ead09a8987be991e6",
       "mirror_count": 1
     },
     {
@@ -1047,8 +1060,8 @@
       "source_file": "sources/collected/api/1e899af3ae841d37.json",
       "saved_file": "sources/collected/api_named/宝盒_-_牛牛┃资源_[1e899af3]_2c184470f548b2cd.json",
       "format": "有效影视 JSON",
-      "bytes": 9773,
-      "sha256": "e1a3a742852c0fa77a3ce72c93107ef899bd4590ea54d7a9eaa8def56f3ba4ce",
+      "bytes": 9616,
+      "sha256": "9d2e09c2d5dddb0b57e16f2034c94274fd8997581e1a42b3bee494e8fcdba3f3",
       "mirror_count": 1
     },
     {
@@ -1060,21 +1073,8 @@
       "source_file": "sources/collected/api/a335bd71ebd8437b.json",
       "saved_file": "sources/collected/api_named/宝盒_-_无尽┃源资_[a335bd71]_374f139dfd92b01e.json",
       "format": "有效影视 JSON",
-      "bytes": 10627,
-      "sha256": "1c0fed1a23ffd5162c2c417e7c583fc8dcdbb783398d951b018f1276714afb9e",
-      "mirror_count": 1
-    },
-    {
-      "id": "e4113cfe374b1873",
-      "key": "哈吉米 - 🌼茅台┃影视🌼 [c110b1db]",
-      "name": "哈吉米 - 🌼茅台┃影视🌼 [c110b1db]",
-      "status": "命名快照已更新",
-      "source_url": "https://caiji.maotaizy.cc/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/c110b1db39b98042.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_🌼茅台┃影视🌼_[c110b1db]_e4113cfe374b1873.json",
-      "format": "有效影视 JSON",
-      "bytes": 11249,
-      "sha256": "70c51c4c066efefcb54832d6560647e2d9b335b2344371a289c3d256486216a5",
+      "bytes": 10119,
+      "sha256": "c6677d0eed658dee94abd4de36ca6625ea639fd8d53daf3ead09a8987be991e6",
       "mirror_count": 1
     },
     {
@@ -1086,21 +1086,34 @@
       "source_file": "sources/collected/api/1898da72260e329c.json",
       "saved_file": "sources/collected/api_named/宝盒_-_第一┃资源_[1898da72]_38582c39ff3bc2af.json",
       "format": "有效影视 JSON",
-      "bytes": 8399,
-      "sha256": "bc17a5003b03149135d75e0e05e29b4c1e97be5aed9166888bccd0b8dedd8047",
+      "bytes": 8480,
+      "sha256": "21e9b7000e47e394959922af1df9fcc4d29cc30f3a10c60b3f761d8aa0db63c4",
       "mirror_count": 1
     },
     {
-      "id": "11ff833ed1613beb",
-      "key": "宝盒 - 猫眼┃资源 [204058fc]",
-      "name": "宝盒 - 猫眼┃资源 [204058fc]",
+      "id": "e4113cfe374b1873",
+      "key": "哈吉米 - 🌼茅台┃影视🌼 [c110b1db]",
+      "name": "哈吉米 - 🌼茅台┃影视🌼 [c110b1db]",
       "status": "命名快照已更新",
-      "source_url": "https://api.maoyanapi.top/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/204058fcd5c573df.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_猫眼┃资源_[204058fc]_11ff833ed1613beb.json",
+      "source_url": "https://caiji.maotaizy.cc/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/c110b1db39b98042.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_🌼茅台┃影视🌼_[c110b1db]_e4113cfe374b1873.json",
       "format": "有效影视 JSON",
-      "bytes": 13204,
-      "sha256": "e7db9b3609acb5a4086dace8dc2967c3ebf83a63e8e5911620b2292a695c4f2f",
+      "bytes": 12433,
+      "sha256": "dec953949834fa4b7e5ef445aa875d50dd90f566fbd489e5fb3a767054b30a69",
+      "mirror_count": 1
+    },
+    {
+      "id": "6d27ce71b7498848",
+      "key": "宝盒 - 丫丫┃资源 [6a7befbe]",
+      "name": "宝盒 - 丫丫┃资源 [6a7befbe]",
+      "status": "命名快照已更新",
+      "source_url": "https://cj.yayazy.net/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/6a7befbe0d639c18.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_丫丫┃资源_[6a7befbe]_6d27ce71b7498848.json",
+      "format": "有效影视 JSON",
+      "bytes": 9616,
+      "sha256": "823ab4b7acc7cc22153e745dcce6a00bff8cd02a1b38e7ee3dcbd466bb9bafe9",
       "mirror_count": 1
     },
     {
@@ -1112,8 +1125,8 @@
       "source_file": "sources/collected/api/9726e5f84e95df84.json",
       "saved_file": "sources/collected/api_named/宝盒_-_豪华┃资源_[9726e5f8]_a982d7a7bbcadf29.json",
       "format": "有效影视 JSON",
-      "bytes": 10183,
-      "sha256": "c39414aaab2e8d7109707a135474f3fcd79c4defa7450d1c669c1c92b56dd544",
+      "bytes": 10331,
+      "sha256": "f5f288ad976344d3c985559d10b03ab7d10bcbd7b3adb66917d7b41a63871152",
       "mirror_count": 1
     },
     {
@@ -1131,16 +1144,16 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "6d27ce71b7498848",
-      "key": "宝盒 - 丫丫┃资源 [6a7befbe]",
-      "name": "宝盒 - 丫丫┃资源 [6a7befbe]",
+      "id": "11ff833ed1613beb",
+      "key": "宝盒 - 猫眼┃资源 [204058fc]",
+      "name": "宝盒 - 猫眼┃资源 [204058fc]",
       "status": "命名快照已更新",
-      "source_url": "https://cj.yayazy.net/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/6a7befbe0d639c18.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_丫丫┃资源_[6a7befbe]_6d27ce71b7498848.json",
+      "source_url": "https://api.maoyanapi.top/api.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/204058fcd5c573df.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_猫眼┃资源_[204058fc]_11ff833ed1613beb.json",
       "format": "有效影视 JSON",
-      "bytes": 9783,
-      "sha256": "f091f63d692d4966b9a9729b1ee645735e819a60eee413680321161613a3383b",
+      "bytes": 13091,
+      "sha256": "5ddd82ef1b1decbcc6b4a3d2957ce6406b11da658dac99ed948d914239171641",
       "mirror_count": 1
     },
     {
@@ -1152,8 +1165,8 @@
       "source_file": "sources/collected/api/a619125ccb8ca387.json",
       "saved_file": "sources/collected/api_named/宝盒_-_暴风┃资源_[a619125c]_f5f58e9908114cc9.json",
       "format": "有效影视 JSON",
-      "bytes": 19255,
-      "sha256": "cd5357983807f7734836be1a42934de758f22dacc9acdb70c9bdf53f955b31a1",
+      "bytes": 18603,
+      "sha256": "440130a25214c06e82fc5ed82690b559bac55a0b0a487a7fd6d9f3baa7e5313f",
       "mirror_count": 1
     },
     {
@@ -1165,21 +1178,8 @@
       "source_file": "sources/collected/api/596b7ce0c83aefac.json",
       "saved_file": "sources/collected/api_named/宝盒_-_速播┃资源_[596b7ce0]_ea92cef01a676163.json",
       "format": "有效影视 JSON",
-      "bytes": 9866,
-      "sha256": "2736cadb6a7932318cfa25c582bea566c2eeb7175ae1ba5fa9e7defebfb16157",
-      "mirror_count": 1
-    },
-    {
-      "id": "dd9c96ef09693f90",
-      "key": "宝盒 - ok┃资源 [0ccd8155]",
-      "name": "宝盒 - ok┃资源 [0ccd8155]",
-      "status": "命名快照已更新",
-      "source_url": "https://okzyw.cc/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/0ccd8155decf44a3.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_ok┃资源_[0ccd8155]_dd9c96ef09693f90.json",
-      "format": "有效影视 JSON",
-      "bytes": 9976,
-      "sha256": "d3fc0dd1f450bd36764a34087de52b76eab32f331bfa5d3abe11150c7a760043",
+      "bytes": 10002,
+      "sha256": "064a68a1f2788761cb77d5ed775aa2c2ab20573901bd84f17257bc2017d2beb3",
       "mirror_count": 1
     },
     {
@@ -1191,8 +1191,8 @@
       "source_file": "sources/collected/api/f3d2cb13f80c8c71.json",
       "saved_file": "sources/collected/api_named/宝盒_-_极速┃零一_[f3d2cb13]_e7184ed3a7e81b78.json",
       "format": "有效影视 JSON",
-      "bytes": 5918,
-      "sha256": "f6afb6e9450edf04b0cdbc6076113d1fd4cf87720c8006e18d301dfa452c5717",
+      "bytes": 5841,
+      "sha256": "35e699e18b4c8d77e7711fee28ed2dab6b34045b96f2522b8c6d24a8ba96a89a",
       "mirror_count": 1
     },
     {
@@ -1204,8 +1204,21 @@
       "source_file": "sources/collected/api/ef2e81233b816928.json",
       "saved_file": "sources/collected/api_named/宝盒_-_天涯┃影视_[ef2e8123]_3900b5d06e0837e6.json",
       "format": "有效影视 JSON",
-      "bytes": 8306,
-      "sha256": "ce6bdf4fa950b5ef479b3ecede9dea4aced471a00fe00a28b25cfebe9ac1f297",
+      "bytes": 8317,
+      "sha256": "37b7de10f626732817cf661b70d3e706b663c10cd1f74a750267574d9505d155",
+      "mirror_count": 1
+    },
+    {
+      "id": "dd9c96ef09693f90",
+      "key": "宝盒 - ok┃资源 [0ccd8155]",
+      "name": "宝盒 - ok┃资源 [0ccd8155]",
+      "status": "命名快照已更新",
+      "source_url": "https://okzyw.cc/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/0ccd8155decf44a3.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_ok┃资源_[0ccd8155]_dd9c96ef09693f90.json",
+      "format": "有效影视 JSON",
+      "bytes": 9616,
+      "sha256": "4cd6bbc1a46eac60ef7f1cbf564125f306cf29c6e99acccaf860f290b2c85bee",
       "mirror_count": 1
     },
     {
@@ -1217,21 +1230,8 @@
       "source_file": "sources/collected/api/6c6c193563165778.json",
       "saved_file": "sources/collected/api_named/小马_-_新浪资源(切)_[6c6c1935]_ada7f5297b9f79a1.json",
       "format": "有效影视 JSON",
-      "bytes": 10694,
-      "sha256": "a0cb52f6544a5fe97b621f58e710121517c53323216a8e4d5e5e143226c69a14",
-      "mirror_count": 1
-    },
-    {
-      "id": "fff1eda8bafc8c89",
-      "key": "小马 - 影视 建安 [8661fe83]",
-      "name": "小马 - 影视 建安 [8661fe83]",
-      "status": "命名快照已更新",
-      "source_url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/8661fe8351623612.json",
-      "saved_file": "sources/collected/api_named/小马_-_影视_建安_[8661fe83]_fff1eda8bafc8c89.json",
-      "format": "有效影视 JSON",
-      "bytes": 7576,
-      "sha256": "b4a2df5cab613e5e997e65604dc0ad0c8e2d8085d150c9ca3a75b21b9844682a",
+      "bytes": 10838,
+      "sha256": "a7227715fc2c3895cbd81eea9d8d24473ec1dd031ee360bd472c9fea2c6bda58",
       "mirror_count": 1
     },
     {
@@ -1243,47 +1243,21 @@
       "source_file": "sources/collected/api/9ff4962735c9182b.json",
       "saved_file": "sources/collected/api_named/小马_-_影视_电影天堂_[9ff49627]_bdcc26f31bdd4453.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "40c5314e548205c28c4c00bba1c6f5111a64da12859fdd112556d99d683c3e39",
+      "bytes": 8746,
+      "sha256": "397328c82ce6c794296d3ecbf73322260341414a926bc00901e7ae1d8b909a37",
       "mirror_count": 1
     },
     {
-      "id": "1264ca3b7dbf53a4",
-      "key": "哈吉米 - 🌼如意┃影视🌼 [c35cbae0]",
-      "name": "哈吉米 - 🌼如意┃影视🌼 [c35cbae0]",
+      "id": "fff1eda8bafc8c89",
+      "key": "小马 - 影视 建安 [8661fe83]",
+      "name": "小马 - 影视 建安 [8661fe83]",
       "status": "命名快照已更新",
-      "source_url": "http://cj.rycjapi.com/api.php/provide/vod?ac=list",
-      "source_file": "sources/collected/api/c35cbae0de468c43.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_🌼如意┃影视🌼_[c35cbae0]_1264ca3b7dbf53a4.json",
+      "source_url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod?ac=list",
+      "source_file": "sources/collected/api/8661fe8351623612.json",
+      "saved_file": "sources/collected/api_named/小马_-_影视_建安_[8661fe83]_fff1eda8bafc8c89.json",
       "format": "有效影视 JSON",
-      "bytes": 9309,
-      "sha256": "cde7bf4aba1a2b57a2700f29ffde00eed5356a17f46fa28ce5c1f7aacbabc8ba",
-      "mirror_count": 1
-    },
-    {
-      "id": "9e1c1dacc3ab1e3e",
-      "key": "小马 - 红牛资源(切) [c93179b6]",
-      "name": "小马 - 红牛资源(切) [c93179b6]",
-      "status": "命名快照已更新",
-      "source_url": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/c93179b61ed7ab4f.json",
-      "saved_file": "sources/collected/api_named/小马_-_红牛资源(切)_[c93179b6]_9e1c1dacc3ab1e3e.json",
-      "format": "有效影视 JSON",
-      "bytes": 8905,
-      "sha256": "d9a87dca13a8beb971d8d06cfbbf5d435a574c2b17b5aba070244906502d1aa5",
-      "mirror_count": 1
-    },
-    {
-      "id": "b3fc2f84fddc6c83",
-      "key": "小马 - 影视 非凡[直连] [ef65b4d8]",
-      "name": "小马 - 影视 非凡[直连] [ef65b4d8]",
-      "status": "命名快照已更新",
-      "source_url": "http://ffzy.tv/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/ef65b4d81f7889b3.json",
-      "saved_file": "sources/collected/api_named/小马_-_影视_非凡[直连]_[ef65b4d8]_b3fc2f84fddc6c83.json",
-      "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 7549,
+      "sha256": "186d719b7a665befa9926a2f6ad9e744674dfd625d7cbb7b505071f8f072b9d5",
       "mirror_count": 1
     },
     {
@@ -1295,47 +1269,21 @@
       "source_file": "sources/collected/api/c57fbeaab60a472f.json",
       "saved_file": "sources/collected/api_named/小马_-_影视_天涯_[c57fbeaa]_9cc5f5b58328b1a0.json",
       "format": "有效影视 JSON",
-      "bytes": 8306,
-      "sha256": "ce6bdf4fa950b5ef479b3ecede9dea4aced471a00fe00a28b25cfebe9ac1f297",
+      "bytes": 8317,
+      "sha256": "37b7de10f626732817cf661b70d3e706b663c10cd1f74a750267574d9505d155",
       "mirror_count": 1
     },
     {
-      "id": "0f47b9892acfcd1e",
-      "key": "心魔 - ❤ckzy [6bb42c31]",
-      "name": "心魔 - ❤ckzy [6bb42c31]",
+      "id": "9e1c1dacc3ab1e3e",
+      "key": "小马 - 红牛资源(切) [c93179b6]",
+      "name": "小马 - 红牛资源(切) [c93179b6]",
       "status": "命名快照已更新",
-      "source_url": "https://ckzy.me/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/6bb42c312f381e34.json",
-      "saved_file": "sources/collected/api_named/心魔_-_❤ckzy_[6bb42c31]_0f47b9892acfcd1e.json",
+      "source_url": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/c93179b61ed7ab4f.json",
+      "saved_file": "sources/collected/api_named/小马_-_红牛资源(切)_[c93179b6]_9e1c1dacc3ab1e3e.json",
       "format": "有效影视 JSON",
-      "bytes": 6240,
-      "sha256": "b4da27eb70a9df28f5758387dc525a5453de97a4ccd83a62326b7d54113fe4b6",
-      "mirror_count": 1
-    },
-    {
-      "id": "499395f464ac8f51",
-      "key": "心魔 - ❤ikun资源 [056d6c0d]",
-      "name": "心魔 - ❤ikun资源 [056d6c0d]",
-      "status": "命名快照已更新",
-      "source_url": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json?ac=list",
-      "source_file": "sources/collected/api/056d6c0d2fb18380.json",
-      "saved_file": "sources/collected/api_named/心魔_-_❤ikun资源_[056d6c0d]_499395f464ac8f51.json",
-      "format": "有效影视 JSON",
-      "bytes": 10277,
-      "sha256": "d96b51654c8b48e28716790f8f62501ec47071b4b7d9693b2a7a3a8dd7ee5e71",
-      "mirror_count": 1
-    },
-    {
-      "id": "6a48b31d21697176",
-      "key": "心魔 - ❤新浪资源 [3123407b]",
-      "name": "心魔 - ❤新浪资源 [3123407b]",
-      "status": "命名快照已更新",
-      "source_url": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/?ac=list",
-      "source_file": "sources/collected/api/3123407ba84b069f.json",
-      "saved_file": "sources/collected/api_named/心魔_-_❤新浪资源_[3123407b]_6a48b31d21697176.json",
-      "format": "有效影视 JSON",
-      "bytes": 10694,
-      "sha256": "a0cb52f6544a5fe97b621f58e710121517c53323216a8e4d5e5e143226c69a14",
+      "bytes": 9045,
+      "sha256": "f7942f9f22ba9ef47b72b791a16d8b40f55c9bce73a9309047576d55a6c1ba71",
       "mirror_count": 1
     },
     {
@@ -1347,8 +1295,60 @@
       "source_file": "sources/collected/api/906893a029a4ee94.json",
       "saved_file": "sources/collected/api_named/宝盒_-_茅台┃资源_[906893a0]_815f77a028460986.json",
       "format": "有效影视 JSON",
-      "bytes": 11249,
-      "sha256": "70c51c4c066efefcb54832d6560647e2d9b335b2344371a289c3d256486216a5",
+      "bytes": 12433,
+      "sha256": "dec953949834fa4b7e5ef445aa875d50dd90f566fbd489e5fb3a767054b30a69",
+      "mirror_count": 1
+    },
+    {
+      "id": "0f47b9892acfcd1e",
+      "key": "心魔 - ❤ckzy [6bb42c31]",
+      "name": "心魔 - ❤ckzy [6bb42c31]",
+      "status": "命名快照已更新",
+      "source_url": "https://ckzy.me/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/6bb42c312f381e34.json",
+      "saved_file": "sources/collected/api_named/心魔_-_❤ckzy_[6bb42c31]_0f47b9892acfcd1e.json",
+      "format": "有效影视 JSON",
+      "bytes": 6359,
+      "sha256": "4b45c6503a7cacdf25cadf310c8cf93ce4e1b0acf9e5d87ffafd6f0fa4634200",
+      "mirror_count": 1
+    },
+    {
+      "id": "6a48b31d21697176",
+      "key": "心魔 - ❤新浪资源 [3123407b]",
+      "name": "心魔 - ❤新浪资源 [3123407b]",
+      "status": "命名快照已更新",
+      "source_url": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/?ac=list",
+      "source_file": "sources/collected/api/3123407ba84b069f.json",
+      "saved_file": "sources/collected/api_named/心魔_-_❤新浪资源_[3123407b]_6a48b31d21697176.json",
+      "format": "有效影视 JSON",
+      "bytes": 10838,
+      "sha256": "a7227715fc2c3895cbd81eea9d8d24473ec1dd031ee360bd472c9fea2c6bda58",
+      "mirror_count": 1
+    },
+    {
+      "id": "499395f464ac8f51",
+      "key": "心魔 - ❤ikun资源 [056d6c0d]",
+      "name": "心魔 - ❤ikun资源 [056d6c0d]",
+      "status": "命名快照已更新",
+      "source_url": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json?ac=list",
+      "source_file": "sources/collected/api/056d6c0d2fb18380.json",
+      "saved_file": "sources/collected/api_named/心魔_-_❤ikun资源_[056d6c0d]_499395f464ac8f51.json",
+      "format": "有效影视 JSON",
+      "bytes": 10513,
+      "sha256": "41571f457ae8d3721302183fdf0283891cea1ea6ea2ec7de8c89292ecd1024ff",
+      "mirror_count": 1
+    },
+    {
+      "id": "b3fc2f84fddc6c83",
+      "key": "小马 - 影视 非凡[直连] [ef65b4d8]",
+      "name": "小马 - 影视 非凡[直连] [ef65b4d8]",
+      "status": "命名快照已更新",
+      "source_url": "http://ffzy.tv/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/ef65b4d81f7889b3.json",
+      "saved_file": "sources/collected/api_named/小马_-_影视_非凡[直连]_[ef65b4d8]_b3fc2f84fddc6c83.json",
+      "format": "有效影视 JSON",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
       "mirror_count": 1
     },
     {
@@ -1360,8 +1360,21 @@
       "source_file": "sources/collected/api/19ea51596fd81b3c.json",
       "saved_file": "sources/collected/api_named/星微Vip_-_☀天堂🔹采集_[19ea5159]_2afce17736add7af.json",
       "format": "有效影视 JSON",
-      "bytes": 8465,
-      "sha256": "1c4272464055e1cb08e6c1d2851a9cbf9aa346792817e90920f061932b54a36e",
+      "bytes": 8646,
+      "sha256": "484c6c7f32defee05a094a9c7ea3dfa67e12b6f430f7d64eaeb6319d459cb517",
+      "mirror_count": 1
+    },
+    {
+      "id": "0d6e182f7acc4e31",
+      "key": "心魔 - ❤闪电资源 [10913626]",
+      "name": "心魔 - ❤闪电资源 [10913626]",
+      "status": "命名快照已更新",
+      "source_url": "https://sdzyapi.com/api.php/provide/vod/?ac=list",
+      "source_file": "sources/collected/api/10913626369dd152.json",
+      "saved_file": "sources/collected/api_named/心魔_-_❤闪电资源_[10913626]_0d6e182f7acc4e31.json",
+      "format": "有效影视 JSON",
+      "bytes": 9616,
+      "sha256": "1e4647346686e21deb803194804f2e487978ab5827d987a2da9e66ea0df05da3",
       "mirror_count": 1
     },
     {
@@ -1373,8 +1386,8 @@
       "source_file": "sources/collected/api/6ddcd1c9d3eca1b0.json",
       "saved_file": "sources/collected/api_named/心魔_-_❤优质资源_[6ddcd1c9]_644e314253491e4f.json",
       "format": "有效影视 JSON",
-      "bytes": 10316,
-      "sha256": "ebc40eb8e76d1cc21527b72a8b24c8b2e1f9b8e0199dff03aee9cd5ad723593d",
+      "bytes": 10616,
+      "sha256": "ecfdd4026221c6f82ab4c013c4f1f6f2a2c9ac0828c2469db891a1462db370bc",
       "mirror_count": 1
     },
     {
@@ -1403,19 +1416,6 @@
       "sha256": "01e565e38b225077585677dbadd601dff17739b03f981b79d17bce9069d6109a",
       "mirror_count": 1,
       "detail": "当前没有有效影视 JSON/XML 镜像"
-    },
-    {
-      "id": "0d6e182f7acc4e31",
-      "key": "心魔 - ❤闪电资源 [10913626]",
-      "name": "心魔 - ❤闪电资源 [10913626]",
-      "status": "命名快照已更新",
-      "source_url": "https://sdzyapi.com/api.php/provide/vod/?ac=list",
-      "source_file": "sources/collected/api/10913626369dd152.json",
-      "saved_file": "sources/collected/api_named/心魔_-_❤闪电资源_[10913626]_0d6e182f7acc4e31.json",
-      "format": "有效影视 JSON",
-      "bytes": 9771,
-      "sha256": "0571b1f3ff069b384365d791175cc1a069da59d898e6957ec3902880f538a29b",
-      "mirror_count": 1
     },
     {
       "id": "dd3d08395225acfb",
@@ -1468,8 +1468,8 @@
       "source_file": "sources/collected/api/4d992935445d8bce.json",
       "saved_file": "sources/collected/api_named/裤佬线路_-_👖体育_[4d992935]_340ea1b3d4a9fd48.json",
       "format": "有效影视 JSON",
-      "bytes": 3334,
-      "sha256": "259847eebdbdef6be2feb1a8783b1d8514995baf7179911c963248e611db616a",
+      "bytes": 3398,
+      "sha256": "44bc5cd5a5e0d472c63f2ea37592ab8e4851063fb926fec71c919ff5fa3f0d94",
       "mirror_count": 1
     },
     {
@@ -1494,34 +1494,8 @@
       "source_file": "sources/collected/api/3f11713a521a4f1b.json",
       "saved_file": "sources/collected/api_named/clu_-_iku_采集_6debb108482e8181.json",
       "format": "有效影视 JSON",
-      "bytes": 10332,
-      "sha256": "5dcf955f74df7a37d70c97854db5d292ecb9a3f7b06bfbe7dc9da136dad5e569",
-      "mirror_count": 1
-    },
-    {
-      "id": "6336c6ffa83f15fd",
-      "key": "clu  - 无尽   采集",
-      "name": "clu  - 无尽   采集",
-      "status": "命名快照已更新",
-      "source_url": "https://api.wujinapi.net/api.php/provide/vod/",
-      "source_file": "sources/collected/api/3f8a60064fae3789.json",
-      "saved_file": "sources/collected/api_named/clu_-_无尽_采集_6336c6ffa83f15fd.json",
-      "format": "有效影视 JSON",
-      "bytes": 10627,
-      "sha256": "1c0fed1a23ffd5162c2c417e7c583fc8dcdbb783398d951b018f1276714afb9e",
-      "mirror_count": 1
-    },
-    {
-      "id": "eea4107b625bd525",
-      "key": "clu  - 优质   采集",
-      "name": "clu  - 优质   采集",
-      "status": "命名快照已更新",
-      "source_url": "https://api.yyzy-tv.vip/inc/apijson.php",
-      "source_file": "sources/collected/api/ba6419789c1c13cc.json",
-      "saved_file": "sources/collected/api_named/clu_-_优质_采集_eea4107b625bd525.json",
-      "format": "有效影视 JSON",
-      "bytes": 10316,
-      "sha256": "ebc40eb8e76d1cc21527b72a8b24c8b2e1f9b8e0199dff03aee9cd5ad723593d",
+      "bytes": 10513,
+      "sha256": "41571f457ae8d3721302183fdf0283891cea1ea6ea2ec7de8c89292ecd1024ff",
       "mirror_count": 1
     },
     {
@@ -1533,8 +1507,34 @@
       "source_file": "sources/collected/api/99e23eb5ef9bf1b2.xml",
       "saved_file": "sources/collected/api_named/香雅情_-_🍊柚子资源_[99e23eb5]_536dc6341658ac01.xml",
       "format": "有效影视 XML",
-      "bytes": 5565,
-      "sha256": "ef21e7aacf68e477e12a068fa7f49c89c34f65eb621acda3e60b6313a9e5309e",
+      "bytes": 5711,
+      "sha256": "bdffd05ba577c9791421c687d015a821d0b15d5c5569fa1b5d323febf5091a18",
+      "mirror_count": 1
+    },
+    {
+      "id": "eea4107b625bd525",
+      "key": "clu  - 优质   采集",
+      "name": "clu  - 优质   采集",
+      "status": "命名快照已更新",
+      "source_url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "source_file": "sources/collected/api/ba6419789c1c13cc.json",
+      "saved_file": "sources/collected/api_named/clu_-_优质_采集_eea4107b625bd525.json",
+      "format": "有效影视 JSON",
+      "bytes": 10616,
+      "sha256": "ecfdd4026221c6f82ab4c013c4f1f6f2a2c9ac0828c2469db891a1462db370bc",
+      "mirror_count": 1
+    },
+    {
+      "id": "6336c6ffa83f15fd",
+      "key": "clu  - 无尽   采集",
+      "name": "clu  - 无尽   采集",
+      "status": "命名快照已更新",
+      "source_url": "https://api.wujinapi.net/api.php/provide/vod/",
+      "source_file": "sources/collected/api/3f8a60064fae3789.json",
+      "saved_file": "sources/collected/api_named/clu_-_无尽_采集_6336c6ffa83f15fd.json",
+      "format": "有效影视 JSON",
+      "bytes": 10119,
+      "sha256": "c6677d0eed658dee94abd4de36ca6625ea639fd8d53daf3ead09a8987be991e6",
       "mirror_count": 1
     },
     {
@@ -1552,19 +1552,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "773da887669f1dfe",
-      "key": "clu  - 速播   采集",
-      "name": "clu  - 速播   采集",
-      "status": "命名快照已更新",
-      "source_url": "https://subocaiji.com/api.php/provide/vod/",
-      "source_file": "sources/collected/api/d4ea1e45028a9df7.json",
-      "saved_file": "sources/collected/api_named/clu_-_速播_采集_773da887669f1dfe.json",
-      "format": "有效影视 JSON",
-      "bytes": 9866,
-      "sha256": "2736cadb6a7932318cfa25c582bea566c2eeb7175ae1ba5fa9e7defebfb16157",
-      "mirror_count": 1
-    },
-    {
       "id": "b9a1b55b9a61456b",
       "key": "clu  - 新浪   采集",
       "name": "clu  - 新浪   采集",
@@ -1573,21 +1560,34 @@
       "source_file": "sources/collected/api/fc42ee3f1a7c78e9.json",
       "saved_file": "sources/collected/api_named/clu_-_新浪_采集_b9a1b55b9a61456b.json",
       "format": "有效影视 JSON",
-      "bytes": 10694,
-      "sha256": "a0cb52f6544a5fe97b621f58e710121517c53323216a8e4d5e5e143226c69a14",
+      "bytes": 10838,
+      "sha256": "a7227715fc2c3895cbd81eea9d8d24473ec1dd031ee360bd472c9fea2c6bda58",
       "mirror_count": 1
     },
     {
-      "id": "e6cac3362ddd0d19",
-      "key": "clu  - 非凡   采集",
-      "name": "clu  - 非凡   采集",
+      "id": "773da887669f1dfe",
+      "key": "clu  - 速播   采集",
+      "name": "clu  - 速播   采集",
       "status": "命名快照已更新",
-      "source_url": "https://cj.ffzyapi.com/api.php/provide/vod/",
-      "source_file": "sources/collected/api/6b15f02290f074fb.json",
-      "saved_file": "sources/collected/api_named/clu_-_非凡_采集_e6cac3362ddd0d19.json",
+      "source_url": "https://subocaiji.com/api.php/provide/vod/",
+      "source_file": "sources/collected/api/d4ea1e45028a9df7.json",
+      "saved_file": "sources/collected/api_named/clu_-_速播_采集_773da887669f1dfe.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 10002,
+      "sha256": "064a68a1f2788761cb77d5ed775aa2c2ab20573901bd84f17257bc2017d2beb3",
+      "mirror_count": 1
+    },
+    {
+      "id": "fdfa65dfbf9106f3",
+      "key": "clu  - 艾旦   采集",
+      "name": "clu  - 艾旦   采集",
+      "status": "命名快照已更新",
+      "source_url": "https://www.lovedan.net/api.php/provide/vod/",
+      "source_file": "sources/collected/api/289192fa78c4d50c.json",
+      "saved_file": "sources/collected/api_named/clu_-_艾旦_采集_fdfa65dfbf9106f3.json",
+      "format": "有效影视 JSON",
+      "bytes": 11313,
+      "sha256": "b1337c0ff7f8ecf27cd17313de77258d6476355c69815ccff8fb868b101199ab",
       "mirror_count": 1
     },
     {
@@ -1605,6 +1605,19 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
+      "id": "e6cac3362ddd0d19",
+      "key": "clu  - 非凡   采集",
+      "name": "clu  - 非凡   采集",
+      "status": "命名快照已更新",
+      "source_url": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "source_file": "sources/collected/api/6b15f02290f074fb.json",
+      "saved_file": "sources/collected/api_named/clu_-_非凡_采集_e6cac3362ddd0d19.json",
+      "format": "有效影视 JSON",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
+      "mirror_count": 1
+    },
+    {
       "id": "83561b3e0c5a05ce",
       "key": "clu  - 创享   采集",
       "name": "clu  - 创享   采集",
@@ -1613,21 +1626,8 @@
       "source_file": "sources/collected/api/943fe290d3b42add.json",
       "saved_file": "sources/collected/api_named/clu_-_创享_采集_83561b3e0c5a05ce.json",
       "format": "有效影视 JSON",
-      "bytes": 33633,
-      "sha256": "8184c0808b8c8c21844c691b0edb56f457fb1dc2d38f4dddf9b1afdaacb25078",
-      "mirror_count": 1
-    },
-    {
-      "id": "fdfa65dfbf9106f3",
-      "key": "clu  - 艾旦   采集",
-      "name": "clu  - 艾旦   采集",
-      "status": "命名快照已更新",
-      "source_url": "https://www.lovedan.net/api.php/provide/vod/",
-      "source_file": "sources/collected/api/289192fa78c4d50c.json",
-      "saved_file": "sources/collected/api_named/clu_-_艾旦_采集_fdfa65dfbf9106f3.json",
-      "format": "有效影视 JSON",
-      "bytes": 11399,
-      "sha256": "b8359d7e8c631c71609410a1628a1e1da321ad779aef4e9d13d015ff4fc4bf4c",
+      "bytes": 33647,
+      "sha256": "5fafce435e05073ecb138ccb2d6996f4f9e5f0b91573707058da4dcbd60031ee",
       "mirror_count": 1
     },
     {
@@ -1639,8 +1639,8 @@
       "source_file": "sources/collected/api/844abbae184cff08.json",
       "saved_file": "sources/collected/api_named/哈吉米_-_🌼电影┃天堂🌼_7ae1772e22d834ad.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "40c5314e548205c28c4c00bba1c6f5111a64da12859fdd112556d99d683c3e39",
+      "bytes": 8746,
+      "sha256": "397328c82ce6c794296d3ecbf73322260341414a926bc00901e7ae1d8b909a37",
       "mirror_count": 1
     },
     {
@@ -1658,19 +1658,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "1c655832a229b104",
-      "key": "哈吉米 - 三六零",
-      "name": "哈吉米 - 三六零",
-      "status": "命名快照已更新",
-      "source_url": "https://360zy.com/api.php/provide/vod",
-      "source_file": "sources/collected/api/e86eec9ebd2867ab.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_三六零_1c655832a229b104.json",
-      "format": "有效影视 JSON",
-      "bytes": 10318,
-      "sha256": "46544d4d6bdde5448e7d8f03424ceabe4ce95e540386d7d67a84fc09dbfbb30f",
-      "mirror_count": 1
-    },
-    {
       "id": "9a4deccbcf4786f3",
       "key": "东篱 - 🍀｜360｜采集",
       "name": "东篱 - 🍀｜360｜采集",
@@ -1679,8 +1666,34 @@
       "source_file": "sources/collected/api/2f73279fae981708.json",
       "saved_file": "sources/collected/api_named/东篱_-_🍀｜360｜采集_9a4deccbcf4786f3.json",
       "format": "有效影视 JSON",
-      "bytes": 10318,
-      "sha256": "46544d4d6bdde5448e7d8f03424ceabe4ce95e540386d7d67a84fc09dbfbb30f",
+      "bytes": 10368,
+      "sha256": "163039aef68fcd1d1175a4991fac57d56b3dd56fdff85c9e96c7e5d0738b8bfe",
+      "mirror_count": 1
+    },
+    {
+      "id": "0c0425f180e3de24",
+      "key": "哈吉米 - 🌼如意┃影视🌼",
+      "name": "哈吉米 - 🌼如意┃影视🌼",
+      "status": "命名快照已更新",
+      "source_url": "http://cj.rycjapi.com/api.php/provide/vod",
+      "source_file": "sources/collected/api/b21f656b2bad47bf.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_🌼如意┃影视🌼_0c0425f180e3de24.json",
+      "format": "有效影视 JSON",
+      "bytes": 9324,
+      "sha256": "4ac97d87f379cf50f42a47d59370032604400d92af0ccb852a1bf118b81e6f25",
+      "mirror_count": 1
+    },
+    {
+      "id": "1c655832a229b104",
+      "key": "哈吉米 - 三六零",
+      "name": "哈吉米 - 三六零",
+      "status": "命名快照已更新",
+      "source_url": "https://360zy.com/api.php/provide/vod",
+      "source_file": "sources/collected/api/e86eec9ebd2867ab.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_三六零_1c655832a229b104.json",
+      "format": "有效影视 JSON",
+      "bytes": 10368,
+      "sha256": "163039aef68fcd1d1175a4991fac57d56b3dd56fdff85c9e96c7e5d0738b8bfe",
       "mirror_count": 1
     },
     {
@@ -1698,19 +1711,6 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "d91f926fbc8137c3",
-      "key": "哈吉米 - 🌼量子┃影视🌼",
-      "name": "哈吉米 - 🌼量子┃影视🌼",
-      "status": "命名快照已更新",
-      "source_url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "source_file": "sources/collected/api/43979197c7b5722a.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_🌼量子┃影视🌼_d91f926fbc8137c3.json",
-      "format": "有效影视 JSON",
-      "bytes": 18973,
-      "sha256": "55f3450bdeac99580075c7e5f279732802113b7a2abfa0e811dd65cb742bd8f8",
-      "mirror_count": 1
-    },
-    {
       "id": "4b8788c5d63c7217",
       "key": "哈吉米 - 🌼非凡┃资源🌼",
       "name": "哈吉米 - 🌼非凡┃资源🌼",
@@ -1719,21 +1719,8 @@
       "source_file": "sources/collected/api/748da65985137a5b.json",
       "saved_file": "sources/collected/api_named/哈吉米_-_🌼非凡┃资源🌼_4b8788c5d63c7217.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
-      "mirror_count": 1
-    },
-    {
-      "id": "f45581de196340bc",
-      "key": "哈吉米 - 🌼魔都┃影视🌼",
-      "name": "哈吉米 - 🌼魔都┃影视🌼",
-      "status": "命名快照已更新",
-      "source_url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "source_file": "sources/collected/api/5ffb6e9a093b753f.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_🌼魔都┃影视🌼_f45581de196340bc.json",
-      "format": "有效影视 JSON",
-      "bytes": 9385,
-      "sha256": "7752d9166e27eebb84e24b7b058b119f0cf9a8118b7125da2dafc1f2ad56bef2",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
       "mirror_count": 1
     },
     {
@@ -1745,8 +1732,21 @@
       "source_file": "sources/collected/api/5f0db42305c37f05.json",
       "saved_file": "sources/collected/api_named/宝盒_-_ok┃资源_244bc03e37605588.json",
       "format": "有效影视 JSON",
-      "bytes": 9976,
-      "sha256": "d3fc0dd1f450bd36764a34087de52b76eab32f331bfa5d3abe11150c7a760043",
+      "bytes": 9616,
+      "sha256": "4cd6bbc1a46eac60ef7f1cbf564125f306cf29c6e99acccaf860f290b2c85bee",
+      "mirror_count": 1
+    },
+    {
+      "id": "f45581de196340bc",
+      "key": "哈吉米 - 🌼魔都┃影视🌼",
+      "name": "哈吉米 - 🌼魔都┃影视🌼",
+      "status": "命名快照已更新",
+      "source_url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "source_file": "sources/collected/api/5ffb6e9a093b753f.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_🌼魔都┃影视🌼_f45581de196340bc.json",
+      "format": "有效影视 JSON",
+      "bytes": 9628,
+      "sha256": "19b7a4ccaf2e05707a5da8e50bd2466669d5011ce8d5d69607d3a98adb01f796",
       "mirror_count": 1
     },
     {
@@ -1764,42 +1764,16 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
-      "id": "fdea892c9d41cb2d",
-      "key": "宝盒 - 丫丫┃资源",
-      "name": "宝盒 - 丫丫┃资源",
+      "id": "d91f926fbc8137c3",
+      "key": "哈吉米 - 🌼量子┃影视🌼",
+      "name": "哈吉米 - 🌼量子┃影视🌼",
       "status": "命名快照已更新",
-      "source_url": "https://cj.yayazy.net/api.php/provide/vod/",
-      "source_file": "sources/collected/api/2d18754ba8bda8dc.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_丫丫┃资源_fdea892c9d41cb2d.json",
+      "source_url": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "source_file": "sources/collected/api/43979197c7b5722a.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_🌼量子┃影视🌼_d91f926fbc8137c3.json",
       "format": "有效影视 JSON",
-      "bytes": 9783,
-      "sha256": "f091f63d692d4966b9a9729b1ee645735e819a60eee413680321161613a3383b",
-      "mirror_count": 1
-    },
-    {
-      "id": "0a2d1231e26c5c7c",
-      "key": "哈吉米 - 🌼茅台┃影视🌼",
-      "name": "哈吉米 - 🌼茅台┃影视🌼",
-      "status": "命名快照已更新",
-      "source_url": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "source_file": "sources/collected/api/361de0f46352c47d.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_🌼茅台┃影视🌼_0a2d1231e26c5c7c.json",
-      "format": "有效影视 JSON",
-      "bytes": 11249,
-      "sha256": "70c51c4c066efefcb54832d6560647e2d9b335b2344371a289c3d256486216a5",
-      "mirror_count": 1
-    },
-    {
-      "id": "58e6244074535a2a",
-      "key": "宝盒 - 天涯┃影视",
-      "name": "宝盒 - 天涯┃影视",
-      "status": "命名快照已更新",
-      "source_url": "https://tyyszyapi.com/api.php/provide/vod",
-      "source_file": "sources/collected/api/8235fdb356c501d8.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_天涯┃影视_58e6244074535a2a.json",
-      "format": "有效影视 JSON",
-      "bytes": 8306,
-      "sha256": "ce6bdf4fa950b5ef479b3ecede9dea4aced471a00fe00a28b25cfebe9ac1f297",
+      "bytes": 17007,
+      "sha256": "a2a297aaf51c80f154786968bc71c496250aa8a8bdff80b3280d337b80b30ef8",
       "mirror_count": 1
     },
     {
@@ -1811,8 +1785,8 @@
       "source_file": "sources/collected/api/ae961b0e0322c759.json",
       "saved_file": "sources/collected/api_named/宝盒_-_天堂┃资源_3bc87cac9b2d385c.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "40c5314e548205c28c4c00bba1c6f5111a64da12859fdd112556d99d683c3e39",
+      "bytes": 8746,
+      "sha256": "397328c82ce6c794296d3ecbf73322260341414a926bc00901e7ae1d8b909a37",
       "mirror_count": 1
     },
     {
@@ -1824,21 +1798,47 @@
       "source_file": "sources/collected/api/07feef74d6c645dd.json",
       "saved_file": "sources/collected/api_named/宝盒_-_无尽┃源资_db6ad3c8a42b5b57.json",
       "format": "有效影视 JSON",
-      "bytes": 10627,
-      "sha256": "1c0fed1a23ffd5162c2c417e7c583fc8dcdbb783398d951b018f1276714afb9e",
+      "bytes": 10119,
+      "sha256": "c6677d0eed658dee94abd4de36ca6625ea639fd8d53daf3ead09a8987be991e6",
       "mirror_count": 1
     },
     {
-      "id": "0c39f079d9cf3b93",
-      "key": "宝盒 - 无尽┃资源",
-      "name": "宝盒 - 无尽┃资源",
+      "id": "0a2d1231e26c5c7c",
+      "key": "哈吉米 - 🌼茅台┃影视🌼",
+      "name": "哈吉米 - 🌼茅台┃影视🌼",
       "status": "命名快照已更新",
-      "source_url": "https://api.wujinapi.com/api.php/provide/vod/",
-      "source_file": "sources/collected/api/1d9fd9527ea28fdd.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_无尽┃资源_0c39f079d9cf3b93.json",
+      "source_url": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "source_file": "sources/collected/api/361de0f46352c47d.json",
+      "saved_file": "sources/collected/api_named/哈吉米_-_🌼茅台┃影视🌼_0a2d1231e26c5c7c.json",
       "format": "有效影视 JSON",
-      "bytes": 10627,
-      "sha256": "1c0fed1a23ffd5162c2c417e7c583fc8dcdbb783398d951b018f1276714afb9e",
+      "bytes": 12433,
+      "sha256": "dec953949834fa4b7e5ef445aa875d50dd90f566fbd489e5fb3a767054b30a69",
+      "mirror_count": 1
+    },
+    {
+      "id": "fdea892c9d41cb2d",
+      "key": "宝盒 - 丫丫┃资源",
+      "name": "宝盒 - 丫丫┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://cj.yayazy.net/api.php/provide/vod/",
+      "source_file": "sources/collected/api/2d18754ba8bda8dc.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_丫丫┃资源_fdea892c9d41cb2d.json",
+      "format": "有效影视 JSON",
+      "bytes": 9616,
+      "sha256": "823ab4b7acc7cc22153e745dcce6a00bff8cd02a1b38e7ee3dcbd466bb9bafe9",
+      "mirror_count": 1
+    },
+    {
+      "id": "58e6244074535a2a",
+      "key": "宝盒 - 天涯┃影视",
+      "name": "宝盒 - 天涯┃影视",
+      "status": "命名快照已更新",
+      "source_url": "https://tyyszyapi.com/api.php/provide/vod",
+      "source_file": "sources/collected/api/8235fdb356c501d8.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_天涯┃影视_58e6244074535a2a.json",
+      "format": "有效影视 JSON",
+      "bytes": 8317,
+      "sha256": "37b7de10f626732817cf661b70d3e706b663c10cd1f74a750267574d9505d155",
       "mirror_count": 1
     },
     {
@@ -1856,6 +1856,19 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
+      "id": "0c39f079d9cf3b93",
+      "key": "宝盒 - 无尽┃资源",
+      "name": "宝盒 - 无尽┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://api.wujinapi.com/api.php/provide/vod/",
+      "source_file": "sources/collected/api/1d9fd9527ea28fdd.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_无尽┃资源_0c39f079d9cf3b93.json",
+      "format": "有效影视 JSON",
+      "bytes": 10119,
+      "sha256": "c6677d0eed658dee94abd4de36ca6625ea639fd8d53daf3ead09a8987be991e6",
+      "mirror_count": 1
+    },
+    {
       "id": "ae7cc309c6c905cc",
       "key": "宝盒 - 极速┃零一",
       "name": "宝盒 - 极速┃零一",
@@ -1864,8 +1877,8 @@
       "source_file": "sources/collected/api/50b8d2d480808e75.json",
       "saved_file": "sources/collected/api_named/宝盒_-_极速┃零一_ae7cc309c6c905cc.json",
       "format": "有效影视 JSON",
-      "bytes": 5918,
-      "sha256": "f6afb6e9450edf04b0cdbc6076113d1fd4cf87720c8006e18d301dfa452c5717",
+      "bytes": 5841,
+      "sha256": "35e699e18b4c8d77e7711fee28ed2dab6b34045b96f2522b8c6d24a8ba96a89a",
       "mirror_count": 1
     },
     {
@@ -1877,22 +1890,9 @@
       "source_file": "sources/collected/api/e57500501a2df6bc.json",
       "saved_file": "sources/collected/api_named/宝盒_-_暴风┃资源_e3cec445df29c8c8.json",
       "format": "有效影视 JSON",
-      "bytes": 19255,
-      "sha256": "cd5357983807f7734836be1a42934de758f22dacc9acdb70c9bdf53f955b31a1",
+      "bytes": 18603,
+      "sha256": "440130a25214c06e82fc5ed82690b559bac55a0b0a487a7fd6d9f3baa7e5313f",
       "mirror_count": 2
-    },
-    {
-      "id": "a6c9abf6263cbc90",
-      "key": "宝盒 - 牛牛┃资源",
-      "name": "宝盒 - 牛牛┃资源",
-      "status": "命名快照已更新",
-      "source_url": "https://api.niuniuzy.me/api.php/provide/vod/",
-      "source_file": "sources/collected/api/77045629d3afd14d.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_牛牛┃资源_a6c9abf6263cbc90.json",
-      "format": "有效影视 JSON",
-      "bytes": 9773,
-      "sha256": "e1a3a742852c0fa77a3ce72c93107ef899bd4590ea54d7a9eaa8def56f3ba4ce",
-      "mirror_count": 1
     },
     {
       "id": "e80acaca6dc92e67",
@@ -1903,60 +1903,8 @@
       "source_file": "sources/collected/api/471be5031f678b34.json",
       "saved_file": "sources/collected/api_named/宝盒_-_360┃资源_e80acaca6dc92e67.json",
       "format": "有效影视 JSON",
-      "bytes": 10318,
-      "sha256": "46544d4d6bdde5448e7d8f03424ceabe4ce95e540386d7d67a84fc09dbfbb30f",
-      "mirror_count": 1
-    },
-    {
-      "id": "c7e8affa7c7a62d0",
-      "key": "宝盒 - 第一┃资源",
-      "name": "宝盒 - 第一┃资源",
-      "status": "命名快照已更新",
-      "source_url": "https://caiji.diyizy.net/api.php/provide/vod/",
-      "source_file": "sources/collected/api/a31f7325647c23e5.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_第一┃资源_c7e8affa7c7a62d0.json",
-      "format": "有效影视 JSON",
-      "bytes": 8399,
-      "sha256": "bc17a5003b03149135d75e0e05e29b4c1e97be5aed9166888bccd0b8dedd8047",
-      "mirror_count": 1
-    },
-    {
-      "id": "bf07f9106a9cb641",
-      "key": "宝盒 - 索尼┃资源",
-      "name": "宝盒 - 索尼┃资源",
-      "status": "命名快照已更新",
-      "source_url": "https://suoniapi.com/api.php/provide/vod/",
-      "source_file": "sources/collected/api/a41e14216e2d8ee8.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_索尼┃资源_bf07f9106a9cb641.json",
-      "format": "有效影视 JSON",
-      "bytes": 10481,
-      "sha256": "0b9897e503f1b2d5b20161b067de13099c30eebdd87caa77ede8045045909922",
-      "mirror_count": 1
-    },
-    {
-      "id": "21a40f09aca3ef24",
-      "key": "宝盒 - 猫眼┃资源",
-      "name": "宝盒 - 猫眼┃资源",
-      "status": "命名快照已更新",
-      "source_url": "https://api.maoyanapi.top/api.php/provide/vod",
-      "source_file": "sources/collected/api/d6abf09efcd48c6d.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_猫眼┃资源_21a40f09aca3ef24.json",
-      "format": "有效影视 JSON",
-      "bytes": 13204,
-      "sha256": "e7db9b3609acb5a4086dace8dc2967c3ebf83a63e8e5911620b2292a695c4f2f",
-      "mirror_count": 1
-    },
-    {
-      "id": "6d1b91eea673017b",
-      "key": "宝盒 - 豪华┃资源",
-      "name": "宝盒 - 豪华┃资源",
-      "status": "命名快照已更新",
-      "source_url": "https://hhzyapi.com/api.php/provide/vod/",
-      "source_file": "sources/collected/api/53a607284792fa5d.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_豪华┃资源_6d1b91eea673017b.json",
-      "format": "有效影视 JSON",
-      "bytes": 10183,
-      "sha256": "c39414aaab2e8d7109707a135474f3fcd79c4defa7450d1c669c1c92b56dd544",
+      "bytes": 10368,
+      "sha256": "163039aef68fcd1d1175a4991fac57d56b3dd56fdff85c9e96c7e5d0738b8bfe",
       "mirror_count": 1
     },
     {
@@ -1968,8 +1916,60 @@
       "source_file": "sources/collected/api/f006022d1f5ad904.json",
       "saved_file": "sources/collected/api_named/宝盒_-_百度┃资源_db83e1d18ec0d458.json",
       "format": "有效影视 JSON",
-      "bytes": 9253,
-      "sha256": "d6919f6f9cf16a7e10ef0a6868273e8bb149aa584d75666a49a2552736b2d038",
+      "bytes": 9467,
+      "sha256": "dcfb113be2239c0bc2020b2bfbe6e8831781eb07228bd870a2520e29ce16e80f",
+      "mirror_count": 1
+    },
+    {
+      "id": "bf07f9106a9cb641",
+      "key": "宝盒 - 索尼┃资源",
+      "name": "宝盒 - 索尼┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://suoniapi.com/api.php/provide/vod/",
+      "source_file": "sources/collected/api/a41e14216e2d8ee8.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_索尼┃资源_bf07f9106a9cb641.json",
+      "format": "有效影视 JSON",
+      "bytes": 9995,
+      "sha256": "a2e9411c20e524dfda5e8d560aa28643ea9e1466a275931f2918c4a2e05df286",
+      "mirror_count": 1
+    },
+    {
+      "id": "c7e8affa7c7a62d0",
+      "key": "宝盒 - 第一┃资源",
+      "name": "宝盒 - 第一┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://caiji.diyizy.net/api.php/provide/vod/",
+      "source_file": "sources/collected/api/a31f7325647c23e5.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_第一┃资源_c7e8affa7c7a62d0.json",
+      "format": "有效影视 JSON",
+      "bytes": 8480,
+      "sha256": "21e9b7000e47e394959922af1df9fcc4d29cc30f3a10c60b3f761d8aa0db63c4",
+      "mirror_count": 1
+    },
+    {
+      "id": "6d1b91eea673017b",
+      "key": "宝盒 - 豪华┃资源",
+      "name": "宝盒 - 豪华┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://hhzyapi.com/api.php/provide/vod/",
+      "source_file": "sources/collected/api/53a607284792fa5d.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_豪华┃资源_6d1b91eea673017b.json",
+      "format": "有效影视 JSON",
+      "bytes": 10331,
+      "sha256": "f5f288ad976344d3c985559d10b03ab7d10bcbd7b3adb66917d7b41a63871152",
+      "mirror_count": 1
+    },
+    {
+      "id": "a6c9abf6263cbc90",
+      "key": "宝盒 - 牛牛┃资源",
+      "name": "宝盒 - 牛牛┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "source_file": "sources/collected/api/77045629d3afd14d.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_牛牛┃资源_a6c9abf6263cbc90.json",
+      "format": "有效影视 JSON",
+      "bytes": 9616,
+      "sha256": "9d2e09c2d5dddb0b57e16f2034c94274fd8997581e1a42b3bee494e8fcdba3f3",
       "mirror_count": 1
     },
     {
@@ -1987,6 +1987,19 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
+      "id": "21a40f09aca3ef24",
+      "key": "宝盒 - 猫眼┃资源",
+      "name": "宝盒 - 猫眼┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://api.maoyanapi.top/api.php/provide/vod",
+      "source_file": "sources/collected/api/d6abf09efcd48c6d.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_猫眼┃资源_21a40f09aca3ef24.json",
+      "format": "有效影视 JSON",
+      "bytes": 13091,
+      "sha256": "5ddd82ef1b1decbcc6b4a3d2957ce6406b11da658dac99ed948d914239171641",
+      "mirror_count": 1
+    },
+    {
       "id": "62a36a98a12b653b",
       "key": "宝盒 - 闪电┃资源",
       "name": "宝盒 - 闪电┃资源",
@@ -1995,21 +2008,8 @@
       "source_file": "sources/collected/api/1639ff6282072f66.json",
       "saved_file": "sources/collected/api_named/宝盒_-_闪电┃资源_62a36a98a12b653b.json",
       "format": "有效影视 JSON",
-      "bytes": 9771,
-      "sha256": "0571b1f3ff069b384365d791175cc1a069da59d898e6957ec3902880f538a29b",
-      "mirror_count": 1
-    },
-    {
-      "id": "0c0425f180e3de24",
-      "key": "哈吉米 - 🌼如意┃影视🌼",
-      "name": "哈吉米 - 🌼如意┃影视🌼",
-      "status": "命名快照已更新",
-      "source_url": "http://cj.rycjapi.com/api.php/provide/vod",
-      "source_file": "sources/collected/api/b21f656b2bad47bf.json",
-      "saved_file": "sources/collected/api_named/哈吉米_-_🌼如意┃影视🌼_0c0425f180e3de24.json",
-      "format": "有效影视 JSON",
-      "bytes": 9309,
-      "sha256": "cde7bf4aba1a2b57a2700f29ffde00eed5356a17f46fa28ce5c1f7aacbabc8ba",
+      "bytes": 9616,
+      "sha256": "1e4647346686e21deb803194804f2e487978ab5827d987a2da9e66ea0df05da3",
       "mirror_count": 1
     },
     {
@@ -2021,21 +2021,8 @@
       "source_file": "sources/collected/api/51aa00ef91ff6bc7.json",
       "saved_file": "sources/collected/api_named/宝盒_-_量子┃资源_9d9aac62919b2217.json",
       "format": "有效影视 JSON",
-      "bytes": 19133,
-      "sha256": "d42642b33659b86406a96ab7c2e5478983422b7571a09e9dca56393f0d11668f",
-      "mirror_count": 1
-    },
-    {
-      "id": "1119b06442d69433",
-      "key": "宝盒 - 非凡┃镜像",
-      "name": "宝盒 - 非凡┃镜像",
-      "status": "命名快照已更新",
-      "source_url": "http://ffzy5.tv/api.php/provide/vod/",
-      "source_file": "sources/collected/api/fb79b60be4543e1b.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_非凡┃镜像_1119b06442d69433.json",
-      "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 17167,
+      "sha256": "00fc5282392af0a0ace36679db99c24eaaa39f5e52e9d82bb01f320f501870cd",
       "mirror_count": 1
     },
     {
@@ -2047,47 +2034,8 @@
       "source_file": "sources/collected/api/8fe638e5377da484.json",
       "saved_file": "sources/collected/api_named/宝盒_-_速播┃资源_1fa868abd8ed9703.json",
       "format": "有效影视 JSON",
-      "bytes": 9866,
-      "sha256": "2736cadb6a7932318cfa25c582bea566c2eeb7175ae1ba5fa9e7defebfb16157",
-      "mirror_count": 1
-    },
-    {
-      "id": "8a91b09fe7b4888f",
-      "key": "小马 - 红牛资源(切)",
-      "name": "小马 - 红牛资源(切)",
-      "status": "命名快照已更新",
-      "source_url": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "source_file": "sources/collected/api/8a1fb74978507ba8.json",
-      "saved_file": "sources/collected/api_named/小马_-_红牛资源(切)_8a91b09fe7b4888f.json",
-      "format": "有效影视 JSON",
-      "bytes": 8905,
-      "sha256": "d9a87dca13a8beb971d8d06cfbbf5d435a574c2b17b5aba070244906502d1aa5",
-      "mirror_count": 1
-    },
-    {
-      "id": "f0ad86d69fcac926",
-      "key": "宝盒 - 茅台┃资源",
-      "name": "宝盒 - 茅台┃资源",
-      "status": "命名快照已更新",
-      "source_url": "https://caiji.maotaizy.cc/api.php/provide/vod/",
-      "source_file": "sources/collected/api/b169e355d3c3890b.json",
-      "saved_file": "sources/collected/api_named/宝盒_-_茅台┃资源_f0ad86d69fcac926.json",
-      "format": "有效影视 JSON",
-      "bytes": 11249,
-      "sha256": "70c51c4c066efefcb54832d6560647e2d9b335b2344371a289c3d256486216a5",
-      "mirror_count": 1
-    },
-    {
-      "id": "9976ae518fdc4d76",
-      "key": "小马 - 新浪资源(切)",
-      "name": "小马 - 新浪资源(切)",
-      "status": "命名快照已更新",
-      "source_url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
-      "source_file": "sources/collected/api/1d627a77e697536d.json",
-      "saved_file": "sources/collected/api_named/小马_-_新浪资源(切)_9976ae518fdc4d76.json",
-      "format": "有效影视 JSON",
-      "bytes": 10694,
-      "sha256": "a0cb52f6544a5fe97b621f58e710121517c53323216a8e4d5e5e143226c69a14",
+      "bytes": 10002,
+      "sha256": "064a68a1f2788761cb77d5ed775aa2c2ab20573901bd84f17257bc2017d2beb3",
       "mirror_count": 1
     },
     {
@@ -2099,8 +2047,47 @@
       "source_file": "sources/collected/api/84655fc4705b3afa.json",
       "saved_file": "sources/collected/api_named/宝盒_-_非凡┃资源_9101b4f443dcc85d.json",
       "format": "有效影视 JSON",
-      "bytes": 8565,
-      "sha256": "ccf63481f341367eb3e00570e59444e2f658597aab1300f23cb9a03ab69762f5",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
+      "mirror_count": 1
+    },
+    {
+      "id": "1119b06442d69433",
+      "key": "宝盒 - 非凡┃镜像",
+      "name": "宝盒 - 非凡┃镜像",
+      "status": "命名快照已更新",
+      "source_url": "http://ffzy5.tv/api.php/provide/vod/",
+      "source_file": "sources/collected/api/fb79b60be4543e1b.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_非凡┃镜像_1119b06442d69433.json",
+      "format": "有效影视 JSON",
+      "bytes": 9022,
+      "sha256": "193a361ae814e39762942f194804bf37e0571372901aa509bea84b45d4ef17e8",
+      "mirror_count": 1
+    },
+    {
+      "id": "8a91b09fe7b4888f",
+      "key": "小马 - 红牛资源(切)",
+      "name": "小马 - 红牛资源(切)",
+      "status": "命名快照已更新",
+      "source_url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "source_file": "sources/collected/api/8a1fb74978507ba8.json",
+      "saved_file": "sources/collected/api_named/小马_-_红牛资源(切)_8a91b09fe7b4888f.json",
+      "format": "有效影视 JSON",
+      "bytes": 9045,
+      "sha256": "f7942f9f22ba9ef47b72b791a16d8b40f55c9bce73a9309047576d55a6c1ba71",
+      "mirror_count": 1
+    },
+    {
+      "id": "9976ae518fdc4d76",
+      "key": "小马 - 新浪资源(切)",
+      "name": "小马 - 新浪资源(切)",
+      "status": "命名快照已更新",
+      "source_url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "source_file": "sources/collected/api/1d627a77e697536d.json",
+      "saved_file": "sources/collected/api_named/小马_-_新浪资源(切)_9976ae518fdc4d76.json",
+      "format": "有效影视 JSON",
+      "bytes": 10838,
+      "sha256": "a7227715fc2c3895cbd81eea9d8d24473ec1dd031ee360bd472c9fea2c6bda58",
       "mirror_count": 1
     },
     {
@@ -2118,6 +2105,19 @@
       "detail": "当前没有有效影视 JSON/XML 镜像"
     },
     {
+      "id": "f0ad86d69fcac926",
+      "key": "宝盒 - 茅台┃资源",
+      "name": "宝盒 - 茅台┃资源",
+      "status": "命名快照已更新",
+      "source_url": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+      "source_file": "sources/collected/api/b169e355d3c3890b.json",
+      "saved_file": "sources/collected/api_named/宝盒_-_茅台┃资源_f0ad86d69fcac926.json",
+      "format": "有效影视 JSON",
+      "bytes": 12433,
+      "sha256": "dec953949834fa4b7e5ef445aa875d50dd90f566fbd489e5fb3a767054b30a69",
+      "mirror_count": 1
+    },
+    {
       "id": "593fa4ceb817c066",
       "key": "心魔 - ❤iku 资源",
       "name": "心魔 - ❤iku 资源",
@@ -2126,21 +2126,8 @@
       "source_file": "sources/collected/api/c732045a4d3583f3.json",
       "saved_file": "sources/collected/api_named/心魔_-_❤iku_资源_593fa4ceb817c066.json",
       "format": "有效影视 JSON",
-      "bytes": 10332,
-      "sha256": "5dcf955f74df7a37d70c97854db5d292ecb9a3f7b06bfbe7dc9da136dad5e569",
-      "mirror_count": 1
-    },
-    {
-      "id": "8a1539cdcc463da7",
-      "key": "小马 - ️天堂┃采集",
-      "name": "小马 - ️天堂┃采集",
-      "status": "命名快照已更新",
-      "source_url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-      "source_file": "sources/collected/api/4b444a59887fe542.json",
-      "saved_file": "sources/collected/api_named/小马_-_️天堂┃采集_8a1539cdcc463da7.json",
-      "format": "有效影视 JSON",
-      "bytes": 8465,
-      "sha256": "1c4272464055e1cb08e6c1d2851a9cbf9aa346792817e90920f061932b54a36e",
+      "bytes": 10513,
+      "sha256": "41571f457ae8d3721302183fdf0283891cea1ea6ea2ec7de8c89292ecd1024ff",
       "mirror_count": 1
     },
     {
@@ -2152,8 +2139,8 @@
       "source_file": "sources/collected/api/2b2debda0c735b18.json",
       "saved_file": "sources/collected/api_named/心魔_-_❤新浪资源_4b6d3458d442bfdd.json",
       "format": "有效影视 JSON",
-      "bytes": 10694,
-      "sha256": "a0cb52f6544a5fe97b621f58e710121517c53323216a8e4d5e5e143226c69a14",
+      "bytes": 10838,
+      "sha256": "a7227715fc2c3895cbd81eea9d8d24473ec1dd031ee360bd472c9fea2c6bda58",
       "mirror_count": 1
     },
     {
@@ -2165,8 +2152,8 @@
       "source_file": "sources/collected/api/5c5e4a13ae8134d5.json",
       "saved_file": "sources/collected/api_named/裤佬线路_-_👖奈飞_4a17d60585e88a3f.json",
       "format": "有效影视 JSON",
-      "bytes": 9766,
-      "sha256": "e65c1859f881b235507c71645b9ab07188abfe10868a6f2eabca84a53d803be0",
+      "bytes": 9879,
+      "sha256": "380ad704a68bf2e8a3ab6c2ebfefa4865eea636b3eb3853d52f44cf828b13de2",
       "mirror_count": 1
     },
     {
@@ -2178,8 +2165,8 @@
       "source_file": "sources/collected/api/e56b4e88ecb5cdb7.json",
       "saved_file": "sources/collected/api_named/裤佬线路_-_👖体育_a6631fdc57dc2f66.json",
       "format": "有效影视 JSON",
-      "bytes": 3334,
-      "sha256": "259847eebdbdef6be2feb1a8783b1d8514995baf7179911c963248e611db616a",
+      "bytes": 3398,
+      "sha256": "44bc5cd5a5e0d472c63f2ea37592ab8e4851063fb926fec71c919ff5fa3f0d94",
       "mirror_count": 1
     },
     {
@@ -2193,6 +2180,19 @@
       "format": "有效影视 JSON",
       "bytes": 265839,
       "sha256": "51ab12af4c02e5ea78d91ef028729ab58e51028fdb70a8883ebb668a3b12fdd5",
+      "mirror_count": 1
+    },
+    {
+      "id": "8a1539cdcc463da7",
+      "key": "小马 - ️天堂┃采集",
+      "name": "小马 - ️天堂┃采集",
+      "status": "命名快照已更新",
+      "source_url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+      "source_file": "sources/collected/api/4b444a59887fe542.json",
+      "saved_file": "sources/collected/api_named/小马_-_️天堂┃采集_8a1539cdcc463da7.json",
+      "format": "有效影视 JSON",
+      "bytes": 8646,
+      "sha256": "484c6c7f32defee05a094a9c7ea3dfa67e12b6f430f7d64eaeb6319d459cb517",
       "mirror_count": 1
     },
     {

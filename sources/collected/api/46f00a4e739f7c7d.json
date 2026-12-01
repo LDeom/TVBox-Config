@@ -104,12 +104,12 @@
             "v": "美国"
           },
           {
-            "n": "泰国",
-            "v": "泰国"
-          },
-          {
             "n": "韩国",
             "v": "韩国"
+          },
+          {
+            "n": "泰国",
+            "v": "泰国"
           },
           {
             "n": "日本",
@@ -140,8 +140,8 @@
             "v": "德国"
           },
           {
-            "n": "中国香港",
-            "v": "中国香港"
+            "n": "法国",
+            "v": "法国"
           },
           {
             "n": "其他",
@@ -170,12 +170,12 @@
             "v": "英语"
           },
           {
-            "n": "泰语",
-            "v": "泰语"
-          },
-          {
             "n": "韩语",
             "v": "韩语"
+          },
+          {
+            "n": "泰语",
+            "v": "泰语"
           },
           {
             "n": "日语",
@@ -194,16 +194,16 @@
             "v": "德语"
           },
           {
+            "n": "法语",
+            "v": "法语"
+          },
+          {
+            "n": "葡萄牙语",
+            "v": "葡萄牙语"
+          },
+          {
             "n": "乌克兰语",
             "v": "乌克兰语"
-          },
-          {
-            "n": "云南方言",
-            "v": "云南方言"
-          },
-          {
-            "n": "挪威语",
-            "v": "挪威语"
           },
           {
             "n": "其他",
@@ -280,16 +280,16 @@
             "v": "巴勒斯坦"
           },
           {
+            "n": "意大利",
+            "v": "意大利"
+          },
+          {
             "n": "澳大利亚",
             "v": "澳大利亚"
           },
           {
             "n": "瑞典",
             "v": "瑞典"
-          },
-          {
-            "n": "中国台湾",
-            "v": "中国台湾"
           },
           {
             "n": "其他",
@@ -350,8 +350,8 @@
             "v": "德语"
           },
           {
-            "n": "泰语",
-            "v": "泰语"
+            "n": "意大利语",
+            "v": "意大利语"
           },
           {
             "n": "其他",
@@ -434,12 +434,12 @@
             "v": "英国"
           },
           {
-            "n": "比利时",
-            "v": "比利时"
-          },
-          {
             "n": "美国",
             "v": "美国"
+          },
+          {
+            "n": "比利时",
+            "v": "比利时"
           },
           {
             "n": "韩国",
@@ -1388,229 +1388,229 @@
   "limit": 20,
   "list": [
     {
-      "vod_id": 162013,
-      "vod_name": "Final Table",
-      "type_id": 4,
-      "type_name": "韩剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:22",
-      "vod_remarks": "第11集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/57670266f5bf7ff7f4c8237c43a19081.jpg"
-    },
-    {
-      "vod_id": 160099,
-      "vod_name": "赤裸裸的人们",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:17",
-      "vod_remarks": "第1集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/6aee659a8cf62d5c49d803cc9a731dd2.jpg"
-    },
-    {
-      "vod_id": 116266,
-      "vod_name": "爱情来了",
-      "type_id": 4,
-      "type_name": "韩剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:17",
-      "vod_remarks": "第34集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/ea8de97469924aa3b47879df2e402d56.jpg"
-    },
-    {
-      "vod_id": 165083,
-      "vod_name": "仙契寄相思",
+      "vod_id": 42207,
+      "vod_name": "试婚之热恋99天",
       "type_id": 7,
       "type_name": "内地剧",
       "vod_en": "",
-      "vod_time": "2026-11-30 10:30:09",
-      "vod_remarks": "第30集",
+      "vod_time": "2026-12-01 22:16:37",
+      "vod_remarks": "第22集",
       "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/993560d2b244b3cb6e2a2e7670679ac5.jpg"
+      "vod_pic": "https://image.jinyingimage.com/cover/14506ccc39f3552b05392398d45abbb7.jpg"
     },
     {
-      "vod_id": 164929,
-      "vod_name": "武姬",
+      "vod_id": 41497,
+      "vod_name": "妈咪的反攻",
       "type_id": 7,
       "type_name": "内地剧",
       "vod_en": "",
-      "vod_time": "2026-11-30 10:30:09",
-      "vod_remarks": "第50集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/292b9e9da10f3fc9225a06e3e3ffc4d0.jpg"
-    },
-    {
-      "vod_id": 164742,
-      "vod_name": "岁岁沉香",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:08",
-      "vod_remarks": "第4-5集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/c2072c057847ed5a2ca9d24e7dd42199.jpg"
-    },
-    {
-      "vod_id": 163582,
-      "vod_name": "爱的烙印",
-      "type_id": 6,
-      "type_name": "马泰剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:08",
-      "vod_remarks": "第4集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/39a36fdd76f2cd7411c750a0ad0f169e.jpg"
-    },
-    {
-      "vod_id": 160726,
-      "vod_name": "百日谎言",
-      "type_id": 4,
-      "type_name": "韩剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:08",
-      "vod_remarks": "第16集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/1b1be34c4476c897faf8a6aa057b71fc.jpg"
-    },
-    {
-      "vod_id": 162624,
-      "vod_name": "驯养守则",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:06",
-      "vod_remarks": "第7集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/7f967c4848b836aa4e6fefc713fab472.jpg"
-    },
-    {
-      "vod_id": 94131,
-      "vod_name": "丰臣兄弟！",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:06",
-      "vod_remarks": "第46集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/b3138bf81ff6d061582b8fd0d9930410.jpg"
-    },
-    {
-      "vod_id": 161437,
-      "vod_name": "兄妹2026",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:04",
-      "vod_remarks": "第6集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/075db2497f6f4b61e6425a314922f98d.jpg"
-    },
-    {
-      "vod_id": 164097,
-      "vod_name": "文武",
-      "type_id": 4,
-      "type_name": "韩剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:03",
-      "vod_remarks": "第5集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/68456e3809873ac25fb9abe946bd1173.jpg"
-    },
-    {
-      "vod_id": 163583,
-      "vod_name": "尤金尼亚之谜",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:03",
-      "vod_remarks": "第4集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/1c8cc6d467760545b486208e721596bb.jpg"
-    },
-    {
-      "vod_id": 158418,
-      "vod_name": "卧龙2026",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:03",
-      "vod_remarks": "第10集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/0ab5272275d1bc8042643ef8d5fca88f.jpg"
-    },
-    {
-      "vod_id": 160525,
-      "vod_name": "你却爱着一个他",
-      "type_id": 6,
-      "type_name": "马泰剧",
-      "vod_en": "",
-      "vod_time": "2026-11-30 10:30:03",
+      "vod_time": "2026-12-01 22:16:27",
       "vod_remarks": "第16集",
       "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/67ba0252fff6842349617790ed19ae54.jpg"
+      "vod_pic": "https://image.jinyingimage.com/cover/7557aef40693366829fce69032565292.jpg"
     },
     {
-      "vod_id": 164520,
-      "vod_name": "无声的回响",
+      "vod_id": 40646,
+      "vod_name": "机界战队全开者（粤语版）",
+      "type_id": 5,
+      "type_name": "日剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:16:10",
+      "vod_remarks": "第32集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/eaac44eefff218557692720f8a56af4e.jpg"
+    },
+    {
+      "vod_id": 40008,
+      "vod_name": "小两口",
       "type_id": 7,
       "type_name": "内地剧",
       "vod_en": "",
-      "vod_time": "2026-11-29 20:48:11",
-      "vod_remarks": "第14集已完结",
+      "vod_time": "2026-12-01 22:16:09",
+      "vod_remarks": "第32集",
       "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/c2adb611e82778f8b819e9370dcd7ef2.jpg"
+      "vod_pic": "https://image.jinyingimage.com/cover/630a1e2b96fd0b0216e3a30b53eaa6c7.jpg"
     },
     {
-      "vod_id": 164101,
-      "vod_name": "十万狂花入梦来",
+      "vod_id": 38924,
+      "vod_name": "爸爸、妈妈、爷爷、奶奶、外公",
       "type_id": 7,
       "type_name": "内地剧",
       "vod_en": "",
-      "vod_time": "2026-11-29 20:48:11",
-      "vod_remarks": "第25集",
+      "vod_time": "2026-12-01 22:15:12",
+      "vod_remarks": "第21集",
       "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/837723c0c725813343482681d8d3582d.jpg"
+      "vod_pic": "https://image.jinyingimage.com/cover/640230229f8270b2d23ff0f572d7620d.jpg"
     },
     {
-      "vod_id": 163578,
-      "vod_name": "异能研究所第二季",
+      "vod_id": 38314,
+      "vod_name": "暴风新娘",
+      "type_id": 6,
+      "type_name": "马泰剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:15:09",
+      "vod_remarks": "第66集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/aa8dc00b3a8fbf453c81333106766cb7.jpg"
+    },
+    {
+      "vod_id": 42557,
+      "vod_name": "母亲",
+      "type_id": 4,
+      "type_name": "韩剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:13:51",
+      "vod_remarks": "第11集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/bd76216ab6325a6355d8caa07e5cbfec.jpg"
+    },
+    {
+      "vod_id": 74762,
+      "vod_name": "张震讲故事2015",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:13:49",
+      "vod_remarks": "第12集完结",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/12749d55934e4f4f66441f0d56663d41.jpg"
+    },
+    {
+      "vod_id": 39838,
+      "vod_name": "绝战",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:13:49",
+      "vod_remarks": "第31集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/6a9db63ae8404d3ee8a207c8fb0e29f6.jpg"
+    },
+    {
+      "vod_id": 94110,
+      "vod_name": "羞耻第四季法国版",
       "type_id": 2,
       "type_name": "欧美剧",
       "vod_en": "",
-      "vod_time": "2026-11-29 20:48:11",
-      "vod_remarks": "第4集",
+      "vod_time": "2026-12-01 22:08:00",
+      "vod_remarks": "第3集",
       "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/59e7c2996d55239b97610016fa4bd46c.jpg"
+      "vod_pic": "https://image.jinyingimage.com/cover/57fcde0e1e570f34863aa8c7b9d9f5d7.jpg"
     },
     {
-      "vod_id": 160837,
-      "vod_name": "赤裸的心",
+      "vod_id": 43046,
+      "vod_name": "锦心似玉",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:06:17",
+      "vod_remarks": "第45集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/25fa2d39a0143f1f30c36eece145a526.jpg"
+    },
+    {
+      "vod_id": 158822,
+      "vod_name": "无间道2",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:05:54",
+      "vod_remarks": "第12集已完结",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/a7efee65c6b77c9a43e7aa59587f6c7e.jpg"
+    },
+    {
+      "vod_id": 164770,
+      "vod_name": "庶女2026",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:05:17",
+      "vod_remarks": "第16集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/02778864181102e24f3e4a6c808e7b7a.jpg"
+    },
+    {
+      "vod_id": 165085,
+      "vod_name": "黑境",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:05:17",
+      "vod_remarks": "第13集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/b6d7d5a13b7a7d4caecc4e8177c3a656.jpg"
+    },
+    {
+      "vod_id": 161020,
+      "vod_name": "十六夜膳房",
       "type_id": 5,
       "type_name": "日剧",
       "vod_en": "",
-      "vod_time": "2026-11-29 20:48:11",
-      "vod_remarks": "第8集",
+      "vod_time": "2026-12-01 22:05:17",
+      "vod_remarks": "第5集",
       "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/3203c2cc45642fd235ba5d1fc3d98a08.jpg"
+      "vod_pic": "https://image.jinyingimage.com/cover/c5c9d4efdc02bcef9379e0ee4bd861eb.jpg"
     },
     {
-      "vod_id": 157825,
-      "vod_name": "假面骑士麦斯",
-      "type_id": 5,
-      "type_name": "日剧",
+      "vod_id": 165472,
+      "vod_name": "Amici",
+      "type_id": 2,
+      "type_name": "欧美剧",
       "vod_en": "",
-      "vod_time": "2026-11-29 20:48:11",
+      "vod_time": "2026-12-01 22:05:16",
+      "vod_remarks": "第2集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/a2c18fb090ffa411fa2058215e3dab44.jpg"
+    },
+    {
+      "vod_id": 165173,
+      "vod_name": "风生水起",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:05:16",
       "vod_remarks": "第12集",
       "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/fc55487a91436579fcfb8c493c7f9c1c.jpg"
+      "vod_pic": "https://image.jinyingimage.com/cover/ba967ad9076f9aa571c325a8b029bdac.jpg"
+    },
+    {
+      "vod_id": 165242,
+      "vod_name": "反诈对决",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:05:16",
+      "vod_remarks": "第10集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/41e9d5296cd3d931a5b4ab449f2df220.jpg"
+    },
+    {
+      "vod_id": 165306,
+      "vod_name": "笑探太平镇",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:05:16",
+      "vod_remarks": "第8集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/7dda6a98ceccf08dc8ca349f1d42fa67.jpg"
+    },
+    {
+      "vod_id": 165174,
+      "vod_name": "追捕",
+      "type_id": 7,
+      "type_name": "内地剧",
+      "vod_en": "",
+      "vod_time": "2026-12-01 22:05:16",
+      "vod_remarks": "第23集",
+      "vod_play_from": "",
+      "vod_pic": "https://image.jinyingimage.com/cover/6344fd7127b3d2a3f34a61d17c522d53.jpg"
     }
   ],
   "msg": "数据列表",
   "page": 1,
   "pagecount": 759,
-  "recordcount": 15167,
-  "total": 15167
+  "recordcount": 15175,
+  "total": 15175
 }

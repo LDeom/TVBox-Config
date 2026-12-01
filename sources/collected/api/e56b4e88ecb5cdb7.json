@@ -5,28 +5,32 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_中NBL",
-      "type_name": "中NBL"
+      "type_id": "league_国王杯",
+      "type_name": "国王杯"
     },
     {
-      "type_id": "league_乌克超",
-      "type_name": "乌克超"
+      "type_id": "league_世女欧预",
+      "type_name": "世女欧预"
     },
     {
-      "type_id": "league_亚美超",
-      "type_name": "亚美超"
+      "type_id": "league_以超",
+      "type_name": "以超"
     },
     {
-      "type_id": "league_印度甲",
-      "type_name": "印度甲"
+      "type_id": "league_罗杯",
+      "type_name": "罗杯"
     },
     {
-      "type_id": "league_韩女甲",
-      "type_name": "韩女甲"
+      "type_id": "league_荷兰杯",
+      "type_name": "荷兰杯"
     },
     {
-      "type_id": "league_印班超",
-      "type_name": "印班超"
+      "type_id": "league_国际友谊",
+      "type_name": "国际友谊"
+    },
+    {
+      "type_id": "league_英甲",
+      "type_name": "英甲"
     },
     {
       "type_id": "replay_all",
@@ -41,63 +45,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L13",
-      "vod_name": "中NBL 杭州经纬 vs 烟台白燕 - 直播13",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4d8d48f38dc2c2e9ee303a77d6e58b55.png",
+      "vod_id": "L22",
+      "vod_name": "世女欧预 威尔士女足 vs 挪威女足 - 直播22",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f9fb93a024f35bb85e0970756d07e0c.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L214",
-      "vod_name": "中NBL 杭州经纬 vs 烟台白燕 - 原声10",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4d8d48f38dc2c2e9ee303a77d6e58b55.png",
+      "vod_id": "L222",
+      "vod_name": "世女欧预 威尔士女足 vs 挪威女足 - 原声18",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f9fb93a024f35bb85e0970756d07e0c.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L4",
-      "vod_name": "乌克超 库德里夫卡 vs 哈尔科夫冶金 - 直播4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/93a284afbe83abb6ce3cfb28479988cd.png",
+      "vod_id": "L20",
+      "vod_name": "世女欧预 瑞士女足 vs 奥地利女足 - 直播20",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/18bfa58cec251d741a90f41ab86c763b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L210",
+      "vod_name": "世女欧预 瑞士女足 vs 奥地利女足 - 原声6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/18bfa58cec251d741a90f41ab86c763b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L23",
+      "vod_name": "世女欧预 苏格兰女足 vs 瑞典女足 - 直播23",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/c432976945dc8b1ac46792dfa97ea068.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L215",
+      "vod_name": "世女欧预 苏格兰女足 vs 瑞典女足 - 原声11",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/c432976945dc8b1ac46792dfa97ea068.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L16",
+      "vod_name": "以超 佩塔提科 vs 佩塔提克瓦工人 - 直播16",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/334bb2a4cd69a776d7f7b464138f5369.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L232",
+      "vod_name": "以超 佩塔提科 vs 佩塔提克瓦工人 - 原声28",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/334bb2a4cd69a776d7f7b464138f5369.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L15",
+      "vod_name": "以超 耶路撒冷工人 vs 海法工人 - 直播15",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f608c4370fc8cdd54d2072bf4e1d4f1a.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L205",
-      "vod_name": "乌克超 库德里夫卡 vs 哈尔科夫冶金 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/93a284afbe83abb6ce3cfb28479988cd.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L12",
-      "vod_name": "亚美超 萨达拉帕特 vs 阿拉拉特亚美尼亚 - 直播12",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/03491477df0be4052e5d93e4b0295a0a.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L213",
-      "vod_name": "亚美超 萨达拉帕特 vs 阿拉拉特亚美尼亚 - 原声9",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/03491477df0be4052e5d93e4b0295a0a.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L3",
-      "vod_name": "印度甲 斯雷尼迪FC vs 喀拉拉邦 - 直播3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ac0943dbb5e9a5b3efa8fe762e23330e.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L212",
-      "vod_name": "印度甲 斯雷尼迪FC vs 喀拉拉邦 - 原声8",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ac0943dbb5e9a5b3efa8fe762e23330e.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L2",
-      "vod_name": "印班超 阿格尼普拉 vs 卡纳塔卡启动 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e29b3acb01197b457489523c7fef32a5.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L11",
-      "vod_name": "韩女甲 友利银行女篮 vs 新韩银行大鸟女篮 - 直播11",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png",
+      "vod_name": "以超 耶路撒冷工人 vs 海法工人 - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f608c4370fc8cdd54d2072bf4e1d4f1a.png",
       "vod_remarks": "直播中"
     }
   ]
