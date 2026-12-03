@@ -2,69 +2,189 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 9580,
+  "pagecount": 9586,
   "limit": "20",
-  "total": 191589,
+  "total": 191708,
   "list": [
     {
-      "vod_id": 214684,
-      "vod_name": "核潜密令",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "heqianmiling",
-      "vod_time": "2026-12-02 22:03:21",
-      "vod_remarks": "第7集完结",
-      "vod_play_from": "okm3u8,wjm3u8,kcm3u8,1080zyk,sdm3u8,ffm3u8,jinyingm3u8,hnm3u8,lzm3u8"
+      "vod_id": 214875,
+      "vod_name": "目击者约瑟芬",
+      "type_id": 21,
+      "type_name": "剧情片",
+      "vod_en": "mujizheyuesefen",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "HD中字",
+      "vod_play_from": "1080zyk,ffm3u8"
     },
     {
-      "vod_id": 214630,
-      "vod_name": "斯嘉丽小姐探案集第七季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "sijialixiaojietananjidiqiji",
-      "vod_time": "2026-12-02 22:03:21",
-      "vod_remarks": "第1集",
-      "vod_play_from": "lzm3u8,ffm3u8,wjm3u8,1080zyk,kcm3u8,okm3u8,sdm3u8,hnm3u8,jinyingm3u8"
+      "vod_id": 212423,
+      "vod_name": "百分百娱乐",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "baifenbaiyule",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261201期",
+      "vod_play_from": "lzm3u8,ffm3u8"
     },
     {
-      "vod_id": 212934,
-      "vod_name": "碰撞搜查线第二季",
+      "vod_id": 212420,
+      "vod_name": "我孩子的恋爱第三季",
+      "type_id": 23,
+      "type_name": "日韩综艺",
+      "vod_en": "wohaizidelianaidisanji",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "1080zyk,ffm3u8"
+    },
+    {
+      "vod_id": 211502,
+      "vod_name": "只是营业而已",
       "type_id": 15,
       "type_name": "日韩剧",
-      "vod_en": "pengzhuangsouchaxiandierji",
-      "vod_time": "2026-12-02 22:03:21",
-      "vod_remarks": "第6集",
-      "vod_play_from": "wjm3u8,kcm3u8,okm3u8,sdm3u8,ffm3u8,jinyingm3u8,hnm3u8,lzm3u8,1080zyk"
+      "vod_en": "zhishiyingyeeryi",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第05集",
+      "vod_play_from": "1080zyk,wjm3u8,kcm3u8,sdm3u8,okm3u8,ffm3u8,jinyingm3u8,hnm3u8,lzm3u8"
     },
     {
-      "vod_id": 211319,
-      "vod_name": "最后锁定的只有你",
-      "type_id": 30,
-      "type_name": "海外剧",
-      "vod_en": "zuihousuodingdezhiyouni",
-      "vod_time": "2026-12-02 22:03:21",
-      "vod_remarks": "第5集",
-      "vod_play_from": "lzm3u8,1080zyk,ffm3u8,wjm3u8,kcm3u8,okm3u8,sdm3u8,jinyingm3u8,hnm3u8"
-    },
-    {
-      "vod_id": 207379,
-      "vod_name": "绑架游戏2026",
+      "vod_id": 207906,
+      "vod_name": "我与你在一起的理由第二季～造访关岛的8名男女的10天～",
       "type_id": 15,
       "type_name": "日韩剧",
-      "vod_en": "bangjiayouxi2026",
-      "vod_time": "2026-12-02 22:03:21",
-      "vod_remarks": "第9集",
-      "vod_play_from": "1080zyk,ffm3u8,jinyingm3u8,hnm3u8,lzm3u8"
+      "vod_en": "woyunizaiyiqideliyoudierjizaofangguandaode8mingnannvde10tian",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第09集",
+      "vod_play_from": "1080zyk,ffm3u8"
     },
     {
-      "vod_id": 196462,
-      "vod_name": "家庭关系证明书",
+      "vod_id": 207684,
+      "vod_name": "小麦与黄油与复仇",
       "type_id": 15,
       "type_name": "日韩剧",
-      "vod_en": "jiatingguanxizhengmingshu",
-      "vod_time": "2026-12-02 22:03:21",
-      "vod_remarks": "第91集",
-      "vod_play_from": "hnm3u8,ffm3u8,jinyingm3u8,wjm3u8,1080zyk,sdm3u8,kcm3u8,okm3u8,lzm3u8"
+      "vod_en": "xiaomaiyuhuangyouyufuchou",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第09集",
+      "vod_play_from": "1080zyk,ffm3u8,lzm3u8,okm3u8,wjm3u8,kcm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 207662,
+      "vod_name": "假面教师：从妻子离世的那天起",
+      "type_id": 15,
+      "type_name": "日韩剧",
+      "vod_en": "jiamianjiaoshicongqizilishidenatianqi",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第09集",
+      "vod_play_from": "wjm3u8,ffm3u8,kcm3u8,okm3u8,sdm3u8,1080zyk"
+    },
+    {
+      "vod_id": 206186,
+      "vod_name": "妈妈发疯了",
+      "type_id": 15,
+      "type_name": "日韩剧",
+      "vod_en": "mamafafengliao",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第48集",
+      "vod_play_from": "wjm3u8,ffm3u8,kcm3u8,sdm3u8,okm3u8,jinyingm3u8,hnm3u8,1080zyk,lzm3u8"
+    },
+    {
+      "vod_id": 81000,
+      "vod_name": "百变智多星",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "baibianzhiduoxing",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,ffm3u8,sdm3u8,lzm3u8,1080zyk,kcm3u8,okm3u8"
+    },
+    {
+      "vod_id": 74830,
+      "vod_name": "阿姐万岁",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "ajiewansui",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,sdm3u8,kcm3u8,lzm3u8,ffm3u8,1080zyk,okm3u8"
+    },
+    {
+      "vod_id": 22351,
+      "vod_name": "黄金渔场",
+      "type_id": 23,
+      "type_name": "日韩综艺",
+      "vod_en": "huangjinyuchang",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,sdm3u8,lzm3u8,ffm3u8,kcm3u8,1080zyk,okm3u8"
+    },
+    {
+      "vod_id": 22316,
+      "vod_name": "美凤有约",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "meifengyouyue",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,kcm3u8,lzm3u8,ffm3u8,1080zyk,sdm3u8,okm3u8"
+    },
+    {
+      "vod_id": 22211,
+      "vod_name": "命运好好玩",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "mingyunhaohaowan",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,kcm3u8,lzm3u8,ffm3u8,sdm3u8,1080zyk,okm3u8"
+    },
+    {
+      "vod_id": 22116,
+      "vod_name": "11点热吵店",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "11dianrechaodian",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,kcm3u8,lzm3u8,ffm3u8,sdm3u8,1080zyk,okm3u8"
+    },
+    {
+      "vod_id": 22115,
+      "vod_name": "娱乐百分百",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "yulebaifenbai",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,kcm3u8,ffm3u8,sdm3u8,1080zyk,okm3u8,lzm3u8"
+    },
+    {
+      "vod_id": 22114,
+      "vod_name": "女人我最大",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "nvrenwozuida",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,kcm3u8,lzm3u8,ffm3u8,sdm3u8,1080zyk,okm3u8"
+    },
+    {
+      "vod_id": 22113,
+      "vod_name": "型男大主厨",
+      "type_id": 24,
+      "type_name": "港台综艺",
+      "vod_en": "xingnandazhuchu",
+      "vod_time": "2026-12-04 03:00:58",
+      "vod_remarks": "更新至第20261202期",
+      "vod_play_from": "wjm3u8,kcm3u8,lzm3u8,ffm3u8,sdm3u8,1080zyk,okm3u8"
+    },
+    {
+      "vod_id": 214937,
+      "vod_name": "盛唐无邪",
+      "type_id": 6,
+      "type_name": "动作片",
+      "vod_en": "shengtangwuxie",
+      "vod_time": "2026-12-04 03:00:57",
+      "vod_remarks": "HD国语",
+      "vod_play_from": "wjm3u8,kcm3u8,okm3u8,sdm3u8,hnm3u8,jinyingm3u8,ffm3u8"
     },
     {
       "vod_id": 214804,
@@ -72,29 +192,9 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "mijujianbao",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第8集",
+      "vod_time": "2026-12-04 03:00:57",
+      "vod_remarks": "更新至第12集",
       "vod_play_from": "wjm3u8,lzm3u8,hnm3u8,ffm3u8,kcm3u8,okm3u8,jinyingm3u8,sdm3u8,1080zyk"
-    },
-    {
-      "vod_id": 214803,
-      "vod_name": "错嫁仇门",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "cuojiachoumen",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第17集已完结",
-      "vod_play_from": "wjm3u8,hnm3u8,lzm3u8,ffm3u8,kcm3u8,okm3u8,sdm3u8,jinyingm3u8"
-    },
-    {
-      "vod_id": 214789,
-      "vod_name": "坏猴子第二季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "huaihouzidierji",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第1集",
-      "vod_play_from": "wjm3u8,ffm3u8,kcm3u8,sdm3u8,okm3u8,hnm3u8,jinyingm3u8,lzm3u8,1080zyk"
     },
     {
       "vod_id": 214644,
@@ -102,109 +202,9 @@
       "type_id": 63,
       "type_name": "短剧",
       "vod_en": "tasiwushan",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第08集",
+      "vod_time": "2026-12-04 03:00:57",
+      "vod_remarks": "更新至第10集",
       "vod_play_from": "lzm3u8,1080zyk,ffm3u8,wjm3u8,hnm3u8,kcm3u8,okm3u8,sdm3u8,jinyingm3u8"
-    },
-    {
-      "vod_id": 214636,
-      "vod_name": "第五名发家",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "diwumingfajia",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第06集",
-      "vod_play_from": "lzm3u8,ffm3u8,1080zyk,hnm3u8,jinyingm3u8,wjm3u8,okm3u8,kcm3u8,sdm3u8"
-    },
-    {
-      "vod_id": 214163,
-      "vod_name": "反诈对决",
-      "type_id": 63,
-      "type_name": "短剧",
-      "vod_en": "fanzhaduijue",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第14集",
-      "vod_play_from": "lzm3u8,hnm3u8,jinyingm3u8,1080zyk,wjm3u8,kcm3u8,okm3u8,sdm3u8,ffm3u8"
-    },
-    {
-      "vod_id": 214062,
-      "vod_name": "笑探太平镇",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "xiaotantaipingzhen",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第12集",
-      "vod_play_from": "lzm3u8,1080zyk,wjm3u8,ffm3u8,kcm3u8,okm3u8,sdm3u8,hnm3u8,jinyingm3u8"
-    },
-    {
-      "vod_id": 214059,
-      "vod_name": "风生水起",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "fengshengshuiqi",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第16集",
-      "vod_play_from": "lzm3u8,wjm3u8,ffm3u8,jinyingm3u8,hnm3u8,kcm3u8,okm3u8,sdm3u8,1080zyk"
-    },
-    {
-      "vod_id": 213868,
-      "vod_name": "黑境",
-      "type_id": 63,
-      "type_name": "短剧",
-      "vod_en": "heijing",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第15集",
-      "vod_play_from": "lzm3u8,hnm3u8,kcm3u8,okm3u8,1080zyk,wjm3u8,sdm3u8,jinyingm3u8,ffm3u8"
-    },
-    {
-      "vod_id": 213866,
-      "vod_name": "不为人知的故事",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "buweirenzhidegushi",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第12集",
-      "vod_play_from": "1080zyk,lzm3u8,hnm3u8,ffm3u8,jinyingm3u8,kcm3u8,wjm3u8,sdm3u8,okm3u8"
-    },
-    {
-      "vod_id": 213038,
-      "vod_name": "基督山伯爵夫人",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "jidushanbojuefuren",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第8集完结",
-      "vod_play_from": "1080zyk,wjm3u8,kcm3u8,okm3u8,sdm3u8,ffm3u8,hnm3u8,jinyingm3u8,lzm3u8"
-    },
-    {
-      "vod_id": 211327,
-      "vod_name": "一杆入魂第二季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "yiganruhundierji",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第6集",
-      "vod_play_from": "wjm3u8,ffm3u8,kcm3u8,okm3u8,sdm3u8,1080zyk,hnm3u8,jinyingm3u8,lzm3u8"
-    },
-    {
-      "vod_id": 209400,
-      "vod_name": "深夜食堂6",
-      "type_id": 15,
-      "type_name": "日韩剧",
-      "vod_en": "shenyeshitang6",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第7集",
-      "vod_play_from": "1080zyk,wjm3u8,kcm3u8,sdm3u8,ffm3u8,okm3u8,jinyingm3u8,lzm3u8,hnm3u8"
-    },
-    {
-      "vod_id": 208545,
-      "vod_name": "伊吕波的跨时代之恋",
-      "type_id": 15,
-      "type_name": "日韩剧",
-      "vod_en": "yilvbodekuashidaizhilian",
-      "vod_time": "2026-12-02 22:03:20",
-      "vod_remarks": "第8集",
-      "vod_play_from": "okm3u8,wjm3u8,ffm3u8,sdm3u8,kcm3u8,lzm3u8,1080zyk,jinyingm3u8,hnm3u8"
     }
   ],
   "class": [
