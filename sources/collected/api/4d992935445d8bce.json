@@ -5,32 +5,36 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_国王杯",
-      "type_name": "国王杯"
+      "type_id": "league_NCAA",
+      "type_name": "NCAA"
     },
     {
-      "type_id": "league_世女欧预",
-      "type_name": "世女欧预"
+      "type_id": "league_巴西甲",
+      "type_name": "巴西甲"
     },
     {
-      "type_id": "league_以超",
-      "type_name": "以超"
+      "type_id": "league_NBA",
+      "type_name": "NBA"
     },
     {
-      "type_id": "league_罗杯",
-      "type_name": "罗杯"
+      "type_id": "league_哥伦甲",
+      "type_name": "哥伦甲"
     },
     {
-      "type_id": "league_荷兰杯",
-      "type_name": "荷兰杯"
+      "type_id": "league_玻利甲",
+      "type_name": "玻利甲"
     },
     {
-      "type_id": "league_国际友谊",
-      "type_name": "国际友谊"
+      "type_id": "league_美职业",
+      "type_name": "美职业"
     },
     {
-      "type_id": "league_英甲",
-      "type_name": "英甲"
+      "type_id": "league_阿乙",
+      "type_name": "阿乙"
+    },
+    {
+      "type_id": "league_阿根廷杯",
+      "type_name": "阿根廷杯"
     },
     {
       "type_id": "replay_all",
@@ -45,63 +49,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L22",
-      "vod_name": "世女欧预 威尔士女足 vs 挪威女足 - 直播22",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f9fb93a024f35bb85e0970756d07e0c.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L222",
-      "vod_name": "世女欧预 威尔士女足 vs 挪威女足 - 原声18",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f9fb93a024f35bb85e0970756d07e0c.png",
+      "vod_id": "L409",
+      "vod_name": "NBA 掘金 vs 76人 - 中文解说5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L20",
-      "vod_name": "世女欧预 瑞士女足 vs 奥地利女足 - 直播20",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/18bfa58cec251d741a90f41ab86c763b.png",
+      "vod_name": "NBA 掘金 vs 76人 - 直播20",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L210",
-      "vod_name": "世女欧预 瑞士女足 vs 奥地利女足 - 原声6",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/18bfa58cec251d741a90f41ab86c763b.png",
+      "vod_id": "L220",
+      "vod_name": "NBA 掘金 vs 76人 - 原声16",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L23",
-      "vod_name": "世女欧预 苏格兰女足 vs 瑞典女足 - 直播23",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/c432976945dc8b1ac46792dfa97ea068.png",
+      "vod_id": "L413",
+      "vod_name": "NBA 湖人 vs 鹈鹕 - 中文解说9",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L215",
-      "vod_name": "世女欧预 苏格兰女足 vs 瑞典女足 - 原声11",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/c432976945dc8b1ac46792dfa97ea068.png",
+      "vod_id": "L21",
+      "vod_name": "NBA 灰熊 vs 活塞 - 直播21",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L16",
-      "vod_name": "以超 佩塔提科 vs 佩塔提克瓦工人 - 直播16",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/334bb2a4cd69a776d7f7b464138f5369.png",
+      "vod_id": "L219",
+      "vod_name": "NBA 灰熊 vs 活塞 - 原声15",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/3f82122a48e98eaccc5e71307eba801a.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L232",
-      "vod_name": "以超 佩塔提科 vs 佩塔提克瓦工人 - 原声28",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/334bb2a4cd69a776d7f7b464138f5369.png",
+      "vod_id": "L411",
+      "vod_name": "NBA 猛龙 vs 马刺 - 中文解说7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5305d1a7b721b5bef418041eff53ba82.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L15",
-      "vod_name": "以超 耶路撒冷工人 vs 海法工人 - 直播15",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f608c4370fc8cdd54d2072bf4e1d4f1a.png",
+      "vod_id": "L410",
+      "vod_name": "NBA 黄蜂 vs 凯尔特人 - 中文解说6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L205",
-      "vod_name": "以超 耶路撒冷工人 vs 海法工人 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f608c4370fc8cdd54d2072bf4e1d4f1a.png",
+      "vod_id": "L22",
+      "vod_name": "NBA 黄蜂 vs 凯尔特人 - 直播22",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L231",
+      "vod_name": "NBA 黄蜂 vs 凯尔特人 - 原声27",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png",
       "vod_remarks": "直播中"
     }
   ]

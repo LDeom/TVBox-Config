@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T19:38:10.316244+00:00",
+  "generated_at": "2026-12-03T00:46:13.445516+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
   "valid_config_count": 49,
   "failed_config_count": 27,
   "tested_vod_api_count": 102,
-  "valid_vod_api_count": 67,
+  "valid_vod_api_count": 65,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x75cc08448ce0>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x71700ce6f860>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -801,10 +801,8 @@
       "api": "http://ffzy.tv/api.php/provide/vod/",
       "type": "1",
       "group": "小马",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
+      "status": "HTTP失败",
+      "http": 403
     },
     {
       "name": "影视 | 索尼[直连]",
@@ -938,7 +936,7 @@
       "type": "1",
       "group": "心魔",
       "status": "请求失败",
-      "detail": "域名解析或 URL 校验失败：[Errno -2] Name or service not known",
+      "detail": "域名解析或 URL 校验失败：[Errno -3] Temporary failure in name resolution",
       "valid": false
     },
     {
@@ -978,7 +976,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 413549921128 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 587608420395 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1312,10 +1310,8 @@
       "api": "http://ffzy1.tv/api.php/provide/vod/",
       "type": "1",
       "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
+      "status": "HTTP失败",
+      "http": 403
     },
     {
       "name": "🌼虎牙┃采集🌼",
@@ -1332,7 +1328,7 @@
       "group": "哈吉米",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 387671606549 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 614643386722 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
