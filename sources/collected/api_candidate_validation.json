@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T00:46:13.445516+00:00",
+  "generated_at": "2026-12-04T03:23:00.175917+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
   "valid_config_count": 49,
   "failed_config_count": 27,
   "tested_vod_api_count": 102,
-  "valid_vod_api_count": 65,
+  "valid_vod_api_count": 66,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -222,7 +222,7 @@
       "group": "潇洒",
       "url": "https://9877.kstore.space/AnotherD/api.json",
       "status": "配置读取失败",
-      "detail": "HTTP 502"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "潇洒",
@@ -234,7 +234,7 @@
       "group": "潇洒",
       "url": "https://9877.kstore.space/ONE/one.json",
       "status": "配置读取失败",
-      "detail": "HTTP 502"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "嗨哥魔改",
@@ -306,7 +306,7 @@
       "group": "分享者",
       "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "status": "配置读取失败",
-      "detail": "Invalid control character at: line 352 column 219 (char 10535)"
+      "detail": "HTTP 请求失败：ConnectionError: HTTPConnectionPool(host='hucongrong.web3v.work', port=80): Max retries exceeded with url: /%E9%A3%8E%E6%B0%B4/fxz/fxz.json (Caused by NewConnectionError(\"HTTPConnection(host='hucongrong.web3v.work', port=80): Fail"
     },
     {
       "group": "传说",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x71700ce6f860>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7fb3ca152a20>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -801,8 +801,10 @@
       "api": "http://ffzy.tv/api.php/provide/vod/",
       "type": "1",
       "group": "小马",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "影视 | 索尼[直连]",
@@ -907,10 +909,8 @@
       "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "格式异常",
-      "http": 200,
-      "detail": "<!DOCTYPE html>\r <html lang=\"x-default\">\r <head>\r     <meta charset=\"UTF-8\">\r     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r     <t",
-      "valid": false
+      "status": "HTTP失败",
+      "http": 403
     },
     {
       "name": "❤无尽资源",
@@ -935,8 +935,9 @@
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "请求失败",
-      "detail": "域名解析或 URL 校验失败：[Errno -3] Temporary failure in name resolution",
+      "status": "格式异常",
+      "http": 200,
+      "detail": "<!-- 171742756459 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -976,7 +977,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 587608420395 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 155000390139 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1144,10 +1145,8 @@
       "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "格式异常",
-      "http": 200,
-      "detail": "<!DOCTYPE html>\r <html lang=\"x-default\">\r <head>\r     <meta charset=\"UTF-8\">\r     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r     <t",
-      "valid": false
+      "status": "HTTP失败",
+      "http": 403
     },
     {
       "name": "ikun | 采集",
@@ -1174,10 +1173,9 @@
       "api": "https://www.lovedan.net/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
+      "status": "请求失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='www.lovedan.net', port=443): Read timed out. (read timeout=7.0)",
+      "valid": false
     },
     {
       "name": "四圈 | 采集",
@@ -1310,8 +1308,10 @@
       "api": "http://ffzy1.tv/api.php/provide/vod/",
       "type": "1",
       "group": "哈吉米",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "🌼虎牙┃采集🌼",
@@ -1328,7 +1328,7 @@
       "group": "哈吉米",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 614643386722 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 958093746493 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1404,7 +1404,7 @@
       "type": "1",
       "group": "FongMI线路",
       "status": "请求失败",
-      "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='haiwaikan.com', port=443): Max retries exceeded with url: /api.php/provide/vod?ac=list (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed",
+      "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='haiwaikan.com', port=443): Max retries exceeded with url: /api.php/provide/vod?ac=list (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
       "valid": false
     },
     {
