@@ -2,9 +2,9 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 3288,
+  "pagecount": 3291,
   "limit": 20,
-  "total": 65746,
+  "total": 65801,
   "list": [
     {
       "vod_id": 766,
@@ -12,39 +12,9 @@
       "type_id": 4,
       "type_name": "动漫",
       "vod_en": "xiaominghewaixingalvdegaoxiaorichang",
-      "vod_time": "2026-12-04 03:00:10",
-      "vod_remarks": "更新至447集",
+      "vod_time": "2026-12-05 08:05:07",
+      "vod_remarks": "更新至448集",
       "vod_play_from": "youku"
-    },
-    {
-      "vod_id": 301,
-      "vod_name": "金牌调解",
-      "type_id": 3,
-      "type_name": "综艺",
-      "vod_en": "jinpaidiaojie",
-      "vod_time": "2026-12-04 03:00:09",
-      "vod_remarks": "更新至2016-06-11期",
-      "vod_play_from": "qq,qiyi"
-    },
-    {
-      "vod_id": 239,
-      "vod_name": "大医本草堂",
-      "type_id": 3,
-      "type_name": "综艺",
-      "vod_en": "dayibencaotang",
-      "vod_time": "2026-12-04 03:00:09",
-      "vod_remarks": "更新至2022-12-31期",
-      "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 62424,
-      "vod_name": "唐三与小舞的日常",
-      "type_id": 4,
-      "type_name": "动漫",
-      "vod_en": "tangsanyuxiaowuderichang",
-      "vod_time": "2026-12-04 03:00:08",
-      "vod_remarks": "更新至147集/共212集",
-      "vod_play_from": "qiyi"
     },
     {
       "vod_id": 141,
@@ -52,9 +22,19 @@
       "type_id": 4,
       "type_name": "动漫",
       "vod_en": "kaixinchuichui",
-      "vod_time": "2026-12-04 03:00:08",
+      "vod_time": "2026-12-05 08:05:05",
       "vod_remarks": "连载中",
       "vod_play_from": "bilibili,qiyi,youku,mgtv,qq"
+    },
+    {
+      "vod_id": 62424,
+      "vod_name": "唐三与小舞的日常",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "tangsanyuxiaowuderichang",
+      "vod_time": "2026-12-05 08:05:04",
+      "vod_remarks": "更新至150集/共212集",
+      "vod_play_from": "qiyi"
     },
     {
       "vod_id": 59745,
@@ -62,9 +42,19 @@
       "type_id": 3,
       "type_name": "综艺",
       "vod_en": "aiqingbaoweizhan2026",
-      "vod_time": "2026-12-04 03:00:07",
+      "vod_time": "2026-12-05 08:05:04",
       "vod_remarks": "更新至20260820期",
       "vod_play_from": "qiyi,youku"
+    },
+    {
+      "vod_id": 239,
+      "vod_name": "大医本草堂",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "dayibencaotang",
+      "vod_time": "2026-12-05 08:05:03",
+      "vod_remarks": "更新至2022-12-31期",
+      "vod_play_from": "qiyi"
     },
     {
       "vod_id": 127,
@@ -72,7 +62,7 @@
       "type_id": 3,
       "type_name": "综艺",
       "vod_en": "disandiaojieshi",
-      "vod_time": "2026-12-04 03:00:04",
+      "vod_time": "2026-12-05 08:05:03",
       "vod_remarks": "更新至2017-08-05期",
       "vod_play_from": "qq,qiyi"
     },
@@ -82,39 +72,29 @@
       "type_id": 4,
       "type_name": "动漫",
       "vod_en": "jiamianqishiZZZ",
-      "vod_time": "2026-12-04 03:00:03",
+      "vod_time": "2026-12-05 08:05:01",
       "vod_remarks": "已完结, 全50话",
       "vod_play_from": "qq,qiyi,bilibili"
     },
     {
-      "vod_id": 18260,
-      "vod_name": "风生水起",
+      "vod_id": 9711,
+      "vod_name": "追捕",
       "type_id": 13,
       "type_name": "国产剧",
-      "vod_en": "fengshengshuiqi",
-      "vod_time": "2026-12-04 03:00:03",
-      "vod_remarks": "更新至17集/共24集",
-      "vod_play_from": "youku,qq,bilibili,qiyi"
+      "vod_en": "zhuibo",
+      "vod_time": "2026-12-05 08:05:01",
+      "vod_remarks": "全剧集",
+      "vod_play_from": "qq,youku,qiyi,mgtv"
     },
     {
-      "vod_id": 61018,
-      "vod_name": "逆天邪神年番",
-      "type_id": 4,
-      "type_name": "动漫",
-      "vod_en": "nitianxieshennianfan",
-      "vod_time": "2026-12-03 23:20:02",
-      "vod_remarks": "更新至66集/共82集",
-      "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 1999,
-      "vod_name": "逆天邪神动态漫画",
-      "type_id": 4,
-      "type_name": "动漫",
-      "vod_en": "nitianxieshendongtaimanhua",
-      "vod_time": "2026-12-03 23:15:02",
-      "vod_remarks": "384集全",
-      "vod_play_from": "qiyi"
+      "vod_id": 65646,
+      "vod_name": "先出发再说",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "xianchufazaishuo",
+      "vod_time": "2026-12-04 22:25:03",
+      "vod_remarks": "更新至2026-12-04期期",
+      "vod_play_from": "mgtv"
     },
     {
       "vod_id": 65645,
@@ -122,8 +102,8 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "gulefenghualu",
-      "vod_time": "2026-12-03 22:20:01",
-      "vod_remarks": "更新至12集",
+      "vod_time": "2026-12-04 22:20:02",
+      "vod_remarks": "更新至14集",
       "vod_play_from": "qq,mgtv"
     },
     {
@@ -132,19 +112,9 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "tieshenbaobiao",
-      "vod_time": "2026-12-03 22:20:01",
+      "vod_time": "2026-12-04 22:20:02",
       "vod_remarks": "全剧集",
       "vod_play_from": "qiyi,mgtv"
-    },
-    {
-      "vod_id": 63913,
-      "vod_name": "梦想改造家第13季",
-      "type_id": 3,
-      "type_name": "综艺",
-      "vod_en": "mengxianggaizaojiadi13ji",
-      "vod_time": "2026-12-03 22:20:01",
-      "vod_remarks": "",
-      "vod_play_from": "qiyi"
     },
     {
       "vod_id": 63514,
@@ -152,9 +122,29 @@
       "type_id": 4,
       "type_name": "动漫",
       "vod_en": "xuewanglailiao",
-      "vod_time": "2026-12-03 22:20:01",
-      "vod_remarks": "更新至34集",
+      "vod_time": "2026-12-04 22:20:02",
+      "vod_remarks": "更新至35集",
       "vod_play_from": "bilibili,mgtv"
+    },
+    {
+      "vod_id": 63041,
+      "vod_name": "缔灵爱水心缠",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "dilingaishuixinchan",
+      "vod_time": "2026-12-04 22:20:02",
+      "vod_remarks": "更新至19集",
+      "vod_play_from": "bilibili,mgtv"
+    },
+    {
+      "vod_id": 18260,
+      "vod_name": "风生水起",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fengshengshuiqi",
+      "vod_time": "2026-12-04 22:15:02",
+      "vod_remarks": "24集全",
+      "vod_play_from": "youku,qq,bilibili,qiyi"
     },
     {
       "vod_id": 65587,
@@ -162,7 +152,7 @@
       "type_id": 12,
       "type_name": "战争",
       "vod_en": "huanyinglailongcanguan",
-      "vod_time": "2026-12-03 22:10:06",
+      "vod_time": "2026-12-04 22:10:01",
       "vod_remarks": "2026年08月11日上映",
       "vod_play_from": "qq,youku,bilibili,qiyi"
     },
@@ -172,7 +162,7 @@
       "type_id": 6,
       "type_name": "动作",
       "vod_en": "haiyangqiyuanqihang",
-      "vod_time": "2026-12-03 22:10:06",
+      "vod_time": "2026-12-04 22:10:01",
       "vod_remarks": "2026年07月10日上映",
       "vod_play_from": "qq,youku,bilibili"
     },
@@ -182,7 +172,7 @@
       "type_id": 7,
       "type_name": "喜剧",
       "vod_en": "chuanpuladadenvwang2",
-      "vod_time": "2026-12-03 22:10:06",
+      "vod_time": "2026-12-04 22:10:01",
       "vod_remarks": "2026年04月29日上映",
       "vod_play_from": "qq,youku,bilibili"
     },
@@ -192,7 +182,7 @@
       "type_id": 7,
       "type_name": "喜剧",
       "vod_en": "jixiantaosheng",
-      "vod_time": "2026-12-03 22:10:06",
+      "vod_time": "2026-12-04 22:10:01",
       "vod_remarks": "2026年06月05日上映",
       "vod_play_from": "qq,youku,bilibili,qiyi"
     },
@@ -202,9 +192,19 @@
       "type_id": 1,
       "type_name": "电影",
       "vod_en": "baxian",
-      "vod_time": "2026-12-03 22:10:06",
+      "vod_time": "2026-12-04 22:10:01",
       "vod_remarks": "2026年07月18日上映",
       "vod_play_from": "youku,qq,bilibili,qiyi"
+    },
+    {
+      "vod_id": 59376,
+      "vod_name": "四渡",
+      "type_id": 1,
+      "type_name": "电影",
+      "vod_en": "sidu",
+      "vod_time": "2026-12-04 22:10:01",
+      "vod_remarks": "2026年06月26日上映",
+      "vod_play_from": "qq,youku,bilibili,qiyi"
     }
   ],
   "class": [

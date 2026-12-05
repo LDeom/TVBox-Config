@@ -5,48 +5,20 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_欧篮联",
-      "type_name": "欧篮联"
+      "type_id": "league_NCAA",
+      "type_name": "NCAA"
     },
     {
-      "type_id": "league_欧女杯",
-      "type_name": "欧女杯"
+      "type_id": "league_巴西甲",
+      "type_name": "巴西甲"
     },
     {
-      "type_id": "league_以超",
-      "type_name": "以超"
+      "type_id": "league_NBA",
+      "type_name": "NBA"
     },
     {
-      "type_id": "league_国王杯",
-      "type_name": "国王杯"
-    },
-    {
-      "type_id": "league_罗杯",
-      "type_name": "罗杯"
-    },
-    {
-      "type_id": "league_荷兰杯",
-      "type_name": "荷兰杯"
-    },
-    {
-      "type_id": "league_土杯",
-      "type_name": "土杯"
-    },
-    {
-      "type_id": "league_埃及联赛杯",
-      "type_name": "埃及联赛杯"
-    },
-    {
-      "type_id": "league_德篮甲",
-      "type_name": "德篮甲"
-    },
-    {
-      "type_id": "league_沙特超",
-      "type_name": "沙特超"
-    },
-    {
-      "type_id": "league_瑞典甲",
-      "type_name": "瑞典甲"
+      "type_id": "league_巴拉甲",
+      "type_name": "巴拉甲"
     },
     {
       "type_id": "replay_all",
@@ -61,63 +33,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L7",
-      "vod_name": "以超 特拉维夫工人 vs 内坦亚马卡比 - 直播7",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/27c6501fdf7add13ddbf288df88fedec.png",
+      "vod_id": "L440",
+      "vod_name": "NBA 76人 vs 老鹰 - 中文解说36",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L215",
-      "vod_name": "以超 特拉维夫工人 vs 内坦亚马卡比 - 原声11",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/27c6501fdf7add13ddbf288df88fedec.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L2",
-      "vod_name": "以超 贝尔谢巴工人 vs 萨赫宁之子 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L205",
-      "vod_name": "以超 贝尔谢巴工人 vs 萨赫宁之子 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png",
+      "vod_id": "L5",
+      "vod_name": "NBA 76人 vs 老鹰 - 直播5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L8",
-      "vod_name": "国王杯 帕索竞技俱乐部 vs 塞维利亚 - 直播8",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/82fdd2b6b0bb801ac8facfd674c2f2d3.png",
+      "vod_name": "NCAA 哈佛大学 vs 杜克大学 - 直播8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2346b82914fac9294c457adbb0f0c03a.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L216",
-      "vod_name": "国王杯 帕索竞技俱乐部 vs 塞维利亚 - 原声12",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/82fdd2b6b0bb801ac8facfd674c2f2d3.png",
+      "vod_id": "L213",
+      "vod_name": "NCAA 哈佛大学 vs 杜克大学 - 原声9",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2346b82914fac9294c457adbb0f0c03a.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L12",
+      "vod_name": "NCAA 圣玛丽山大学 vs 尼亚加拉大学 - 直播12",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/dff958a2bfb5416857285e1a9c63a9d0.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L6",
+      "vod_name": "NCAA 堪萨斯州立大学 vs 西顿霍尔大学 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/58487f1626eb35493af84773507ef678.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L209",
+      "vod_name": "NCAA 堪萨斯州立大学 vs 西顿霍尔大学 - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/58487f1626eb35493af84773507ef678.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L9",
-      "vod_name": "国王杯 皇家阿维拉 vs 赫塔菲 - 直播9",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/85dba904543baa486fb260944631ca82.png",
+      "vod_name": "NCAA 布朗大学 vs 布莱恩特大学 - 直播9",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/nece326bf80c20f40fe0575ee59892f67.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L234",
-      "vod_name": "国王杯 皇家阿维拉 vs 赫塔菲 - 原声30",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/85dba904543baa486fb260944631ca82.png",
+      "vod_id": "L7",
+      "vod_name": "NCAA 康涅狄格大学 vs 伊利诺伊大学 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1a993605a21113c926f6d3f06be12000.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L34",
-      "vod_name": "土杯 哥兹塔比 vs 埃尔吉耶斯 - 直播34",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f05792a374a09fe90bc276305f1dc1e1.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L230",
-      "vod_name": "土杯 哥兹塔比 vs 埃尔吉耶斯 - 原声26",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f05792a374a09fe90bc276305f1dc1e1.png",
+      "vod_id": "L211",
+      "vod_name": "NCAA 康涅狄格大学 vs 伊利诺伊大学 - 原声7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1a993605a21113c926f6d3f06be12000.png",
       "vod_remarks": "直播中"
     }
   ]
