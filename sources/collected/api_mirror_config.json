@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-04T03:23:00.290173+00:00",
+  "generated_at": "2026-12-05T10:57:50.901206+00:00",
   "sites": [
     {
       "key": "百度",
@@ -24,7 +24,7 @@
       "key": "非凡",
       "name": "非凡┃采集",
       "type": 0,
-      "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -399,6 +399,15 @@
       "filterable": 1
     },
     {
+      "key": "clun - 金鹰 采集 [32eb066a]",
+      "name": "clun - 金鹰 采集 [32eb066a]",
+      "type": 0,
+      "api": "https://jyzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "clun - 速播 采集 [99bb76a7]",
       "name": "clun - 速播 采集 [99bb76a7]",
       "type": 0,
@@ -408,10 +417,10 @@
       "filterable": 1
     },
     {
-      "key": "clun - 创享 采集 [46f00a4e]",
-      "name": "clun - 创享 采集 [46f00a4e]",
+      "key": "clun - 艾旦 采集 [5a4d3c4b]",
+      "name": "clun - 艾旦 采集 [5a4d3c4b]",
       "type": 0,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/?ac=list",
+      "api": "https://www.lovedan.net/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -552,6 +561,15 @@
       "filterable": 1
     },
     {
+      "key": "哈吉米 - 🌼虎牙┃采集🌼 [9cc358b6]",
+      "name": "哈吉米 - 🌼虎牙┃采集🌼 [9cc358b6]",
+      "type": 0,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "哈吉米 - 🌼魔都┃影视🌼 [358def7f]",
       "name": "哈吉米 - 🌼魔都┃影视🌼 [358def7f]",
       "type": 0,
@@ -664,6 +682,15 @@
       "name": "宝盒 - 豪华┃资源 [9726e5f8]",
       "type": 0,
       "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "宝盒 - 金鹰┃资源 [9dcae753]",
+      "name": "宝盒 - 金鹰┃资源 [9dcae753]",
+      "type": 0,
+      "api": "https://jyzyapi.com/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -849,6 +876,42 @@
       "filterable": 1
     },
     {
+      "key": "哈吉米 - 🌼光速┃资源🌼 [e6ebaeb8]",
+      "name": "哈吉米 - 🌼光速┃资源🌼 [e6ebaeb8]",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "哈吉米 - 🌼金鹰┃资源🌼 [debbe768]",
+      "name": "哈吉米 - 🌼金鹰┃资源🌼 [debbe768]",
+      "type": 0,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "哈吉米 - 烂大街 [b3cd90ba]",
+      "name": "哈吉米 - 烂大街 [b3cd90ba]",
+      "type": 0,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "心魔 - ❤光速资源 [dacde73f]",
+      "name": "心魔 - ❤光速资源 [dacde73f]",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "clu  - iku    采集",
       "name": "clu  - iku    采集",
       "type": 0,
@@ -862,15 +925,6 @@
       "name": "clu  - 优质   采集",
       "type": 0,
       "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "clu  - 创享   采集",
-      "name": "clu  - 创享   采集",
-      "type": 0,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -894,10 +948,28 @@
       "filterable": 1
     },
     {
+      "key": "clu  - 艾旦   采集",
+      "name": "clu  - 艾旦   采集",
+      "type": 0,
+      "api": "https://www.lovedan.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "clu  - 速播   采集",
       "name": "clu  - 速播   采集",
       "type": 0,
       "api": "https://subocaiji.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 金鹰   采集",
+      "name": "clu  - 金鹰   采集",
+      "type": 0,
+      "api": "https://jyzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -930,6 +1002,15 @@
       "filterable": 1
     },
     {
+      "key": "哈吉米 - 烂大街",
+      "name": "哈吉米 - 烂大街",
+      "type": 0,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "哈吉米 - 🌼如意┃影视🌼",
       "name": "哈吉米 - 🌼如意┃影视🌼",
       "type": 0,
@@ -957,10 +1038,28 @@
       "filterable": 1
     },
     {
+      "key": "哈吉米 - 🌼虎牙┃采集🌼",
+      "name": "哈吉米 - 🌼虎牙┃采集🌼",
+      "type": 0,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "哈吉米 - 🌼量子┃影视🌼",
       "name": "哈吉米 - 🌼量子┃影视🌼",
       "type": 0,
       "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "哈吉米 - 🌼金鹰┃资源🌼",
+      "name": "哈吉米 - 🌼金鹰┃资源🌼",
+      "type": 0,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1006,6 +1105,15 @@
       "name": "宝盒 - 丫丫┃资源",
       "type": 0,
       "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "宝盒 - 光速┃资源",
+      "name": "宝盒 - 光速┃资源",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1146,6 +1254,15 @@
       "filterable": 1
     },
     {
+      "key": "宝盒 - 金鹰┃资源",
+      "name": "宝盒 - 金鹰┃资源",
+      "type": 0,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "宝盒 - 闪电┃资源",
       "name": "宝盒 - 闪电┃资源",
       "type": 0,
@@ -1218,6 +1335,15 @@
       "filterable": 1
     },
     {
+      "key": "心魔 - ❤光速资源",
+      "name": "心魔 - ❤光速资源",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "心魔 - ❤新浪资源",
       "name": "心魔 - ❤新浪资源",
       "type": 0,
@@ -1256,12 +1382,12 @@
   ],
   "fallbacks": {
     "量子": [
-      "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "https://cj.lziapi.com/api.php/provide/vod/"
+      "https://cj.lziapi.com/api.php/provide/vod/",
+      "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
     ],
     "非凡": [
       "http://cj.ffzyapi.com/api.php/provide/vod",
-      "http://ffzy.tv/api.php/provide/vod/"
+      "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [
       "https://bfzyapi.com/api.php/provide/vod/?ac=list"

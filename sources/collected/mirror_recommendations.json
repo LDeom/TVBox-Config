@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-04T03:23:00.290173+00:00",
+  "generated_at": "2026-12-05T10:57:50.901206+00:00",
   "source": "local repository config files only",
   "groups": {
     "量子": {
       "preferred_url": "https://cj.lziapi.com/api.php/provide/vod",
       "fallback_urls": [
-        "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-        "https://cj.lziapi.com/api.php/provide/vod/"
+        "https://cj.lziapi.com/api.php/provide/vod/",
+        "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
       ],
       "candidates": [
         {
           "url": "https://cj.lziapi.com/api.php/provide/vod",
           "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.56,
-          "health_score": 99.16,
+          "seconds": 0.57,
+          "health_score": 99.14,
           "valid_payload": true,
           "rank": 1,
           "preferred": true
         },
         {
-          "url": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-          "status": "有效影视 XML",
+          "url": "https://cj.lziapi.com/api.php/provide/vod/",
+          "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.85,
-          "health_score": 98.72,
+          "seconds": 0.65,
+          "health_score": 99.03,
           "valid_payload": true,
           "rank": 2,
           "preferred": false
         },
         {
-          "url": "https://cj.lziapi.com/api.php/provide/vod/",
-          "status": "有效影视 JSON",
+          "url": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
+          "status": "有效影视 XML",
           "http": 200,
-          "seconds": 0.99,
-          "health_score": 98.52,
+          "seconds": 0.88,
+          "health_score": 98.68,
           "valid_payload": true,
           "rank": 3,
           "preferred": false
@@ -43,18 +43,18 @@
       "note": "仅基于影视 JSON/XML 有效性和响应时间排序；不会自动改写原始配置。"
     },
     "非凡": {
-      "preferred_url": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+      "preferred_url": "http://ffzy.tv/api.php/provide/vod/",
       "fallback_urls": [
         "http://cj.ffzyapi.com/api.php/provide/vod",
-        "http://ffzy.tv/api.php/provide/vod/"
+        "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
       ],
       "candidates": [
         {
-          "url": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
-          "status": "有效影视 XML",
+          "url": "http://ffzy.tv/api.php/provide/vod/",
+          "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.35,
-          "health_score": 99.47,
+          "seconds": 0.06,
+          "health_score": 99.91,
           "valid_payload": true,
           "rank": 1,
           "preferred": true
@@ -63,18 +63,18 @@
           "url": "http://cj.ffzyapi.com/api.php/provide/vod",
           "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.36,
-          "health_score": 99.46,
+          "seconds": 0.87,
+          "health_score": 98.69,
           "valid_payload": true,
           "rank": 2,
           "preferred": false
         },
         {
-          "url": "http://ffzy.tv/api.php/provide/vod/",
-          "status": "有效影视 JSON",
+          "url": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+          "status": "有效影视 XML",
           "http": 200,
-          "seconds": 0.52,
-          "health_score": 99.22,
+          "seconds": 0.97,
+          "health_score": 98.55,
           "valid_payload": true,
           "rank": 3,
           "preferred": false
@@ -92,8 +92,8 @@
           "url": "https://bfzyapi.com/api.php/provide/vod",
           "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.08,
-          "health_score": 99.88,
+          "seconds": 0.03,
+          "health_score": 99.95,
           "valid_payload": true,
           "rank": 1,
           "preferred": true
@@ -102,8 +102,8 @@
           "url": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
           "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.26,
-          "health_score": 99.61,
+          "seconds": 0.23,
+          "health_score": 99.66,
           "valid_payload": true,
           "rank": 2,
           "preferred": false
@@ -121,8 +121,8 @@
           "url": "https://suoniapi.com/api.php/provide/vod",
           "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.11,
-          "health_score": 99.83,
+          "seconds": 0.07,
+          "health_score": 99.89,
           "valid_payload": true,
           "rank": 1,
           "preferred": true
@@ -131,8 +131,8 @@
           "url": "https://suoniapi.com/api.php/provide/vod/at/xml/",
           "status": "有效影视 XML",
           "http": 200,
-          "seconds": 0.21,
-          "health_score": 99.69,
+          "seconds": 0.17,
+          "health_score": 99.75,
           "valid_payload": true,
           "rank": 2,
           "preferred": false
@@ -148,8 +148,8 @@
           "url": "http://www.afasu.com/api/xml.php",
           "status": "有效影视 XML",
           "http": 200,
-          "seconds": 0.21,
-          "health_score": 99.69,
+          "seconds": 0.24,
+          "health_score": 99.64,
           "valid_payload": true,
           "rank": 1,
           "preferred": true
@@ -158,7 +158,7 @@
           "url": "https://www.afasu.com/api/xml.php",
           "status": "请求失败",
           "http": "",
-          "seconds": 0.49,
+          "seconds": 0.51,
           "health_score": 0.0,
           "valid_payload": false,
           "rank": 2,
@@ -177,8 +177,8 @@
           "url": "https://bfzy2.tv/api.php/provide/vod/",
           "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.26,
-          "health_score": 99.61,
+          "seconds": 0.25,
+          "health_score": 99.62,
           "valid_payload": true,
           "rank": 1,
           "preferred": true
@@ -187,8 +187,8 @@
           "url": "https://bfzyapi.com/api.php/provide/vod/",
           "status": "有效影视 JSON",
           "http": 200,
-          "seconds": 0.29,
-          "health_score": 99.56,
+          "seconds": 0.43,
+          "health_score": 99.36,
           "valid_payload": true,
           "rank": 2,
           "preferred": false
