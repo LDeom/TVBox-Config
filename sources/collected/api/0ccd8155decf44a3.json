@@ -2,198 +2,18 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 6333,
+  "pagecount": 6335,
   "limit": "20",
-  "total": 126653,
+  "total": 126695,
   "list": [
     {
-      "vod_id": 129995,
-      "vod_name": "桃源暗鬼 ～日光?华严之泷篇～",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "taoyuananguiriguanghuayanzhilongpian",
-      "vod_time": "2026-12-05 14:44:04",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 131115,
-      "vod_name": "真田十勇士：十忍之影",
-      "type_id": 16,
-      "type_name": "日剧",
-      "vod_en": "zhentianshiyongshishirenzhiying",
-      "vod_time": "2026-12-05 14:43:59",
-      "vod_remarks": "更新第07集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 132636,
-      "vod_name": "机神战队",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "jishenzhandui",
-      "vod_time": "2026-12-05 14:43:39",
-      "vod_remarks": "更新第12集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 132205,
-      "vod_name": "名侦探学院 第十季",
+      "vod_id": 132455,
+      "vod_name": "快乐老家2",
       "type_id": 25,
       "type_name": "大陆综艺",
-      "vod_en": "mingzhentanxueyuandishiji",
-      "vod_time": "2026-12-05 14:42:48",
-      "vod_remarks": "更新20261205",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 132684,
-      "vod_name": "好好生活2026",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "haohaoshenghuo2026",
-      "vod_time": "2026-12-05 14:42:47",
-      "vod_remarks": "更新20261205",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 128931,
-      "vod_name": "花儿与少年 第八季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "huaeryushaoniandibaji",
-      "vod_time": "2026-12-05 14:42:46",
-      "vod_remarks": "更新202620260913加更版第1期",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 132311,
-      "vod_name": "声生不息·天涯共此时",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "shengshengbuxitianyagongcishi",
-      "vod_time": "2026-12-05 14:42:45",
-      "vod_remarks": "更新20261205加更版第3期",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 132609,
-      "vod_name": "不为人知的故事",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "buweirenzhidegushi",
-      "vod_time": "2026-12-05 14:42:43",
-      "vod_remarks": "更新第15集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 132880,
-      "vod_name": "第五名发家",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "diwumingfajia",
-      "vod_time": "2026-12-05 14:42:42",
-      "vod_remarks": "更新第12集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 133001,
-      "vod_name": "疾风劲草",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "jifengjincao",
-      "vod_time": "2026-12-05 14:42:39",
-      "vod_remarks": "更新第04集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 130905,
-      "vod_name": "偏爱之恋2",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "pianaizhilian2",
-      "vod_time": "2026-12-05 14:42:38",
-      "vod_remarks": "更新20261205加载中",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 131859,
-      "vod_name": "音乐缘计划3",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "yinleyuanjihua3",
-      "vod_time": "2026-12-05 14:42:37",
-      "vod_remarks": "更新20261205第5期纯享",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 130711,
-      "vod_name": "LOST10",
-      "type_id": 16,
-      "type_name": "日剧",
-      "vod_en": "LOST10",
-      "vod_time": "2026-12-05 14:42:35",
-      "vod_remarks": "更新第08集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 129998,
-      "vod_name": "小豆与小麦",
-      "type_id": 16,
-      "type_name": "日剧",
-      "vod_en": "xiaodouyuxiaomai",
-      "vod_time": "2026-12-05 14:42:34",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 129991,
-      "vod_name": "晚酌的流派5：秋?冬篇",
-      "type_id": 16,
-      "type_name": "日剧",
-      "vod_en": "wanzhuodeliupai5qiudongpian",
-      "vod_time": "2026-12-05 14:42:33",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 130062,
-      "vod_name": "东京复仇者 三天战争篇",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "dongjingfuchouzhesantianzhanzhengpian",
-      "vod_time": "2026-12-05 14:42:32",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 130007,
-      "vod_name": "多伦多法律与秩序：犯罪倾向第四季",
-      "type_id": 23,
-      "type_name": "海外剧",
-      "vod_en": "duolunduofalvyuzhixufanzuiqingxiangdisiji",
-      "vod_time": "2026-12-05 14:42:31",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 133020,
-      "vod_name": "疍家风云",
-      "type_id": 39,
-      "type_name": "动画片",
-      "vod_en": "danjiafengyun",
-      "vod_time": "2026-12-05 14:11:01",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "okm3u8"
-    },
-    {
-      "vod_id": 130761,
-      "vod_name": "造雨人第二季",
-      "type_id": 14,
-      "type_name": "欧美剧",
-      "vod_en": "zaoyurendierji",
-      "vod_time": "2026-12-05 14:10:46",
-      "vod_remarks": "更新第08集",
+      "vod_en": "kuailelaojia2",
+      "vod_time": "2026-12-06 17:20:27",
+      "vod_remarks": "更新20261206超前营业",
       "vod_play_from": "okm3u8"
     },
     {
@@ -202,8 +22,188 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "wonashimefengxiangeini",
-      "vod_time": "2026-12-05 13:06:39",
-      "vod_remarks": "更新第12集",
+      "vod_time": "2026-12-06 16:47:16",
+      "vod_remarks": "更新第14集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 132686,
+      "vod_name": "笑探太平镇",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "xiaotantaipingzhen",
+      "vod_time": "2026-12-06 16:47:00",
+      "vod_remarks": "更新第19集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 132723,
+      "vod_name": "死神恋人",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "sishenlianren",
+      "vod_time": "2026-12-06 15:40:34",
+      "vod_remarks": "更新第02集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 132609,
+      "vod_name": "不为人知的故事",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "buweirenzhidegushi",
+      "vod_time": "2026-12-06 15:39:56",
+      "vod_remarks": "更新第16集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 133001,
+      "vod_name": "疾风劲草",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "jifengjincao",
+      "vod_time": "2026-12-06 15:39:53",
+      "vod_remarks": "更新第05集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 132690,
+      "vod_name": "反诈对决",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fanzhaduijue",
+      "vod_time": "2026-12-06 15:39:40",
+      "vod_remarks": "更新第26集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 33044,
+      "vod_name": "你好星期六",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "nihaoxingqiliu",
+      "vod_time": "2026-12-06 15:39:37",
+      "vod_remarks": "更新20261206特别企划",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 133029,
+      "vod_name": "无心的婉通",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "wuxindewantong",
+      "vod_time": "2026-12-06 15:39:35",
+      "vod_remarks": "更新第02集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 131183,
+      "vod_name": "Dreamland",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "Dreamland",
+      "vod_time": "2026-12-06 15:39:34",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 130380,
+      "vod_name": "恐怖收集者",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "kongbushoujizhe",
+      "vod_time": "2026-12-06 15:39:33",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 31598,
+      "vod_name": "认识的哥哥",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "renshidegege",
+      "vod_time": "2026-12-06 15:39:32",
+      "vod_remarks": "更新20261205",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 133062,
+      "vod_name": "快跑！孩子",
+      "type_id": 12,
+      "type_name": "战争片",
+      "vod_en": "kuaipaohaizi",
+      "vod_time": "2026-12-06 15:39:24",
+      "vod_remarks": "更新HD",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 133061,
+      "vod_name": "苗寨秘事—1935",
+      "type_id": 12,
+      "type_name": "战争片",
+      "vod_en": "miaozhaimishi1935",
+      "vod_time": "2026-12-06 15:39:16",
+      "vod_remarks": "更新HD",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 133060,
+      "vod_name": "豆巴",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "douba",
+      "vod_time": "2026-12-06 15:39:09",
+      "vod_remarks": "更新HD",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 133059,
+      "vod_name": "泪光中的妈妈",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "leiguangzhongdemama",
+      "vod_time": "2026-12-06 15:39:01",
+      "vod_remarks": "更新HD",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 133058,
+      "vod_name": "哈哈哈哈哈特别篇",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "hahahahahatebiepian",
+      "vod_time": "2026-12-06 15:38:53",
+      "vod_remarks": "更新20261206第1期上",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 129206,
+      "vod_name": "打歌2026",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "dage2026",
+      "vod_time": "2026-12-06 15:38:51",
+      "vod_remarks": "更新20261206第12期精编",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 76691,
+      "vod_name": "第三调解室",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "disandiaojieshi",
+      "vod_time": "2026-12-06 15:38:50",
+      "vod_remarks": "更新202611019",
+      "vod_play_from": "okm3u8"
+    },
+    {
+      "vod_id": 32863,
+      "vod_name": "群英会2018",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "qunyinghui2018",
+      "vod_time": "2026-12-06 15:38:47",
+      "vod_remarks": "更新20261205",
       "vod_play_from": "okm3u8"
     }
   ],

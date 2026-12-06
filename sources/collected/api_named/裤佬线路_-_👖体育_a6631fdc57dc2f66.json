@@ -5,36 +5,16 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_格鲁甲",
-      "type_name": "格鲁甲"
+      "type_id": "league_土甲",
+      "type_name": "土甲"
     },
     {
-      "type_id": "league_越南甲",
-      "type_name": "越南甲"
+      "type_id": "league_乌兹超",
+      "type_name": "乌兹超"
     },
     {
-      "type_id": "league_缅甸联",
-      "type_name": "缅甸联"
-    },
-    {
-      "type_id": "league_葡甲",
-      "type_name": "葡甲"
-    },
-    {
-      "type_id": "league_越南联",
-      "type_name": "越南联"
-    },
-    {
-      "type_id": "league_VTB",
-      "type_name": "VTB"
-    },
-    {
-      "type_id": "league_亚美超",
-      "type_name": "亚美超"
-    },
-    {
-      "type_id": "league_俄超",
-      "type_name": "俄超"
+      "type_id": "league_俄甲",
+      "type_name": "俄甲"
     },
     {
       "type_id": "league_土篮超",
@@ -45,20 +25,28 @@
       "type_name": "土超"
     },
     {
+      "type_id": "league_奥乙",
+      "type_name": "奥乙"
+    },
+    {
       "type_id": "league_意青联甲",
       "type_name": "意青联甲"
     },
     {
-      "type_id": "league_白俄超",
-      "type_name": "白俄超"
+      "type_id": "league_缅甸联",
+      "type_name": "缅甸联"
+    },
+    {
+      "type_id": "league_菲州长杯",
+      "type_name": "菲州长杯"
+    },
+    {
+      "type_id": "league_越南甲",
+      "type_name": "越南甲"
     },
     {
       "type_id": "league_阿塞超",
       "type_name": "阿塞超"
-    },
-    {
-      "type_id": "league_马来超",
-      "type_name": "马来超"
     },
     {
       "type_id": "replay_all",
@@ -73,63 +61,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L19",
-      "vod_name": "VTB 海参崴迪纳摩 vs BC萨马拉 - 直播19",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6a08c80b540e8347dc07b59883d0ff24.png",
+      "vod_id": "L49",
+      "vod_name": "乌兹超 特尔梅兹 vs 库鲁维奇科坎 - 直播49",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/eb2ec2a178c9c75696459e5a9c6779d7.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L220",
-      "vod_name": "VTB 海参崴迪纳摩 vs BC萨马拉 - 原声16",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6a08c80b540e8347dc07b59883d0ff24.png",
+      "vod_id": "L223",
+      "vod_name": "乌兹超 特尔梅兹 vs 库鲁维奇科坎 - 原声19",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/eb2ec2a178c9c75696459e5a9c6779d7.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L60",
-      "vod_name": "亚美超 艾拉斯克特 vs 乌拉尔图 - 直播60",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f49e60c7362306f1ad509c846d4dc0fd.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L228",
-      "vod_name": "亚美超 艾拉斯克特 vs 乌拉尔图 - 原声24",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f49e60c7362306f1ad509c846d4dc0fd.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L1",
-      "vod_name": "俄超 阿克隆陶里亚蒂 vs 奥伦堡 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d5a6f7b99c55a87b8a47337e7fe64588.png",
+      "vod_id": "L2",
+      "vod_name": "俄甲 叶尼塞 vs 乌拉尔 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/60b57ab9fe74604224f9835b289a64dd.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L210",
-      "vod_name": "俄超 阿克隆陶里亚蒂 vs 奥伦堡 - 原声6",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d5a6f7b99c55a87b8a47337e7fe64588.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L53",
-      "vod_name": "土篮超 埃森勒 vs 皮纳尔 - 直播53",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/aaf7d289e9c8bf71d7df7b89edcd2c03.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L212",
-      "vod_name": "土篮超 埃森勒 vs 皮纳尔 - 原声8",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/aaf7d289e9c8bf71d7df7b89edcd2c03.png",
+      "vod_name": "俄甲 叶尼塞 vs 乌拉尔 - 原声6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/60b57ab9fe74604224f9835b289a64dd.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L8",
-      "vod_name": "土超 科尼亚 vs 加济安泰普 - 直播8",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png",
+      "vod_name": "土甲 开塞利体育 vs 波德鲁姆 - 直播8",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b0682ee168970ada040811b16fa9ade1.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L227",
-      "vod_name": "土超 科尼亚 vs 加济安泰普 - 原声23",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png",
+      "vod_id": "L217",
+      "vod_name": "土甲 开塞利体育 vs 波德鲁姆 - 原声13",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b0682ee168970ada040811b16fa9ade1.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L7",
+      "vod_name": "土甲 贝特曼 vs 克斯欧仁古库 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/76f8bb9319b6286ffe099b3eb1edae41.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L216",
+      "vod_name": "土甲 贝特曼 vs 克斯欧仁古库 - 原声12",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/76f8bb9319b6286ffe099b3eb1edae41.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L59",
+      "vod_name": "土篮超 费内巴切 vs 特拉布宗体育 - 直播59",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/cf529ca2b3236d084d84a8b7dac61909.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L208",
+      "vod_name": "土篮超 费内巴切 vs 特拉布宗体育 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/cf529ca2b3236d084d84a8b7dac61909.png",
       "vod_remarks": "直播中"
     }
   ]
