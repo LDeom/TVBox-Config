@@ -1,1616 +1,472 @@
 {
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 13952,
+  "limit": 20,
+  "total": 279034,
+  "list": [
+    {
+      "vod_id": 280455,
+      "vod_name": "大地赤子史来贺",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "dadichizishilaihe",
+      "vod_time": "2026-12-07 07:37:44",
+      "vod_remarks": "HD国语",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146239/poster",
+      "vod_blurb": "十一届三中全会以后,家庭联产承包责任制的推行,让农村生产力得到了极大的解放。土地分不分到农户,工厂包不包到个人?是集体走富路,还是个人奔小康?刘庄面临着痛苦的选择。史来贺一遍遍地学习十一届三中全会的公",
+      "vod_area": "大陆",
+      "vod_year": "2014",
+      "vod_score": "10.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280454,
+      "vod_name": "少男奶爸第五季",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "shaonannaibadiwuji",
+      "vod_time": "2026-12-07 07:37:44",
+      "vod_remarks": "已完结",
+      "vod_play_from": "lzm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20220925-1/a8ea8f8ef2d85a04b3078a2773fad6c8.jpg",
+      "vod_blurb": "　　ABC Family续订《少男奶爸 Baby Daddy》第五季，早前该台取消了《御姐奶爸 Melissa  Joey》。",
+      "vod_area": "美国",
+      "vod_year": "2016",
+      "vod_score": "6.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280453,
+      "vod_name": "少男奶爸第六季",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "shaonannaibadiliuji",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "已完结",
+      "vod_play_from": "lzm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20220925-1/9fca208f885d8e7e98f56be9ee2e2dbf.jpg",
+      "vod_blurb": "　　On June 27, 2016, Freeform renewed the series for a sixth season.",
+      "vod_area": "美国",
+      "vod_year": "2017",
+      "vod_score": "4.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280452,
+      "vod_name": "海洋之歌",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "haiyangzhige",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD中字|国语",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146235/poster",
+      "vod_blurb": "在一个风景如画的海中小岛，小男孩本（大卫·罗尔 David Rawle 配音）和怀有身孕的母亲布罗娜（丽莎·汉尼根 Lisa Hannigan 配音）渡过了最后一个快乐而难忘的夜晚。不久后，妹妹西尔莎",
+      "vod_area": "其它",
+      "vod_year": "2014",
+      "vod_score": "6.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280451,
+      "vod_name": "大人的旅行学",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "darendelvxingxue",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "更新至20220924",
+      "vod_play_from": "lzm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20220925-1/42143913acf95c5b784ea1fc743d3aca.jpg",
+      "vod_blurb": "　　由金钟主持人廖科溢，带领观众进入一系列大人才懂的深度玩法，以「品味」、「质感」、「轻狂」、「微奢」，作为旅游的目的。大人的旅行，不再追求跟风打卡、俗又大碗，而是以不俗气又有独特风格的方式，进入旅程",
+      "vod_area": "台湾",
+      "vod_year": "2022",
+      "vod_score": "3.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280450,
+      "vod_name": "魔鬼的精神",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "moguidejingshen",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD中字",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146232/poster",
+      "vod_blurb": "18世纪初，在喀尔巴阡山脉东边的原始丛林腹地，古老而闭塞的村庄，妙龄少女在夜晚惨遭杀害。恶魔的气息弥漫森林四处，被诅咒的土地上，邪灵降临，为当地人带来最为恐怖的噩梦。与此同时，年轻孟浪的英国科学家和制",
+      "vod_area": "俄罗斯",
+      "vod_year": "2014",
+      "vod_score": "7.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280449,
+      "vod_name": "女演员的性丑闻",
+      "type_id": 24,
+      "type_name": "伦理",
+      "vod_en": "nvyanyuandexingchouwen",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146227/poster",
+      "vod_blurb": "常识的演艺圈，性交易，否则任何作品都不支持的的情况下，为数十名高级干部和关系。那么就活不了的演艺圈中，她通过中放着，有一天秘密写的日记。新闻中，韩国演艺界的现状，与上升的性丑闻的标题，以自己的日记公开",
+      "vod_area": "韩国",
+      "vod_year": "2016",
+      "vod_score": "9.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280448,
+      "vod_name": "实习生2015",
+      "type_id": 7,
+      "type_name": "喜剧片",
+      "vod_en": "shixisheng2015",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "lzm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20220925-1/4e6519a074069e0fe641d8a302cfa522.webp",
+      "vod_blurb": "　　年近七十的本（罗伯特·德尼罗 Robert De Niro 饰）曾经是一位精明强干，事业有成的商人，最终，他还是和大部分老年人一样开始了平淡的退休生活。本对忙碌而又充实的过去无比怀念，孤独与内心里",
+      "vod_area": "美国",
+      "vod_year": "2015",
+      "vod_score": "5.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280447,
+      "vod_name": "一起去吃拉面吗？",
+      "type_id": 24,
+      "type_name": "伦理",
+      "vod_en": "yiqiquchilamianma",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146226/poster",
+      "vod_blurb": "韩国有个电影，一男送一女回家，女的说：“要不要吃个拉面再走？”（라면먹고갈래? ）是女的在暗示男的，她家没人，可以和自己回家，然后男的就上楼了，俩人就啪啪啪了。在这之后这句话就各种被暗示在送回家之后“",
+      "vod_area": "韩国",
+      "vod_year": "2016",
+      "vod_score": "4.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280446,
+      "vod_name": "入伍前夕",
+      "type_id": 24,
+      "type_name": "伦理",
+      "vod_en": "ruwuqianxi",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146225/poster",
+      "vod_blurb": "입대 3일 전. 군대를 안 갈 수 없다면 “도장”이라도 제대로 찍어야 한다는 일념으로 여기저기 들이대보는 ‘승욱’. 하지만 섹시한 과 선배 ‘소윤’도, 소개팅으로 만난 청순녀 ‘일",
+      "vod_area": "韩国",
+      "vod_year": "2016",
+      "vod_score": "2.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280445,
+      "vod_name": "欲望三姐妹",
+      "type_id": 24,
+      "type_name": "伦理",
+      "vod_en": "yuwangsanjiemei",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146223/poster",
+      "vod_blurb": "最熟悉的演员，演绎好像就发生在身边的故事。三姐妹分别有着自己独自的生活，刚刚航班落地的二姐，就来到小酒馆和姐妹们相聚。 当然，她又改不了老毛病，一进酒馆，看到帅气的男服务生就犯了花痴的毛病。三妹则是一",
+      "vod_area": "韩国",
+      "vod_year": "2016",
+      "vod_score": "1.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280444,
+      "vod_name": "妈祖的传说",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "mazudechuanshuo",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD国语",
+      "vod_play_from": "changzhangm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/146219/poster",
+      "vod_blurb": "该片讲述妈祖娘娘降生、成长、修行、得道的过程。",
+      "vod_area": "大陆",
+      "vod_year": "2014",
+      "vod_score": "10.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 280430,
+      "vod_name": "切漫画",
+      "type_id": 24,
+      "type_name": "伦理",
+      "vod_en": "qiemanhua",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "lzm3u8,changzhangm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20220926-1/de9973f016b5d8a6bd679753f2607be7.webp",
+      "vod_blurb": "剧情简介暂缺，敬请期待",
+      "vod_area": "韩国",
+      "vod_year": "2016",
+      "vod_score": "8.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 279667,
+      "vod_name": "同居的目的",
+      "type_id": 24,
+      "type_name": "伦理",
+      "vod_en": "tongjudemude",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "lzm3u8,changzhangm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20221004-1/b19395e508f1b22754bede5877f69cbd.jpg",
+      "vod_blurb": "　　为什么你们要一起生活，一起生活的目的在那里？相反，它不在那里…做爱！不要让爱有这么多的想法？互相帮助？什么共同进步？什么......什么......说完所有的，还是围绕着性。",
+      "vod_area": "韩国",
+      "vod_year": "2016",
+      "vod_score": "5.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 279188,
+      "vod_name": "足不出户",
+      "type_id": 7,
+      "type_name": "喜剧片",
+      "vod_en": "zubuchuhu",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "lzm3u8,changzhangm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20221010-1/f8e9c312ece35bfaf44bdc63d988dfe8.jpg",
+      "vod_blurb": "　　吸毒成瘾凯莉·巴克奈尔（Morgana O&#39Reilly 饰）和同伴抢劫取款机，结果被警方抓个正着。在此之后，她被法官判处家中监禁八个月。凯莉的老家位于一处偏远小镇，母亲米莉亚（Rima T",
+      "vod_area": "其它",
+      "vod_year": "2014",
+      "vod_score": "1.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 278691,
+      "vod_name": "教授大人有点甜",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "jiaoshoudarenyoudiantian",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "已完结",
+      "vod_play_from": "changzhangm3u8,lzm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/144432/poster",
+      "vod_blurb": "",
+      "vod_area": "大陆",
+      "vod_year": "2022",
+      "vod_score": "9.0",
+      "vod_serial": "24",
+      "vod_isend": 0
+    },
+    {
+      "vod_id": 278001,
+      "vod_name": "东城寿司",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "dongchengshousi",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "lzm3u8,changzhangm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20221021-1/b4f1be489cf7e13b02a878336ad18e54.jpg",
+      "vod_blurb": "　　在水果摊工作多年的墨西哥单亲妈妈胡安娜，拥有精湛的刀法和快速的调理速度，却一直无法发挥。被日本料理的精緻和执着所吸引，胡安娜决定辞职到一间日本料理店工作。就在她好不容易掌握技巧、想着大展身手时，却",
+      "vod_area": "美国",
+      "vod_year": "2014",
+      "vod_score": "7.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 267882,
+      "vod_name": "柠檬树小道",
+      "type_id": 10,
+      "type_name": "恐怖片",
+      "vod_en": "ningmengshuxiaodao",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD中字",
+      "vod_play_from": "changzhangm3u8,lzm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/119983/poster",
+      "vod_blurb": "A couple of Australians introduce three American backpackers to the local legend of Lemon Tree Passa",
+      "vod_area": "其它",
+      "vod_year": "2014",
+      "vod_score": "7.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 261457,
+      "vod_name": "妻子的噩梦",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "qizideemeng",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD中字",
+      "vod_play_from": "changzhangm3u8,lzm3u8",
+      "vod_pic": "https://p1.czzyplay.com/images/112191/poster",
+      "vod_blurb": "利兹（詹妮弗·比尔斯 Jennifer Beals 饰）一直以来都饱受精神疾病的困扰，前不久才因为精神崩溃而被送进了医院，这会儿刚刚出院不久。除了精神痛苦外，利兹和儿子以及丈夫之间的关系也很紧张。儿子",
+      "vod_area": "加拿大",
+      "vod_year": "2014",
+      "vod_score": "10.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    },
+    {
+      "vod_id": 239935,
+      "vod_name": "昆虫总动员",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "kunchongzongdongyuan",
+      "vod_time": "2026-12-07 07:37:43",
+      "vod_remarks": "HD",
+      "vod_play_from": "lzm3u8,changzhangm3u8",
+      "vod_pic": "https://p.lzp261118.com/upload/vod/20230521-1/a966ddaf265c36379db4f81105ead61d.jpg",
+      "vod_blurb": "　　在一片宁静的丛林里，在人类的行迹之下，掩藏着一个生机勃勃、热闹非凡的昆虫世界。一只瓢虫遭遇丛林各色虫类追赶，又闯入红黑蚂蚁的战争现场，亲身见证一场昆虫界的“特洛伊攻城”。影片想象力天马行空，不断抛",
+      "vod_area": "法国",
+      "vod_year": "2013",
+      "vod_score": "5.0",
+      "vod_serial": "0",
+      "vod_isend": 1
+    }
+  ],
   "class": [
     {
       "type_id": 1,
-      "type_pid": 0,
-      "type_name": "电视剧"
+      "type_name": "电影",
+      "type_pid": 0
+    },
+    {
+      "type_id": 2,
+      "type_name": "连续剧",
+      "type_pid": 0
+    },
+    {
+      "type_id": 3,
+      "type_name": "综艺",
+      "type_pid": 0
+    },
+    {
+      "type_id": 4,
+      "type_name": "动漫",
+      "type_pid": 0
+    },
+    {
+      "type_id": 5,
+      "type_name": "资讯",
+      "type_pid": 0
+    },
+    {
+      "type_id": 6,
+      "type_name": "动作片",
+      "type_pid": 1
+    },
+    {
+      "type_id": 7,
+      "type_name": "喜剧片",
+      "type_pid": 1
+    },
+    {
+      "type_id": 8,
+      "type_name": "爱情片",
+      "type_pid": 1
     },
     {
       "type_id": 9,
-      "type_pid": 0,
-      "type_name": "电影"
+      "type_name": "科幻片",
+      "type_pid": 1
     },
     {
-      "type_id": 19,
-      "type_pid": 0,
-      "type_name": "记录片"
+      "type_id": 10,
+      "type_name": "恐怖片",
+      "type_pid": 1
+    },
+    {
+      "type_id": 11,
+      "type_name": "剧情片",
+      "type_pid": 1
+    },
+    {
+      "type_id": 12,
+      "type_name": "战争片",
+      "type_pid": 1
+    },
+    {
+      "type_id": 13,
+      "type_name": "国产剧",
+      "type_pid": 2
+    },
+    {
+      "type_id": 14,
+      "type_name": "港台剧",
+      "type_pid": 2
+    },
+    {
+      "type_id": 15,
+      "type_name": "日韩剧",
+      "type_pid": 2
+    },
+    {
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "type_pid": 2
+    },
+    {
+      "type_id": 17,
+      "type_name": "公告",
+      "type_pid": 5
+    },
+    {
+      "type_id": 18,
+      "type_name": "头条",
+      "type_pid": 5
     },
     {
       "type_id": 20,
-      "type_pid": 0,
-      "type_name": "动漫"
+      "type_name": "体育",
+      "type_pid": 0
     },
     {
-      "type_id": 26,
-      "type_pid": 0,
-      "type_name": "综艺"
+      "type_id": 21,
+      "type_name": "解说",
+      "type_pid": 0
     },
     {
-      "type_id": 31,
-      "type_pid": 0,
-      "type_name": "体育赛事"
+      "type_id": 22,
+      "type_name": "演唱会",
+      "type_pid": 0
     },
     {
-      "type_id": 36,
-      "type_pid": 0,
-      "type_name": "短剧"
+      "type_id": 23,
+      "type_name": "写真",
+      "type_pid": 0
     },
     {
-      "type_id": 43,
-      "type_pid": 0,
-      "type_name": "现代都市"
+      "type_id": 24,
+      "type_name": "伦理",
+      "type_pid": 0
     },
     {
-      "type_id": 44,
-      "type_pid": 0,
-      "type_name": "穿越年代"
+      "type_id": 25,
+      "type_name": "其他",
+      "type_pid": 0
     }
-  ],
-  "code": 1,
-  "filters": {
-    "1": [
-      {
-        "key": "cid",
-        "name": "类型",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "欧美剧",
-            "v": "2"
-          },
-          {
-            "n": "香港剧",
-            "v": "3"
-          },
-          {
-            "n": "韩剧",
-            "v": "4"
-          },
-          {
-            "n": "日剧",
-            "v": "5"
-          },
-          {
-            "n": "马泰剧",
-            "v": "6"
-          },
-          {
-            "n": "内地剧",
-            "v": "7"
-          },
-          {
-            "n": "台湾剧",
-            "v": "8"
-          }
-        ]
-      },
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "泰国",
-            "v": "泰国"
-          },
-          {
-            "n": "韩国",
-            "v": "韩国"
-          },
-          {
-            "n": "法国",
-            "v": "法国"
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "乌克兰",
-            "v": "乌克兰"
-          },
-          {
-            "n": "加拿大",
-            "v": "加拿大"
-          },
-          {
-            "n": "墨西哥",
-            "v": "墨西哥"
-          },
-          {
-            "n": "德国",
-            "v": "德国"
-          },
-          {
-            "n": "中国香港",
-            "v": "中国香港"
-          },
-          {
-            "n": "大陆",
-            "v": "大陆"
-          },
-          {
-            "n": "巴西",
-            "v": "巴西"
-          },
-          {
-            "n": "意大利",
-            "v": "意大利"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "泰语",
-            "v": "泰语"
-          },
-          {
-            "n": "韩语",
-            "v": "韩语"
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "法语",
-            "v": "法语"
-          },
-          {
-            "n": "粤语",
-            "v": "粤语"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "德语",
-            "v": "德语"
-          },
-          {
-            "n": "葡萄牙语",
-            "v": "葡萄牙语"
-          },
-          {
-            "n": "乌克兰语",
-            "v": "乌克兰语"
-          },
-          {
-            "n": "云南方言",
-            "v": "云南方言"
-          },
-          {
-            "n": "意大利语",
-            "v": "意大利语"
-          },
-          {
-            "n": "挪威语",
-            "v": "挪威语"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "19": [
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "美国",
-            "v": "美国"
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "日本",
-            "v": "日本"
-          },
-          {
-            "n": "英国",
-            "v": "英国"
-          },
-          {
-            "n": "法国",
-            "v": "法国"
-          },
-          {
-            "n": "伊朗",
-            "v": "伊朗"
-          },
-          {
-            "n": "南非",
-            "v": "南非"
-          },
-          {
-            "n": "印度",
-            "v": "印度"
-          },
-          {
-            "n": "巴勒斯坦",
-            "v": "巴勒斯坦"
-          },
-          {
-            "n": "意大利",
-            "v": "意大利"
-          },
-          {
-            "n": "澳大利亚",
-            "v": "澳大利亚"
-          },
-          {
-            "n": "瑞典",
-            "v": "瑞典"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "英语",
-            "v": "英语"
-          },
-          {
-            "n": "汉语普通话",
-            "v": "汉语普通话"
-          },
-          {
-            "n": "日语",
-            "v": "日语"
-          },
-          {
-            "n": "法语",
-            "v": "法语"
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "粤语",
-            "v": "粤语"
-          },
-          {
-            "n": "西班牙语",
-            "v": "西班牙语"
-          },
-          {
-            "n": "俄语",
-            "v": "俄语"
-          },
-          {
-            "n": "四川方言",
-            "v": "四川方言"
-          },
-          {
-            "n": "德语",
-            "v": "德语"
-          },
-          {
-            "n": "意大利语",
-            "v": "意大利语"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "20": [
-      {
-        "key": "cid",
-        "name": "类型",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "动画片",
-            "v": "21"
-          },
-          {
-            "n": "中国动漫",
-            "v": "22"
-          },
-          {
-            "n": "日本动漫",
-            "v": "23"
-          },
-          {
-            "n": "欧美动漫",
-            "v": "24"
-          },
-          {
-            "n": "AI漫剧",
-            "v": "25"
-          }
-        ]
-      },
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "日本",
-            "v": "日本"
-          },
-          {
-            "n": "英国",
-            "v": "英国"
-          },
-          {
-            "n": "比利时",
-            "v": "比利时"
-          },
-          {
-            "n": "韩国",
-            "v": "韩国"
-          },
-          {
-            "n": "中国",
-            "v": "中国"
-          },
-          {
-            "n": "加拿大",
-            "v": "加拿大"
-          },
-          {
-            "n": "印度",
-            "v": "印度"
-          },
-          {
-            "n": "泰国",
-            "v": "泰国"
-          },
-          {
-            "n": "澳大利亚",
-            "v": "澳大利亚"
-          },
-          {
-            "n": "芬兰",
-            "v": "芬兰"
-          },
-          {
-            "n": "中国动漫",
-            "v": "中国动漫"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "日语",
-            "v": "日语"
-          },
-          {
-            "n": "汉语普通话",
-            "v": "汉语普通话"
-          },
-          {
-            "n": "韩语",
-            "v": "韩语"
-          },
-          {
-            "n": "中文",
-            "v": "中文"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "意大利语",
-            "v": "意大利语"
-          },
-          {
-            "n": "日本",
-            "v": "日本"
-          },
-          {
-            "n": "芬兰语",
-            "v": "芬兰语"
-          },
-          {
-            "n": "东北",
-            "v": "东北"
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "丹麦",
-            "v": "丹麦"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "26": [
-      {
-        "key": "cid",
-        "name": "类型",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "大陆综艺",
-            "v": "27"
-          },
-          {
-            "n": "日韩综艺",
-            "v": "28"
-          },
-          {
-            "n": "港台综艺",
-            "v": "29"
-          },
-          {
-            "n": "欧美综艺",
-            "v": "30"
-          }
-        ]
-      },
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "韩国",
-            "v": "韩国"
-          },
-          {
-            "n": "英国",
-            "v": "英国"
-          },
-          {
-            "n": "大陆",
-            "v": "大陆"
-          },
-          {
-            "n": "美国",
-            "v": "美国"
-          },
-          {
-            "n": "中国",
-            "v": "中国"
-          },
-          {
-            "n": "中国香港",
-            "v": "中国香港"
-          },
-          {
-            "n": "墨西哥",
-            "v": "墨西哥"
-          },
-          {
-            "n": "日本",
-            "v": "日本"
-          },
-          {
-            "n": "阿联酋",
-            "v": "阿联酋"
-          },
-          {
-            "n": "香港",
-            "v": "香港"
-          },
-          {
-            "n": "中国内地",
-            "v": "中国内地"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "韩语",
-            "v": "韩语"
-          },
-          {
-            "n": "汉语普通话",
-            "v": "汉语普通话"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "英语",
-            "v": "英语"
-          },
-          {
-            "n": "粤语",
-            "v": "粤语"
-          },
-          {
-            "n": "日语",
-            "v": "日语"
-          },
-          {
-            "n": "·普通话",
-            "v": "·普通话"
-          },
-          {
-            "n": "印地语",
-            "v": "印地语"
-          },
-          {
-            "n": "印度语",
-            "v": "印度语"
-          },
-          {
-            "n": "台语",
-            "v": "台语"
-          },
-          {
-            "n": "希腊语",
-            "v": "希腊语"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "31": [
-      {
-        "key": "cid",
-        "name": "类型",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "足球",
-            "v": "32"
-          },
-          {
-            "n": "篮球",
-            "v": "33"
-          },
-          {
-            "n": "台球",
-            "v": "34"
-          },
-          {
-            "n": "其他赛事",
-            "v": "35"
-          }
-        ]
-      },
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "美国",
-            "v": "美国"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "36": [
-      {
-        "key": "cid",
-        "name": "类型",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "古装仙侠",
-            "v": "37"
-          },
-          {
-            "n": "言情总裁",
-            "v": "38"
-          },
-          {
-            "n": "重生民国",
-            "v": "39"
-          },
-          {
-            "n": "反转爽剧",
-            "v": "40"
-          },
-          {
-            "n": "脑洞悬疑",
-            "v": "41"
-          }
-        ]
-      },
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "大陆",
-            "v": "大陆"
-          },
-          {
-            "n": "中国",
-            "v": "中国"
-          },
-          {
-            "n": "中国大陆了",
-            "v": "中国大陆了"
-          },
-          {
-            "n": "中国核动力",
-            "v": "中国核动力"
-          },
-          {
-            "n": "找打了",
-            "v": "找打了"
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "知道了",
-            "v": "知道了"
-          },
-          {
-            "n": "美国",
-            "v": "美国"
-          },
-          {
-            "n": "韩国",
-            "v": "韩国"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "全集完结",
-            "v": "全集完结"
-          },
-          {
-            "n": "普通话】",
-            "v": "普通话】"
-          },
-          {
-            "n": "汉语普通话",
-            "v": "汉语普通话"
-          },
-          {
-            "n": "英语",
-            "v": "英语"
-          },
-          {
-            "n": "韩语",
-            "v": "韩语"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "43": [
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "中国大陆··",
-            "v": "中国大陆··"
-          },
-          {
-            "n": "大陆",
-            "v": "大陆"
-          },
-          {
-            "n": "中国电科",
-            "v": "中国电科"
-          },
-          {
-            "n": "主管领导",
-            "v": "主管领导"
-          },
-          {
-            "n": "全集完结",
-            "v": "全集完结"
-          },
-          {
-            "n": "日本",
-            "v": "日本"
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "暂无简介",
-            "v": "暂无简介"
-          },
-          {
-            "n": "知道了",
-            "v": "知道了"
-          },
-          {
-            "n": "美国",
-            "v": "美国"
-          },
-          {
-            "n": "韩国",
-            "v": "韩国"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "全集完结",
-            "v": "全集完结"
-          },
-          {
-            "n": "日语",
-            "v": "日语"
-          },
-          {
-            "n": "普通会员",
-            "v": "普通会员"
-          },
-          {
-            "n": "普通版",
-            "v": "普通版"
-          },
-          {
-            "n": "普通话】",
-            "v": "普通话】"
-          },
-          {
-            "n": "普通话吧",
-            "v": "普通话吧"
-          },
-          {
-            "n": "汉语普通话",
-            "v": "汉语普通话"
-          },
-          {
-            "n": "英语",
-            "v": "英语"
-          },
-          {
-            "n": "韩语",
-            "v": "韩语"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "44": [
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "大陆",
-            "v": "大陆"
-          },
-          {
-            "n": "韩国",
-            "v": "韩国"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "普通版",
-            "v": "普通版"
-          },
-          {
-            "n": "韩语",
-            "v": "韩语"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ],
-    "9": [
-      {
-        "key": "cid",
-        "name": "类型",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "动作片",
-            "v": "11"
-          },
-          {
-            "n": "爱情片",
-            "v": "12"
-          },
-          {
-            "n": "喜剧片",
-            "v": "13"
-          },
-          {
-            "n": "科幻片",
-            "v": "14"
-          },
-          {
-            "n": "恐怖片",
-            "v": "15"
-          },
-          {
-            "n": "剧情片",
-            "v": "16"
-          },
-          {
-            "n": "战争片",
-            "v": "17"
-          },
-          {
-            "n": "预告片",
-            "v": "18"
-          }
-        ]
-      },
-      {
-        "key": "area",
-        "name": "地区",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "美国",
-            "v": "美国"
-          },
-          {
-            "n": "中国大陆",
-            "v": "中国大陆"
-          },
-          {
-            "n": "日本",
-            "v": "日本"
-          },
-          {
-            "n": "香港",
-            "v": "香港"
-          },
-          {
-            "n": "中国",
-            "v": "中国"
-          },
-          {
-            "n": "印度",
-            "v": "印度"
-          },
-          {
-            "n": "加拿大",
-            "v": "加拿大"
-          },
-          {
-            "n": "英国",
-            "v": "英国"
-          },
-          {
-            "n": "内地",
-            "v": "内地"
-          },
-          {
-            "n": "台湾",
-            "v": "台湾"
-          },
-          {
-            "n": "西班牙",
-            "v": "西班牙"
-          },
-          {
-            "n": "韩国",
-            "v": "韩国"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "language",
-        "name": "语言",
-        "value": [
-          {
-            "n": "全部",
-            "v": ""
-          },
-          {
-            "n": "英语",
-            "v": "英语"
-          },
-          {
-            "n": "普通话",
-            "v": "普通话"
-          },
-          {
-            "n": "日语",
-            "v": "日语"
-          },
-          {
-            "n": "国语",
-            "v": "国语"
-          },
-          {
-            "n": "法语",
-            "v": "法语"
-          },
-          {
-            "n": "西班牙语",
-            "v": "西班牙语"
-          },
-          {
-            "n": "韩语",
-            "v": "韩语"
-          },
-          {
-            "n": "塔加拉族语",
-            "v": "塔加拉族语"
-          },
-          {
-            "n": "泰语",
-            "v": "泰语"
-          },
-          {
-            "n": "英文",
-            "v": "英文"
-          },
-          {
-            "n": "印地语",
-            "v": "印地语"
-          },
-          {
-            "n": "印尼语",
-            "v": "印尼语"
-          },
-          {
-            "n": "其他",
-            "v": "__others__"
-          }
-        ]
-      },
-      {
-        "key": "sort",
-        "name": "排序",
-        "value": [
-          {
-            "n": "最近更新",
-            "v": "update_stamp"
-          },
-          {
-            "n": "人气",
-            "v": "hits"
-          },
-          {
-            "n": "评分",
-            "v": "score"
-          },
-          {
-            "n": "时间",
-            "v": "year"
-          }
-        ]
-      }
-    ]
-  },
-  "limit": 20,
-  "list": [
-    {
-      "vod_id": 75252,
-      "vod_name": "叛逃 粤语版",
-      "type_id": 3,
-      "type_name": "香港剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:26:23",
-      "vod_remarks": "第25集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/462cce833ceb48f959cb2ef2a41ef66a.jpg"
-    },
-    {
-      "vod_id": 74399,
-      "vod_name": "古灵精探B 粤语版",
-      "type_id": 3,
-      "type_name": "香港剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:26:16",
-      "vod_remarks": "第25集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/1fec9ca0e635a1cfbe0cf157e0e3f5e1.jpg"
-    },
-    {
-      "vod_id": 56925,
-      "vod_name": "七公主 普通话版",
-      "type_id": 3,
-      "type_name": "香港剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:26:11",
-      "vod_remarks": "第26集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/0b11c352441ba1175eb0ad051794f803.jpg"
-    },
-    {
-      "vod_id": 39207,
-      "vod_name": "古灵精探（国语版）",
-      "type_id": 3,
-      "type_name": "香港剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:26:06",
-      "vod_remarks": "第25集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/da2c3fbac23ba11ec8a1a36e31578620.jpg"
-    },
-    {
-      "vod_id": 107915,
-      "vod_name": "恶之华2026",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:24:28",
-      "vod_remarks": "第12集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/47b1cfd1beb87a1e62dff829f3016933.jpg"
-    },
-    {
-      "vod_id": 62615,
-      "vod_name": "天空之城",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:18:33",
-      "vod_remarks": "第9集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/f58b37e6e297d56a49ae971f1011cb27.jpg"
-    },
-    {
-      "vod_id": 13383,
-      "vod_name": "飞虎2",
-      "type_id": 3,
-      "type_name": "香港剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:18:30",
-      "vod_remarks": "第10集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/6e3ecad52139bb39a39d592e0b206b53.jpg"
-    },
-    {
-      "vod_id": 45299,
-      "vod_name": "九尾狐传",
-      "type_id": 4,
-      "type_name": "韩剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:16:52",
-      "vod_remarks": "第16集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/5146e571830505f01c08e5f53548d5e7.jpg"
-    },
-    {
-      "vod_id": 42557,
-      "vod_name": "母亲",
-      "type_id": 4,
-      "type_name": "韩剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:16:15",
-      "vod_remarks": "第11集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/bd76216ab6325a6355d8caa07e5cbfec.jpg"
-    },
-    {
-      "vod_id": 45788,
-      "vod_name": "潜行者2023",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:15:14",
-      "vod_remarks": "第37集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/4434510da6f777ce53a98936d874b600.jpg"
-    },
-    {
-      "vod_id": 7034,
-      "vod_name": "恋爱与友情之间",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:13:25",
-      "vod_remarks": "第08集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/6ddefcb8a5912083892616ef3c95a8b6.jpg"
-    },
-    {
-      "vod_id": 40751,
-      "vod_name": "一千零一夜",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:09:35",
-      "vod_remarks": "第48集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/70bcd280925c9104e1647cd668e98c94.jpg"
-    },
-    {
-      "vod_id": 157978,
-      "vod_name": "梦回",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:08:15",
-      "vod_remarks": "第40集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/6bc2701b54c9a8f4b4d44cf4d40bf1e2.jpg"
-    },
-    {
-      "vod_id": 40972,
-      "vod_name": "远大前程",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:08:03",
-      "vod_remarks": "第48集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/b2ca2462640027c746327f5b9956c303.jpg"
-    },
-    {
-      "vod_id": 115752,
-      "vod_name": "仁医（2009）",
-      "type_id": 5,
-      "type_name": "日剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:07:57",
-      "vod_remarks": "第11集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/1295f8121f80742b09fa38035637fecc.jpg"
-    },
-    {
-      "vod_id": 64283,
-      "vod_name": "西游记1996 粤语版",
-      "type_id": 3,
-      "type_name": "香港剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:07:57",
-      "vod_remarks": "第30集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/ff2b3bdc12322a599dd08c10a3612b95.jpg"
-    },
-    {
-      "vod_id": 60313,
-      "vod_name": "爱我请留言 普通话版",
-      "type_id": 3,
-      "type_name": "香港剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:06:09",
-      "vod_remarks": "第20集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/a6d240df99decf2f12d15e0e79cecebb.jpg"
-    },
-    {
-      "vod_id": 74762,
-      "vod_name": "张震讲故事2015",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:05:47",
-      "vod_remarks": "第12集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/12749d55934e4f4f66441f0d56663d41.jpg"
-    },
-    {
-      "vod_id": 58596,
-      "vod_name": "9号秘事 第八季",
-      "type_id": 2,
-      "type_name": "欧美剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:05:43",
-      "vod_remarks": "第6集完结",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/6c479a8af1dcc441212a855dbfd50dc7.jpg"
-    },
-    {
-      "vod_id": 62858,
-      "vod_name": "仙帝归来当赘婿",
-      "type_id": 7,
-      "type_name": "内地剧",
-      "vod_en": "",
-      "vod_time": "2026-12-05 02:05:30",
-      "vod_remarks": "第22集",
-      "vod_play_from": "",
-      "vod_pic": "https://image.jinyingimage.com/cover/6510f0bf233a5106517d26ca6f0ca7a2.jpg"
-    }
-  ],
-  "msg": "数据列表",
-  "page": 1,
-  "pagecount": 762,
-  "recordcount": 15235,
-  "total": 15235
+  ]
 }
