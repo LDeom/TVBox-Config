@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T10:38:49.529874+00:00",
+  "generated_at": "2026-12-07T11:50:32.737834+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 49,
-  "failed_config_count": 27,
+  "valid_config_count": 47,
+  "failed_config_count": 29,
   "tested_vod_api_count": 102,
-  "valid_vod_api_count": 70,
+  "valid_vod_api_count": 74,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -107,8 +107,8 @@
     {
       "group": "肥猫",
       "url": "http://hello.肥猫.net",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='hello.xn--z7x900a.net', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "肥猫",
@@ -126,7 +126,7 @@
       "group": "小虎斑",
       "url": "http://hb.小虎斑.site:25252/仅供测试",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='hb.xn--yet24tmq1a.site', port=25252): Max retries exceeded with url: /%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95 (Caused by ConnectTimeoutError(<HTTPConnection(host='hb.xn--yet24tmq1a.site', port"
+      "detail": "HTTP 404"
     },
     {
       "group": "王二小",
@@ -143,8 +143,8 @@
     {
       "group": "王二小",
       "url": "http://tvbox.王二小放牛娃.top",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='tvbox.xn--4kq62z5rby2qupq9ub.top', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "集多",
@@ -222,13 +222,13 @@
       "group": "潇洒",
       "url": "https://9877.kstore.space/AnotherD/api.json",
       "status": "配置读取失败",
-      "detail": "HTTP 502"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "潇洒",
       "url": "https://9877.kstore.space/one.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='9877.kstore.space', port=443): Read timed out. (read timeout=7.0)"
+      "detail": "HTTP 502"
     },
     {
       "group": "潇洒",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7a0d8ab39490>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7e52aa1b3f20>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -707,9 +707,10 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "type": "1",
       "group": "宝盒",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='api.apibdzy.com', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "猫眼┃资源",
@@ -852,9 +853,10 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
       "type": "1",
       "group": "小马",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='api.apibdzy.com', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "影视 | 暴風[直连]",
@@ -939,9 +941,8 @@
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "格式异常",
-      "http": 200,
-      "detail": "<!-- 14157894702 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "status": "请求失败",
+      "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='www.feisuzyapi.com', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify ",
       "valid": false
     },
     {
@@ -981,7 +982,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 925966916762 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 901824288430 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -989,9 +990,10 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='api.apibdzy.com', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "❤闪电资源",
@@ -1028,7 +1030,7 @@
       "type": "1",
       "group": "心魔",
       "status": "HTTP失败",
-      "http": 401
+      "http": 429
     },
     {
       "name": "❤猫咪",
@@ -1072,9 +1074,10 @@
       "api": "https://ys.cxkjg.cn/api/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='ys.cxkjg.cn', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "valid": true
     },
     {
       "name": "非凡 | 采集",
@@ -1337,7 +1340,7 @@
       "group": "哈吉米",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 777067052556 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 770840547142 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {

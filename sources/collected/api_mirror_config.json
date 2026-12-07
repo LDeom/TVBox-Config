@@ -1,12 +1,21 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-06T10:38:49.686787+00:00",
+  "generated_at": "2026-12-07T11:50:32.856540+00:00",
   "sites": [
+    {
+      "key": "百度",
+      "name": "百度┃采集",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
     {
       "key": "量子",
       "name": "量子┃采集",
       "type": 0,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -502,6 +511,15 @@
       "name": "哈吉米 - 三六零 [d6d7d187]",
       "type": 0,
       "api": "https://360zy.com/api.php/provide/vod?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "哈吉米 - 烂大街！ [986ffe9b]",
+      "name": "哈吉米 - 烂大街！ [986ffe9b]",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1140,7 +1158,7 @@
       "key": "宝盒 - 暴风┃资源",
       "name": "宝盒 - 暴风┃资源",
       "type": 0,
-      "api": "https://bfzy2.tv/api.php/provide/vod/",
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1168,6 +1186,15 @@
       "name": "宝盒 - 猫眼┃资源",
       "type": 0,
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "宝盒 - 百度┃资源",
+      "name": "宝盒 - 百度┃资源",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1356,7 +1383,7 @@
   "fallbacks": {
     "量子": [
       "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "https://cj.lziapi.com/api.php/provide/vod"
+      "https://cj.lziapi.com/api.php/provide/vod/"
     ],
     "非凡": [
       "http://cj.ffzyapi.com/api.php/provide/vod",
@@ -1370,7 +1397,7 @@
     ],
     "afasu.com": [],
     "宝盒 - 暴风┃资源": [
-      "https://bfzyapi.com/api.php/provide/vod/"
+      "https://bfzy2.tv/api.php/provide/vod/"
     ]
   },
   "note": "仅包含当前检测为有效影视 JSON/XML 的优选线路；不会改写原始配置。"
