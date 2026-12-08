@@ -5,34 +5,6 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_NBA",
-      "type_name": "NBA"
-    },
-    {
-      "type_id": "league_乌拉甲",
-      "type_name": "乌拉甲"
-    },
-    {
-      "type_id": "league_哥伦甲",
-      "type_name": "哥伦甲"
-    },
-    {
-      "type_id": "league_美职业",
-      "type_name": "美职业"
-    },
-    {
-      "type_id": "league_阿乙",
-      "type_name": "阿乙"
-    },
-    {
-      "type_id": "league_阿甲",
-      "type_name": "阿甲"
-    },
-    {
-      "type_id": "league_NCAA",
-      "type_name": "NCAA"
-    },
-    {
       "type_id": "replay_all",
       "type_name": "📺 赛事回放"
     }
@@ -43,66 +15,6 @@
       "vod_name": "☁️官网jsnzkpg.com",
       "vod_pic": "https://jsnz.pages.dev/f/5ab7e916.gif",
       "vod_remarks": "置顶🔥"
-    },
-    {
-      "vod_id": "L463",
-      "vod_name": "NBA 奇才 vs 尼克斯 - 中文解说59",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L23",
-      "vod_name": "NBA 奇才 vs 尼克斯 - 直播23",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L211",
-      "vod_name": "NBA 奇才 vs 尼克斯 - 原声7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L22",
-      "vod_name": "NBA 雄鹿 vs 爵士 - 直播22",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L221",
-      "vod_name": "NBA 雄鹿 vs 爵士 - 原声17",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L462",
-      "vod_name": "NBA 魔术 vs 骑士 - 中文解说58",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L24",
-      "vod_name": "NBA 魔术 vs 骑士 - 直播24",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L206",
-      "vod_name": "NBA 魔术 vs 骑士 - 原声2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L5",
-      "vod_name": "NCAA 密苏里大学 vs 堪萨斯大学 - 直播5",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e37875b00a57abec6aaeff5b98f89971.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L20",
-      "vod_name": "乌拉甲 佩纳罗尔 vs 蒙得维的亚 - 直播20",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d95f60f58aac7368fb6659aa0f27cfbf.png",
-      "vod_remarks": "直播中"
     }
   ]
 }

@@ -2,59 +2,19 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 3292,
+  "pagecount": 3294,
   "limit": 20,
-  "total": 65822,
+  "total": 65867,
   "list": [
     {
-      "vod_id": 59724,
-      "vod_name": "群英会2026",
-      "type_id": 3,
-      "type_name": "综艺",
-      "vod_en": "qunyinghui2026",
-      "vod_time": "2026-12-07 07:35:38",
-      "vod_remarks": "更新至20261114期",
-      "vod_play_from": "youku,qiyi"
-    },
-    {
-      "vod_id": 766,
-      "vod_name": "小明和外星阿绿的搞笑日常",
+      "vod_id": 59571,
+      "vod_name": "万古神帝",
       "type_id": 4,
       "type_name": "动漫",
-      "vod_en": "xiaominghewaixingalvdegaoxiaorichang",
-      "vod_time": "2026-12-07 07:35:38",
-      "vod_remarks": "更新至450集",
-      "vod_play_from": "youku"
-    },
-    {
-      "vod_id": 239,
-      "vod_name": "大医本草堂",
-      "type_id": 3,
-      "type_name": "综艺",
-      "vod_en": "dayibencaotang",
-      "vod_time": "2026-12-07 07:35:32",
-      "vod_remarks": "更新至2022-12-31期",
-      "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 141,
-      "vod_name": "开心锤锤",
-      "type_id": 4,
-      "type_name": "动漫",
-      "vod_en": "kaixinchuichui",
-      "vod_time": "2026-12-07 07:35:27",
-      "vod_remarks": "连载中",
-      "vod_play_from": "bilibili,qiyi,youku,mgtv,qq"
-    },
-    {
-      "vod_id": 62424,
-      "vod_name": "唐三与小舞的日常",
-      "type_id": 4,
-      "type_name": "动漫",
-      "vod_en": "tangsanyuxiaowuderichang",
-      "vod_time": "2026-12-07 07:35:13",
-      "vod_remarks": "更新至152集/共212集",
-      "vod_play_from": "qiyi"
+      "vod_en": "wangushendi",
+      "vod_time": "2026-12-08 13:45:05",
+      "vod_remarks": "更新至43集/共60集",
+      "vod_play_from": "mgtv,qq"
     },
     {
       "vod_id": 127,
@@ -62,9 +22,29 @@
       "type_id": 3,
       "type_name": "综艺",
       "vod_en": "disandiaojieshi",
-      "vod_time": "2026-12-07 07:35:13",
+      "vod_time": "2026-12-08 13:45:05",
       "vod_remarks": "更新至2017-08-05期",
       "vod_play_from": "qq,qiyi"
+    },
+    {
+      "vod_id": 239,
+      "vod_name": "大医本草堂",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "dayibencaotang",
+      "vod_time": "2026-12-08 13:45:03",
+      "vod_remarks": "更新至2022-12-31期",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 62424,
+      "vod_name": "唐三与小舞的日常",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "tangsanyuxiaowuderichang",
+      "vod_time": "2026-12-08 13:45:02",
+      "vod_remarks": "更新至153集/共212集",
+      "vod_play_from": "qiyi"
     },
     {
       "vod_id": 58102,
@@ -72,7 +52,7 @@
       "type_id": 4,
       "type_name": "动漫",
       "vod_en": "jiamianqishiZZZ",
-      "vod_time": "2026-12-07 07:35:08",
+      "vod_time": "2026-12-08 13:45:02",
       "vod_remarks": "已完结, 全50话",
       "vod_play_from": "qq,qiyi,bilibili"
     },
@@ -82,29 +62,109 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "zhuibo",
-      "vod_time": "2026-12-07 07:35:08",
+      "vod_time": "2026-12-08 13:45:01",
       "vod_remarks": "全剧集",
       "vod_play_from": "qq,youku,qiyi,mgtv"
     },
     {
-      "vod_id": 63514,
-      "vod_name": "雪王来了！",
-      "type_id": 4,
-      "type_name": "动漫",
-      "vod_en": "xuewanglailiao",
-      "vod_time": "2026-12-06 22:25:04",
-      "vod_remarks": "更新至35集",
-      "vod_play_from": "bilibili,mgtv"
+      "vod_id": 65867,
+      "vod_name": "好一个出道发布会",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "haoyigechudaofabuhui",
+      "vod_time": "2026-12-08 12:25:02",
+      "vod_remarks": "更新至2026-12-08期期",
+      "vod_play_from": "mgtv"
     },
     {
-      "vod_id": 63041,
-      "vod_name": "缔灵爱水心缠",
+      "vod_id": 65866,
+      "vod_name": "好一个出道发布会限定企划",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "haoyigechudaofabuhuixiandingqihua",
+      "vod_time": "2026-12-08 12:25:02",
+      "vod_remarks": "更新至2026-12-08期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 65865,
+      "vod_name": "好一个出道发布会无损全景声",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "haoyigechudaofabuhuiwusunquanjingsheng",
+      "vod_time": "2026-12-08 12:25:02",
+      "vod_remarks": "更新至2026-12-08期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 65699,
+      "vod_name": "非去不可的喀纳斯",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "feiqubukedekanasi",
+      "vod_time": "2026-12-08 12:25:02",
+      "vod_remarks": "更新至2026-12-08期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 65510,
+      "vod_name": "快乐老家第二季",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "kuailelaojiadierji",
+      "vod_time": "2026-12-08 12:25:02",
+      "vod_remarks": "更新至2026-12-08期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 65864,
+      "vod_name": "不做太子妃",
       "type_id": 4,
       "type_name": "动漫",
-      "vod_en": "dilingaishuixinchan",
-      "vod_time": "2026-12-06 22:25:04",
-      "vod_remarks": "更新至19集",
-      "vod_play_from": "bilibili,mgtv"
+      "vod_en": "buzuotaizifei",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "全剧集",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 65863,
+      "vod_name": "看透豪门后我被全员偏爱",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "kantouhaomenhouwobeiquanyuanpianai",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "全剧集",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 65785,
+      "vod_name": "开心锤锤Story：御兽之巅",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "kaixinchuichuiStoryyushouzhidian",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "更新至39集/共50集",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 65742,
+      "vod_name": "你好，我是警察",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "nihaowoshijingcha",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "更新至11集",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 65658,
+      "vod_name": "从邪恶中拯救我",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "congxieezhongzhengjiuwo",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "更新至22集",
+      "vod_play_from": "mgtv"
     },
     {
       "vod_id": 65645,
@@ -112,99 +172,39 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "gulefenghualu",
-      "vod_time": "2026-12-06 22:20:02",
-      "vod_remarks": "更新至18集",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "更新至19集",
       "vod_play_from": "qq,mgtv"
     },
     {
-      "vod_id": 64936,
-      "vod_name": "贴身保镖",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "tieshenbaobiao",
-      "vod_time": "2026-12-06 22:20:02",
-      "vod_remarks": "全剧集",
-      "vod_play_from": "qiyi,mgtv"
+      "vod_id": 65172,
+      "vod_name": "夏日的星星",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "xiaridexingxing",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "",
+      "vod_play_from": "qiyi"
     },
     {
-      "vod_id": 18260,
-      "vod_name": "风生水起",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "fengshengshuiqi",
-      "vod_time": "2026-12-06 22:15:02",
-      "vod_remarks": "24集全",
-      "vod_play_from": "youku,qq,bilibili,qiyi"
+      "vod_id": 64963,
+      "vod_name": "奔跑吧大湾区篇",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "benpaobadawanqupian",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "更新至20261208期",
+      "vod_play_from": "youku,qq,qiyi"
     },
     {
-      "vod_id": 65805,
-      "vod_name": "疍家风云",
-      "type_id": 1,
-      "type_name": "电影",
-      "vod_en": "danjiafengyun",
-      "vod_time": "2026-12-06 22:10:03",
-      "vod_remarks": "2026年12月05日上映",
-      "vod_play_from": "qq,youku,bilibili,qiyi"
-    },
-    {
-      "vod_id": 65587,
-      "vod_name": "欢迎来龙餐馆",
-      "type_id": 12,
-      "type_name": "战争",
-      "vod_en": "huanyinglailongcanguan",
-      "vod_time": "2026-12-06 22:10:03",
-      "vod_remarks": "2026年08月11日上映",
-      "vod_play_from": "qq,youku,bilibili,qiyi"
-    },
-    {
-      "vod_id": 65579,
-      "vod_name": "海洋奇缘：启航",
-      "type_id": 6,
-      "type_name": "动作",
-      "vod_en": "haiyangqiyuanqihang",
-      "vod_time": "2026-12-06 22:10:03",
-      "vod_remarks": "2026年07月10日上映",
-      "vod_play_from": "qq,youku,bilibili"
-    },
-    {
-      "vod_id": 65384,
-      "vod_name": "穿普拉达的女王2",
-      "type_id": 7,
-      "type_name": "喜剧",
-      "vod_en": "chuanpuladadenvwang2",
-      "vod_time": "2026-12-06 22:10:03",
-      "vod_remarks": "2026年04月29日上映",
-      "vod_play_from": "qq,youku,bilibili"
-    },
-    {
-      "vod_id": 65220,
-      "vod_name": "极限逃生",
-      "type_id": 7,
-      "type_name": "喜剧",
-      "vod_en": "jixiantaosheng",
-      "vod_time": "2026-12-06 22:10:03",
-      "vod_remarks": "2026年06月05日上映",
-      "vod_play_from": "qq,youku,bilibili,qiyi"
-    },
-    {
-      "vod_id": 65068,
-      "vod_name": "八仙！",
-      "type_id": 1,
-      "type_name": "电影",
-      "vod_en": "baxian",
-      "vod_time": "2026-12-06 22:10:03",
-      "vod_remarks": "2026年07月18日上映",
-      "vod_play_from": "youku,qq,bilibili,qiyi"
-    },
-    {
-      "vod_id": 59376,
-      "vod_name": "四渡",
-      "type_id": 1,
-      "type_name": "电影",
-      "vod_en": "sidu",
-      "vod_time": "2026-12-06 22:10:03",
-      "vod_remarks": "2026年06月26日上映",
-      "vod_play_from": "qq,youku,bilibili,qiyi"
+      "vod_id": 64949,
+      "vod_name": "音乐缘计划第三季",
+      "type_id": 3,
+      "type_name": "综艺",
+      "vod_en": "yinleyuanjihuadisanji",
+      "vod_time": "2026-12-08 12:20:02",
+      "vod_remarks": "",
+      "vod_play_from": "qiyi"
     }
   ],
   "class": [
