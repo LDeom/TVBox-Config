@@ -5,6 +5,22 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
+      "type_id": "league_NCAA",
+      "type_name": "NCAA"
+    },
+    {
+      "type_id": "league_NBA发展联盟",
+      "type_name": "NBA发展联盟"
+    },
+    {
+      "type_id": "league_哥伦甲",
+      "type_name": "哥伦甲"
+    },
+    {
+      "type_id": "league_NBA",
+      "type_name": "NBA"
+    },
+    {
       "type_id": "replay_all",
       "type_name": "📺 赛事回放"
     }
@@ -15,6 +31,66 @@
       "vod_name": "☁️官网jsnzkpg.com",
       "vod_pic": "https://jsnz.pages.dev/f/5ab7e916.gif",
       "vod_remarks": "置顶🔥"
+    },
+    {
+      "vod_id": "L420",
+      "vod_name": "NBA 马刺 vs 灰熊 - 中文解说16",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L6",
+      "vod_name": "NBA 马刺 vs 灰熊 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L206",
+      "vod_name": "NBA 马刺 vs 灰熊 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L7",
+      "vod_name": "NBA发展联盟 圣克鲁斯勇士 vs 盐湖城之星 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/145c2378067f9b898ad87945f1c978ea.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L208",
+      "vod_name": "NBA发展联盟 圣克鲁斯勇士 vs 盐湖城之星 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/145c2378067f9b898ad87945f1c978ea.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L5",
+      "vod_name": "NBA发展联盟 科切拉谷湖人 vs 撕裂之城混音 - 直播5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/c1c79638523de158f39a86a16196279f.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L205",
+      "vod_name": "NBA发展联盟 科切拉谷湖人 vs 撕裂之城混音 - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/c1c79638523de158f39a86a16196279f.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L11",
+      "vod_name": "NCAA 南加州大学 vs 圣地亚戈大学 - 直播11",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8693882261fa4c56b4de97d3d6c62742.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L10",
+      "vod_name": "NCAA 奥克兰大学 vs 阿肯色大学 - 直播10",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/978edcd4f996b594d1e639a456e459f1.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L20",
+      "vod_name": "NCAA 威斯康星大学绿湾分校 vs 布拉德利大学 - 直播20",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/a489ff97736c1e0cfee107349c0a46b7.png",
+      "vod_remarks": "直播中"
     }
   ]
 }
