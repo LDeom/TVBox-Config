@@ -2,19 +2,29 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 3295,
+  "pagecount": 3296,
   "limit": 20,
-  "total": 65883,
+  "total": 65903,
   "list": [
     {
-      "vod_id": 59571,
-      "vod_name": "万古神帝",
+      "vod_id": 57300,
+      "vod_name": "我在末世搬金砖动态漫画",
       "type_id": 4,
       "type_name": "动漫",
-      "vod_en": "wangushendi",
-      "vod_time": "2026-12-08 21:25:06",
-      "vod_remarks": "更新至43集/共60集",
-      "vod_play_from": "mgtv,qq"
+      "vod_en": "wozaimoshibanjinzhuandongtaiman",
+      "vod_time": "2026-12-09 23:05:05",
+      "vod_remarks": "每周六10:00更新",
+      "vod_play_from": "bilibili"
+    },
+    {
+      "vod_id": 3925,
+      "vod_name": "M78的故事",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "M78degushi",
+      "vod_time": "2026-12-09 23:05:05",
+      "vod_remarks": "更新至616集",
+      "vod_play_from": "youku"
     },
     {
       "vod_id": 239,
@@ -22,8 +32,28 @@
       "type_id": 3,
       "type_name": "综艺",
       "vod_en": "dayibencaotang",
-      "vod_time": "2026-12-08 21:25:05",
+      "vod_time": "2026-12-09 23:05:04",
       "vod_remarks": "更新至2022-12-31期",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 141,
+      "vod_name": "开心锤锤",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "kaixinchuichui",
+      "vod_time": "2026-12-09 23:05:04",
+      "vod_remarks": "连载中",
+      "vod_play_from": "bilibili,qiyi,youku,mgtv,qq"
+    },
+    {
+      "vod_id": 65793,
+      "vod_name": "童话里的爆笑小故事",
+      "type_id": 4,
+      "type_name": "动漫",
+      "vod_en": "tonghualidebaoxiaoxiaogushi",
+      "vod_time": "2026-12-09 23:05:03",
+      "vod_remarks": "更新至17集/共50集",
       "vod_play_from": "qiyi"
     },
     {
@@ -32,8 +62,8 @@
       "type_id": 4,
       "type_name": "动漫",
       "vod_en": "tangsanyuxiaowuderichang",
-      "vod_time": "2026-12-08 21:25:03",
-      "vod_remarks": "更新至154集/共212集",
+      "vod_time": "2026-12-09 23:05:03",
+      "vod_remarks": "更新至156集/共212集",
       "vod_play_from": "qiyi"
     },
     {
@@ -42,7 +72,7 @@
       "type_id": 3,
       "type_name": "综艺",
       "vod_en": "disandiaojieshi",
-      "vod_time": "2026-12-08 21:25:03",
+      "vod_time": "2026-12-09 23:05:03",
       "vod_remarks": "更新至2017-08-05期",
       "vod_play_from": "qq,qiyi"
     },
@@ -52,7 +82,7 @@
       "type_id": 4,
       "type_name": "动漫",
       "vod_en": "jiamianqishiZZZ",
-      "vod_time": "2026-12-08 21:25:02",
+      "vod_time": "2026-12-09 23:05:02",
       "vod_remarks": "已完结, 全50话",
       "vod_play_from": "qq,qiyi,bilibili"
     },
@@ -62,9 +92,19 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "zhuibo",
-      "vod_time": "2026-12-08 21:25:02",
+      "vod_time": "2026-12-09 23:05:02",
       "vod_remarks": "全剧集",
       "vod_play_from": "qq,youku,qiyi,mgtv"
+    },
+    {
+      "vod_id": 65891,
+      "vod_name": "月隐传说",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "yueyinchuanshuo",
+      "vod_time": "2026-12-09 22:20:05",
+      "vod_remarks": "全剧集",
+      "vod_play_from": "qiyi,mgtv"
     },
     {
       "vod_id": 65645,
@@ -72,19 +112,9 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "gulefenghualu",
-      "vod_time": "2026-12-08 21:20:01",
-      "vod_remarks": "更新至20集",
+      "vod_time": "2026-12-09 22:20:05",
+      "vod_remarks": "更新至21集",
       "vod_play_from": "qq,mgtv"
-    },
-    {
-      "vod_id": 64936,
-      "vod_name": "贴身保镖",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "tieshenbaobiao",
-      "vod_time": "2026-12-08 21:20:01",
-      "vod_remarks": "全剧集",
-      "vod_play_from": "qiyi,mgtv"
     },
     {
       "vod_id": 18260,
@@ -92,7 +122,7 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "fengshengshuiqi",
-      "vod_time": "2026-12-08 21:15:01",
+      "vod_time": "2026-12-09 22:15:02",
       "vod_remarks": "24集全",
       "vod_play_from": "youku,qq,bilibili,qiyi"
     },
@@ -102,18 +132,8 @@
       "type_id": 1,
       "type_name": "电影",
       "vod_en": "danjiafengyun",
-      "vod_time": "2026-12-08 21:10:02",
+      "vod_time": "2026-12-09 22:10:02",
       "vod_remarks": "2026年12月05日上映",
-      "vod_play_from": "qq,youku,bilibili,qiyi"
-    },
-    {
-      "vod_id": 65587,
-      "vod_name": "欢迎来龙餐馆",
-      "type_id": 12,
-      "type_name": "战争",
-      "vod_en": "huanyinglailongcanguan",
-      "vod_time": "2026-12-08 21:10:02",
-      "vod_remarks": "2026年08月11日上映",
       "vod_play_from": "qq,youku,bilibili,qiyi"
     },
     {
@@ -122,7 +142,7 @@
       "type_id": 6,
       "type_name": "动作",
       "vod_en": "haiyangqiyuanqihang",
-      "vod_time": "2026-12-08 21:10:02",
+      "vod_time": "2026-12-09 22:10:02",
       "vod_remarks": "2026年07月10日上映",
       "vod_play_from": "qq,youku,bilibili"
     },
@@ -132,19 +152,9 @@
       "type_id": 7,
       "type_name": "喜剧",
       "vod_en": "chuanpuladadenvwang2",
-      "vod_time": "2026-12-08 21:10:02",
+      "vod_time": "2026-12-09 22:10:02",
       "vod_remarks": "2026年04月29日上映",
       "vod_play_from": "qq,youku,bilibili"
-    },
-    {
-      "vod_id": 65220,
-      "vod_name": "极限逃生",
-      "type_id": 7,
-      "type_name": "喜剧",
-      "vod_en": "jixiantaosheng",
-      "vod_time": "2026-12-08 21:10:02",
-      "vod_remarks": "2026年06月05日上映",
-      "vod_play_from": "qq,youku,bilibili,qiyi"
     },
     {
       "vod_id": 64960,
@@ -152,7 +162,7 @@
       "type_id": 3,
       "type_name": "综艺",
       "vod_en": "2026weiboshijiedahui",
-      "vod_time": "2026-12-08 21:10:02",
+      "vod_time": "2026-12-09 22:10:02",
       "vod_remarks": "更新至20261031期",
       "vod_play_from": "qq,youku"
     },
@@ -162,7 +172,7 @@
       "type_id": 1,
       "type_name": "电影",
       "vod_en": "sidu",
-      "vod_time": "2026-12-08 21:10:02",
+      "vod_time": "2026-12-09 22:10:02",
       "vod_remarks": "2026年06月26日上映",
       "vod_play_from": "qq,youku,bilibili,qiyi"
     },
@@ -172,7 +182,7 @@
       "type_id": 1,
       "type_name": "电影",
       "vod_en": "zhizhuxiazhanxinzhiri",
-      "vod_time": "2026-12-08 21:10:02",
+      "vod_time": "2026-12-09 22:10:02",
       "vod_remarks": "2026年07月29日上映",
       "vod_play_from": "qq,youku,bilibili"
     },
@@ -182,29 +192,19 @@
       "type_id": 11,
       "type_name": "剧情",
       "vod_en": "juren",
-      "vod_time": "2026-12-08 21:10:02",
+      "vod_time": "2026-12-09 22:10:02",
       "vod_remarks": "2025年10月18日上映",
       "vod_play_from": "qiyi,youku,bilibili"
     },
     {
-      "vod_id": 65836,
-      "vod_name": "三角洲日常",
-      "type_id": 4,
-      "type_name": "动漫",
-      "vod_en": "sanjiaozhourichang",
-      "vod_time": "2026-12-08 19:45:02",
-      "vod_remarks": "更新至20集/共150集",
-      "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 65564,
-      "vod_name": "杨澜访谈录2026",
-      "type_id": 3,
-      "type_name": "综艺",
-      "vod_en": "yanglanfangtanlu2026",
-      "vod_time": "2026-12-08 19:20:01",
-      "vod_remarks": "",
-      "vod_play_from": "qiyi"
+      "vod_id": 65587,
+      "vod_name": "欢迎来龙餐馆",
+      "type_id": 12,
+      "type_name": "战争",
+      "vod_en": "huanyinglailongcanguan",
+      "vod_time": "2026-12-09 22:10:01",
+      "vod_remarks": "2026年08月11日上映",
+      "vod_play_from": "qq,youku,bilibili,qiyi"
     }
   ],
   "class": [

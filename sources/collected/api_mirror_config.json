@@ -1,7 +1,16 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-08T13:29:28.732807+00:00",
+  "generated_at": "2026-12-09T15:09:41.451196+00:00",
   "sites": [
+    {
+      "key": "百度",
+      "name": "百度┃采集",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
     {
       "key": "量子",
       "name": "量子┃采集",
@@ -15,7 +24,7 @@
       "key": "非凡",
       "name": "非凡┃采集",
       "type": 0,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -24,7 +33,7 @@
       "key": "暴風",
       "name": "暴風┃采集",
       "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -417,15 +426,6 @@
       "filterable": 1
     },
     {
-      "key": "clun - 创享 采集 [46f00a4e]",
-      "name": "clun - 创享 采集 [46f00a4e]",
-      "type": 0,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "FongMI线路 - 非凡 [ebcba2a3]",
       "name": "FongMI线路 - 非凡 [ebcba2a3]",
       "type": 0,
@@ -511,6 +511,15 @@
       "name": "哈吉米 - 三六零 [d6d7d187]",
       "type": 0,
       "api": "https://360zy.com/api.php/provide/vod?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "哈吉米 - 烂大街！ [986ffe9b]",
+      "name": "哈吉米 - 烂大街！ [986ffe9b]",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -921,15 +930,6 @@
       "filterable": 1
     },
     {
-      "key": "clu  - 创享   采集",
-      "name": "clu  - 创享   采集",
-      "type": 0,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "clu  - 新浪   采集",
       "name": "clu  - 新浪   采集",
       "type": 0,
@@ -1191,6 +1191,15 @@
       "filterable": 1
     },
     {
+      "key": "宝盒 - 百度┃资源",
+      "name": "宝盒 - 百度┃资源",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "宝盒 - 第一┃资源",
       "name": "宝盒 - 第一┃资源",
       "type": 0,
@@ -1377,11 +1386,11 @@
       "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
     ],
     "非凡": [
-      "http://cj.ffzyapi.com/api.php/provide/vod",
+      "http://ffzy.tv/api.php/provide/vod/",
       "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [
-      "https://bfzyapi.com/api.php/provide/vod/?ac=list"
+      "https://bfzyapi.com/api.php/provide/vod"
     ],
     "索尼": [
       "https://suoniapi.com/api.php/provide/vod/at/xml/"
