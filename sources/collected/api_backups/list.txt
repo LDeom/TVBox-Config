@@ -9,8 +9,6 @@ clun - 量子 采集 [78b93018]|sources/collected/api_backups/portable/clun_-_�
 clun - ikun 采集 [c928c73b]|sources/collected/api_backups/portable/clun_-_ikun_采集_[c928c73b]_5e41ccf1632d226b.json|https://ikunzyapi.com/api.php/provide/vod/?ac=list
 clun - 金鹰 采集 [32eb066a]|sources/collected/api_backups/portable/clun_-_金鹰_采集_[32eb066a]_1e357a25abd5353a.json|https://jyzyapi.com/api.php/provide/vod/?ac=list
 clun - 速播 采集 [99bb76a7]|sources/collected/api_backups/portable/clun_-_速播_采集_[99bb76a7]_26d3ad74bbd0c42e.json|https://subocaiji.com/api.php/provide/vod/?ac=list
-clun - 艾旦 采集 [5a4d3c4b]|sources/collected/api_backups/portable/clun_-_艾旦_采集_[5a4d3c4b]_f146223b7a6ddf9b.json|https://www.lovedan.net/api.php/provide/vod/?ac=list
-clun - 创享 采集 [46f00a4e]|sources/collected/api_backups/portable/clun_-_创享_采集_[46f00a4e]_3eec22b5518dc4af.json|https://ys.cxkjg.cn/api/provide/vod/?ac=list
 FongMI线路 - 非凡 [ebcba2a3]|sources/collected/api_backups/portable/FongMI线路_-_非凡_[ebcba2a3]_963df6f1dc684880.json|http://cj.ffzyapi.com/api.php/provide/vod?ac=list
 FongMI线路 - 暴風 [be5bd31f]|sources/collected/api_backups/portable/FongMI线路_-_暴風_[be5bd31f]_efa2098dc103e084.json|https://bfzyapi.com/api.php/provide/vod?ac=list
 FongMI线路 - 量子 [4711ff50]|sources/collected/api_backups/portable/FongMI线路_-_量子_[4711ff50]_89b1dc3764b8ee1f.json|https://cj.lziapi.com/api.php/provide/vod?ac=list
@@ -45,7 +43,6 @@ FongMI线路 - 索尼 [7020fbbb]|sources/collected/api_backups/portable/FongMI�
 宝盒 - 速播┃资源 [596b7ce0]|sources/collected/api_backups/portable/宝盒_-_速播┃资源_[596b7ce0]_ea92cef01a676163.json|https://subocj.com/api.php/provide/vod/?ac=list
 宝盒 - 天涯┃影视 [ef2e8123]|sources/collected/api_backups/portable/宝盒_-_天涯┃影视_[ef2e8123]_3900b5d06e0837e6.json|https://tyyszyapi.com/api.php/provide/vod?ac=list
 宝盒 - 极速┃零一 [f3d2cb13]|sources/collected/api_backups/portable/宝盒_-_极速┃零一_[f3d2cb13]_e7184ed3a7e81b78.json|https://ww96.taiee.xyz/api.php/provide/vod/?ac=list
-宝盒 - 麒麟┃影音 [0d2cdaaa]|sources/collected/api_backups/portable/宝盒_-_麒麟┃影音_[0d2cdaaa]_2c5186f66b196581.json|https://www.qlys.cc/api.php/provide/vod/?ac=list
 小马 - 影视 建安 [8661fe83]|sources/collected/api_backups/portable/小马_-_影视_建安_[8661fe83]_fff1eda8bafc8c89.json|http://154.219.117.232:9981/jacloudapi.php/provide/vod?ac=list
 小马 - 新浪资源(切) [6c6c1935]|sources/collected/api_backups/portable/小马_-_新浪资源(切)_[6c6c1935]_ada7f5297b9f79a1.json|http://api.xinlangapi.com/xinlangapi.php/provide/vod/?ac=list
 小马 - 影视 电影天堂 [9ff49627]|sources/collected/api_backups/portable/小马_-_影视_电影天堂_[9ff49627]_bdcc26f31bdd4453.json|http://caiji.dyttzyapi.com/api.php/provide/vod?ac=list
@@ -66,7 +63,6 @@ FongMI线路 - 索尼 [7020fbbb]|sources/collected/api_backups/portable/FongMI�
 心魔 - ❤光速资源 [dacde73f]|sources/collected/api_backups/portable/心魔_-_❤光速资源_[dacde73f]_d303db2641cfab38.json|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/?ac=list
 clu  - iku    采集|sources/collected/api_backups/portable/clu_-_iku_采集_6debb108482e8181.json|https://ikunzyapi.com/api.php/provide/vod/
 clu  - 优质   采集|sources/collected/api_backups/portable/clu_-_优质_采集_eea4107b625bd525.json|https://api.yyzy-tv.vip/inc/apijson.php
-clu  - 创享   采集|sources/collected/api_backups/portable/clu_-_创享_采集_83561b3e0c5a05ce.json|https://ys.cxkjg.cn/api/provide/vod/
 clu  - 新浪   采集|sources/collected/api_backups/portable/clu_-_新浪_采集_b9a1b55b9a61456b.json|https://api.xinlangapi.com/xinlangapi.php/provide/vod/
 clu  - 无尽   采集|sources/collected/api_backups/portable/clu_-_无尽_采集_6336c6ffa83f15fd.json|https://api.wujinapi.net/api.php/provide/vod/
 clu  - 艾旦   采集|sources/collected/api_backups/portable/clu_-_艾旦_采集_fdfa65dfbf9106f3.json|https://www.lovedan.net/api.php/provide/vod/
@@ -111,7 +107,6 @@ Fo gMI线路 - 量子|sources/collected/api_backups/portable/Fo_gMI线路_-_量�
 宝盒 - 闪电┃资源|sources/collected/api_backups/portable/宝盒_-_闪电┃资源_62a36a98a12b653b.json|http://sdzyapi.com/api.php/provide/vod/
 宝盒 - 非凡┃资源|sources/collected/api_backups/portable/宝盒_-_非凡┃资源_9101b4f443dcc85d.json|http://cj.ffzyapi.com/api.php/provide/vod/
 宝盒 - 非凡┃镜像|sources/collected/api_backups/portable/宝盒_-_非凡┃镜像_1119b06442d69433.json|http://ffzy5.tv/api.php/provide/vod/
-宝盒 - 麒麟┃影音|sources/collected/api_backups/portable/宝盒_-_麒麟┃影音_1134f7ad39252eb4.json|https://www.qlys.cc/api.php/provide/vod/
 小马 - 影视   天涯|sources/collected/api_backups/portable/小马_-_影视_天涯_efaf81ea18a8c635.json|http://tyyszy.com/api.php/provide/vod
 小马 - 影视   建安|sources/collected/api_backups/portable/小马_-_影视_建安_64145fb69be919b2.json|http://154.219.117.232:9981/jacloudapi.php/provide/vod
 小马 - 影视   暴風[直连]|sources/collected/api_backups/portable/小马_-_影视_暴風[直连]_9fe8ca9f9232a195.json|https://bfzyapi.com/api.php/provide/vod/?ac=list
