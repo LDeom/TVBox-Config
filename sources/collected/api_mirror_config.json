@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-09T15:09:41.451196+00:00",
+  "generated_at": "2026-12-10T17:01:13.739803+00:00",
   "sites": [
     {
       "key": "百度",
@@ -24,7 +24,7 @@
       "key": "非凡",
       "name": "非凡┃采集",
       "type": 0,
-      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -33,7 +33,7 @@
       "key": "暴風",
       "name": "暴風┃采集",
       "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1158,7 +1158,7 @@
       "key": "宝盒 - 暴风┃资源",
       "name": "宝盒 - 暴风┃资源",
       "type": 0,
-      "api": "https://bfzy2.tv/api.php/provide/vod/",
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1386,18 +1386,18 @@
       "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
     ],
     "非凡": [
-      "http://ffzy.tv/api.php/provide/vod/",
+      "http://cj.ffzyapi.com/api.php/provide/vod",
       "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [
-      "https://bfzyapi.com/api.php/provide/vod"
+      "https://bfzyapi.com/api.php/provide/vod/?ac=list"
     ],
     "索尼": [
       "https://suoniapi.com/api.php/provide/vod/at/xml/"
     ],
     "afasu.com": [],
     "宝盒 - 暴风┃资源": [
-      "https://bfzyapi.com/api.php/provide/vod/"
+      "https://bfzy2.tv/api.php/provide/vod/"
     ]
   },
   "note": "仅包含当前检测为有效影视 JSON/XML 的优选线路；不会改写原始配置。"

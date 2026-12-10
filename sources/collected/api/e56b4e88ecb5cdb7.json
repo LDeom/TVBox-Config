@@ -5,32 +5,12 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_欧青联",
-      "type_name": "欧青联"
+      "type_id": "league_埃及超",
+      "type_name": "埃及超"
     },
     {
-      "type_id": "league_亚冠二级",
-      "type_name": "亚冠二级"
-    },
-    {
-      "type_id": "league_VTB",
-      "type_name": "VTB"
-    },
-    {
-      "type_id": "league_印度超",
-      "type_name": "印度超"
-    },
-    {
-      "type_id": "league_欧俱杯",
-      "type_name": "欧俱杯"
-    },
-    {
-      "type_id": "league_葡U23",
-      "type_name": "葡U23"
-    },
-    {
-      "type_id": "league_波兰杯",
-      "type_name": "波兰杯"
+      "type_id": "league_欧足联",
+      "type_name": "欧足联"
     },
     {
       "type_id": "replay_all",
@@ -45,63 +25,27 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L20",
-      "vod_name": "VTB BC萨马拉 vs 萨拉托夫汽车 - 直播20",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1155c645f679bb1168cc6165be9a19cb.png",
+      "vod_id": "L11",
+      "vod_name": "埃及超 佩特雷姆 vs 泽德FC - 直播11",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/37ba92a7284f471683e5089a19da39a5.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L210",
-      "vod_name": "VTB BC萨马拉 vs 萨拉托夫汽车 - 原声6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1155c645f679bb1168cc6165be9a19cb.png",
+      "vod_name": "埃及超 佩特雷姆 vs 泽德FC - 原声6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/37ba92a7284f471683e5089a19da39a5.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L18",
-      "vod_name": "亚冠二级 阿卡达格 vs 阿布扎比半岛 - 直播18",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/aad022bfac5c480bed8d0dc2a710281e.png",
+      "vod_id": "L1",
+      "vod_name": "欧足联 凯拉特 vs 克拉约瓦大学 - 直播1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/3ef04912f88c3166f1a47864cde71949.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L221",
-      "vod_name": "亚冠二级 阿卡达格 vs 阿布扎比半岛 - 原声17",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/aad022bfac5c480bed8d0dc2a710281e.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L17",
-      "vod_name": "亚冠二级 高尔高赫 vs 穆哈拉格 - 直播17",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/69625f17e031ad1fcb33823338b74d95.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L219",
-      "vod_name": "亚冠二级 高尔高赫 vs 穆哈拉格 - 原声15",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/69625f17e031ad1fcb33823338b74d95.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L5",
-      "vod_name": "印度超 莫亨巴根 vs 班加罗尔 - 直播5",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/94f4b5c04d9b9d9e41c9d0cdabbb9e21.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L224",
-      "vod_name": "印度超 莫亨巴根 vs 班加罗尔 - 原声20",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/94f4b5c04d9b9d9e41c9d0cdabbb9e21.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L52",
-      "vod_name": "欧俱杯 阿布歇隆狮子 vs 巴根熊 - 直播52",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/15fd7c14603e1c75c8666e0e25e18443.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L216",
-      "vod_name": "欧俱杯 阿布歇隆狮子 vs 巴根熊 - 原声12",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/15fd7c14603e1c75c8666e0e25e18443.png",
+      "vod_id": "L208",
+      "vod_name": "欧足联 凯拉特 vs 克拉约瓦大学 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/3ef04912f88c3166f1a47864cde71949.png",
       "vod_remarks": "直播中"
     }
   ]

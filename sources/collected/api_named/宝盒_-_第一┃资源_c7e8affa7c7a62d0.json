@@ -2,48 +2,88 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 2735,
+  "pagecount": 2736,
   "limit": "20",
-  "total": 54681,
+  "total": 54710,
   "list": [
     {
-      "vod_id": 54713,
-      "vod_name": "骗世同盟",
-      "type_id": 23,
-      "type_name": "海外剧",
-      "vod_en": "pianshitongmeng",
-      "vod_time": "2026-12-09 22:35:58",
+      "vod_id": 51650,
+      "vod_name": "花朵盛开",
+      "type_id": 16,
+      "type_name": "日本剧",
+      "vod_en": "huaduoshengkai",
+      "vod_time": "2026-12-11 00:47:39",
+      "vod_remarks": "更新第54集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 50006,
+      "vod_name": "诛仙第四季",
+      "type_id": 29,
+      "type_name": "国产动漫",
+      "vod_en": "zhuxiandisiji",
+      "vod_time": "2026-12-11 00:47:37",
+      "vod_remarks": "更新第19集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 1998,
+      "vod_name": "阿姐万岁",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "ajiewansui",
+      "vod_time": "2026-12-11 00:47:36",
+      "vod_remarks": "更新20261207",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 2084,
+      "vod_name": "姊妹靓起来",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "zimeijingqilai",
+      "vod_time": "2026-12-11 00:47:34",
+      "vod_remarks": "更新202509111",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 1976,
+      "vod_name": "全民星攻略",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "quanminxinggonglue",
+      "vod_time": "2026-12-11 00:47:32",
+      "vod_remarks": "更新20261209",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 54743,
+      "vod_name": "鬼影战士",
+      "type_id": 6,
+      "type_name": "动作片",
+      "vod_en": "guiyingzhanshi",
+      "vod_time": "2026-12-11 00:47:23",
+      "vod_remarks": "更新TC",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 51859,
+      "vod_name": "小学风云第六季",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "xiaoxuefengyundiliuji",
+      "vod_time": "2026-12-11 00:47:21",
       "vod_remarks": "更新第08集",
       "vod_play_from": "dym3u8"
     },
     {
-      "vod_id": 51723,
-      "vod_name": "佐佐木与文鸟小哔第二季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "zuozuomuyuwenniaoxiaobidierji",
-      "vod_time": "2026-12-09 22:35:51",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 51728,
-      "vod_name": "世界最强魔女，始动",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "shijiezuiqiangmonvshidong",
-      "vod_time": "2026-12-09 22:35:50",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 54714,
-      "vod_name": "铁窗风暴",
-      "type_id": 23,
-      "type_name": "海外剧",
-      "vod_en": "tiechuangfengbao",
-      "vod_time": "2026-12-09 22:35:38",
-      "vod_remarks": "更新第05集",
+      "vod_id": 48754,
+      "vod_name": "灵珠传：神妙奇珠",
+      "type_id": 19,
+      "type_name": "泰国剧",
+      "vod_en": "lingzhuchuanshenmiaoqizhu",
+      "vod_time": "2026-12-11 00:47:19",
+      "vod_remarks": "更新第37集",
       "vod_play_from": "dym3u8"
     },
     {
@@ -52,8 +92,108 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "yunchuling",
-      "vod_time": "2026-12-09 22:00:57",
-      "vod_remarks": "更新第05集",
+      "vod_time": "2026-12-11 00:47:18",
+      "vod_remarks": "更新第07集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 54741,
+      "vod_name": "哈米什谜案",
+      "type_id": 23,
+      "type_name": "海外剧",
+      "vod_en": "hamishimian",
+      "vod_time": "2026-12-11 00:12:47",
+      "vod_remarks": "更新第06集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 51895,
+      "vod_name": "FX战士久留美",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "FXzhanshijiuliumei",
+      "vod_time": "2026-12-11 00:12:44",
+      "vod_remarks": "更新第11集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 52784,
+      "vod_name": "分手代理",
+      "type_id": 19,
+      "type_name": "泰国剧",
+      "vod_en": "fenshoudaili",
+      "vod_time": "2026-12-11 00:12:42",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 2038,
+      "vod_name": "超人回来了",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "chaorenhuilailiao",
+      "vod_time": "2026-12-11 00:12:41",
+      "vod_remarks": "更新20261209",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 54742,
+      "vod_name": "押运风暴",
+      "type_id": 6,
+      "type_name": "动作片",
+      "vod_en": "yayunfengbao",
+      "vod_time": "2026-12-11 00:12:32",
+      "vod_remarks": "更新HD",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 51897,
+      "vod_name": "你却爱着一个他",
+      "type_id": 19,
+      "type_name": "泰国剧",
+      "vod_en": "niqueaizhuoyigeta",
+      "vod_time": "2026-12-11 00:12:30",
+      "vod_remarks": "更新第19集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 2069,
+      "vod_name": "WTO姐妹会",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "WTOjiemeihui",
+      "vod_time": "2026-12-11 00:12:29",
+      "vod_remarks": "更新20261209",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 51911,
+      "vod_name": "芝加哥急救第十二季",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "zhijiagejijiudishierji",
+      "vod_time": "2026-12-10 23:37:42",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 53901,
+      "vod_name": "女子奇袭队",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "nvziqixidui",
+      "vod_time": "2026-12-10 23:37:41",
+      "vod_remarks": "更新第29集",
+      "vod_play_from": "dym3u8"
+    },
+    {
+      "vod_id": 51894,
+      "vod_name": "芝加哥警署第十四季",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "zhijiagejingshudishisiji",
+      "vod_time": "2026-12-10 23:37:39",
+      "vod_remarks": "更新第08集",
       "vod_play_from": "dym3u8"
     },
     {
@@ -62,148 +202,8 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "gulefenghualu",
-      "vod_time": "2026-12-09 22:00:54",
-      "vod_remarks": "更新第21集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 54517,
-      "vod_name": "此刻的生活",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "cikedeshenghuo",
-      "vod_time": "2026-12-09 22:00:53",
-      "vod_remarks": "更新第16集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 53631,
-      "vod_name": "翻案人生",
-      "type_id": 23,
-      "type_name": "海外剧",
-      "vod_en": "fananrensheng",
-      "vod_time": "2026-12-09 21:25:58",
-      "vod_remarks": "更新第20集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 53740,
-      "vod_name": "NANA企划",
-      "type_id": 26,
-      "type_name": "日韩综艺",
-      "vod_en": "NANAqihua",
-      "vod_time": "2026-12-09 21:25:52",
-      "vod_remarks": "更新20261209",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 50489,
-      "vod_name": "灵境行者",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "lingjingxingzhe",
-      "vod_time": "2026-12-09 20:51:05",
-      "vod_remarks": "更新第16集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 51194,
-      "vod_name": "良药苦口第二季",
-      "type_id": 14,
-      "type_name": "欧美剧",
-      "vod_en": "liangyaokukoudierji",
-      "vod_time": "2026-12-09 20:51:03",
-      "vod_remarks": "更新第10集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 53907,
-      "vod_name": "海军罪案调查处：纽约第一季",
-      "type_id": 14,
-      "type_name": "欧美剧",
-      "vod_en": "haijunzuiandiaochachuniuyuediyiji",
-      "vod_time": "2026-12-09 20:51:00",
-      "vod_remarks": "更新第08集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 54708,
-      "vod_name": "社会游戏第二季",
-      "type_id": 26,
-      "type_name": "日韩综艺",
-      "vod_en": "shehuiyouxidierji",
-      "vod_time": "2026-12-09 20:15:40",
-      "vod_remarks": "更新第12集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 49943,
-      "vod_name": "只要有空第五季",
-      "type_id": 26,
-      "type_name": "日韩综艺",
-      "vod_en": "zhiyaoyoukongdiwuji",
-      "vod_time": "2026-12-09 19:40:45",
-      "vod_remarks": "更新第17集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 53346,
-      "vod_name": "一杆入魂第二季",
-      "type_id": 14,
-      "type_name": "欧美剧",
-      "vod_en": "yiganruhundierji",
-      "vod_time": "2026-12-09 19:06:00",
-      "vod_remarks": "更新第07集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 54236,
-      "vod_name": "傲风",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "aofeng",
-      "vod_time": "2026-12-09 19:05:58",
-      "vod_remarks": "更新第15集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 52670,
-      "vod_name": "旺达在哪里？第二季",
-      "type_id": 14,
-      "type_name": "欧美剧",
-      "vod_en": "wangdazainalidierji",
-      "vod_time": "2026-12-09 19:05:56",
-      "vod_remarks": "更新第08集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 54448,
-      "vod_name": "不夜港",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "buyegang",
-      "vod_time": "2026-12-09 19:05:55",
-      "vod_remarks": "更新第22集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 53897,
-      "vod_name": "混在末日，独自成仙",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "hunzaimoriduzichengxian",
-      "vod_time": "2026-12-09 19:05:53",
-      "vod_remarks": "更新第09集",
-      "vod_play_from": "dym3u8"
-    },
-    {
-      "vod_id": 52316,
-      "vod_name": "伊吕波的跨时代之恋",
-      "type_id": 16,
-      "type_name": "日本剧",
-      "vod_en": "yilvbodekuashidaizhilian",
-      "vod_time": "2026-12-09 19:05:52",
-      "vod_remarks": "更新第09集",
+      "vod_time": "2026-12-10 23:02:26",
+      "vod_remarks": "更新第23集",
       "vod_play_from": "dym3u8"
     }
   ],

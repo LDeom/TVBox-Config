@@ -2,208 +2,208 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 4277,
+  "pagecount": 4278,
   "limit": "20",
-  "total": 85527,
+  "total": 85548,
   "list": [
     {
-      "vod_id": 85383,
-      "vod_name": "午夜规则",
-      "type_id": 24,
-      "type_name": "泰国剧",
-      "vod_en": "wuyeguize",
-      "vod_time": "2026-12-09 23:00:24",
-      "vod_remarks": "已完结",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 85872,
-      "vod_name": "贵族高中：我们之间的鸿沟第三季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "guizugaozhongwomenzhijiandehonggoudisanji",
-      "vod_time": "2026-12-09 23:00:16",
-      "vod_remarks": "更新至第02集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 85871,
-      "vod_name": "铁窗风暴",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "tiechuangfengbao",
-      "vod_time": "2026-12-09 22:59:52",
-      "vod_remarks": "已完结",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 80747,
-      "vod_name": "豆腐妈妈",
-      "type_id": 21,
-      "type_name": "台湾剧",
-      "vod_en": "doufumama",
-      "vod_time": "2026-12-09 22:55:43",
-      "vod_remarks": "更新至第251集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 85856,
-      "vod_name": "夫妻肺片2",
-      "type_id": 26,
-      "type_name": "港台综艺",
-      "vod_en": "fuqifeipian2",
-      "vod_time": "2026-12-09 22:48:38",
-      "vod_remarks": "更新至03期",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 9684,
-      "vod_name": "爱情保卫战",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "aiqingbaoweizhan",
-      "vod_time": "2026-12-09 22:48:14",
-      "vod_remarks": "更新至20261209期",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 85150,
-      "vod_name": "你的保安李宝安",
-      "type_id": 14,
-      "type_name": "香港剧",
-      "vod_en": "nidebaoanlibaoan",
-      "vod_time": "2026-12-09 22:42:40",
-      "vod_remarks": "更新至第27集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 85650,
-      "vod_name": "心机2026",
-      "type_id": 21,
-      "type_name": "台湾剧",
-      "vod_en": "xinji2026",
-      "vod_time": "2026-12-09 22:42:17",
-      "vod_remarks": "更新至第04集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 12243,
-      "vod_name": "娱乐百分百",
-      "type_id": 26,
-      "type_name": "港台综艺",
-      "vod_en": "yulebaifenbai",
-      "vod_time": "2026-12-09 22:32:19",
-      "vod_remarks": "更新至20261209期",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 12266,
-      "vod_name": "型男大主厨",
-      "type_id": 26,
-      "type_name": "港台综艺",
-      "vod_en": "xingnandazhuchu",
-      "vod_time": "2026-12-09 22:31:53",
-      "vod_remarks": "更新至20261209期",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 33416,
-      "vod_name": "罗英锡的吵吵闹闹",
-      "type_id": 27,
-      "type_name": "日韩综艺",
-      "vod_en": "luoyingxidechaochaonaonao",
-      "vod_time": "2026-12-09 22:31:21",
-      "vod_remarks": "更新至20261209期",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 42194,
-      "vod_name": "暖暖的味道",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "nuannuandeweidao",
-      "vod_time": "2026-12-09 22:31:01",
-      "vod_remarks": "更新至20261209期",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 84691,
-      "vod_name": "侦探已死第二季",
+      "vod_id": 83076,
+      "vod_name": "被追放的转生重骑士用游戏知识开无双",
       "type_id": 30,
       "type_name": "日韩动漫",
-      "vod_en": "zhentanyisidierji",
-      "vod_time": "2026-12-09 22:04:54",
+      "vod_en": "beizhuifangdezhuanshengzhongqishiyongyouxizhishikaiwushuang",
+      "vod_time": "2026-12-11 00:48:24",
+      "vod_remarks": "更新至第24集",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 84566,
+      "vod_name": "伤痕累累的圣女的复仇第二季",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "shanghenleileideshengnvdefuchoudierji",
+      "vod_time": "2026-12-11 00:47:54",
+      "vod_remarks": "更新至第11集",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 84564,
+      "vod_name": "冰之城墙第2季",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "bingzhichengqiangdi2ji",
+      "vod_time": "2026-12-11 00:32:59",
+      "vod_remarks": "更新至第11集",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 83928,
+      "vod_name": "想你了",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "xiangniliao",
+      "vod_time": "2026-12-11 00:23:12",
+      "vod_remarks": "HD中字",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 84592,
+      "vod_name": "挖掘者",
+      "type_id": 7,
+      "type_name": "喜剧片",
+      "vod_en": "wajuezhe",
+      "vod_time": "2026-12-11 00:22:49",
+      "vod_remarks": "HD中字",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 84722,
+      "vod_name": "铁旅邂逅铁道少女",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "tielvxiehoutiedaoshaonv",
+      "vod_time": "2026-12-11 00:22:22",
       "vod_remarks": "更新至第10集",
       "vod_play_from": "dyttm3u8"
     },
     {
-      "vod_id": 85870,
-      "vod_name": "鬼影战士",
+      "vod_id": 85893,
+      "vod_name": "长夜漫漫路迢迢",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "changyemanmanlutiaotiao",
+      "vod_time": "2026-12-11 00:22:10",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85892,
+      "vod_name": "我家有个孙悟空",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "wojiayougesunwukong",
+      "vod_time": "2026-12-11 00:20:50",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85891,
+      "vod_name": "史上最狠的演讲撰稿人",
+      "type_id": 37,
+      "type_name": "动画片",
+      "vod_en": "shishangzuihendeyanjiangzhuangaoren",
+      "vod_time": "2026-12-11 00:19:40",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85267,
+      "vod_name": "荒野丛林",
+      "type_id": 37,
+      "type_name": "动画片",
+      "vod_en": "huangyeconglin",
+      "vod_time": "2026-12-11 00:19:23",
+      "vod_remarks": "HD中字",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85890,
+      "vod_name": "谜底里的谜题",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "midilidemiti",
+      "vod_time": "2026-12-11 00:18:56",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85889,
+      "vod_name": "干一票大的",
       "type_id": 6,
       "type_name": "动作片",
-      "vod_en": "guiyingzhanshi",
-      "vod_time": "2026-12-09 22:02:44",
+      "vod_en": "ganyipiaodade",
+      "vod_time": "2026-12-11 00:17:41",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85888,
+      "vod_name": "缚椅惊魂",
+      "type_id": 10,
+      "type_name": "恐怖片",
+      "vod_en": "fuyijinghun",
+      "vod_time": "2026-12-11 00:17:24",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85887,
+      "vod_name": "冻土追击",
+      "type_id": 6,
+      "type_name": "动作片",
+      "vod_en": "dongtuzhuiji",
+      "vod_time": "2026-12-11 00:17:00",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85886,
+      "vod_name": "床下有人4",
+      "type_id": 10,
+      "type_name": "恐怖片",
+      "vod_en": "chuangxiayouren4",
+      "vod_time": "2026-12-11 00:16:18",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85885,
+      "vod_name": "持守此山",
+      "type_id": 20,
+      "type_name": "记录片",
+      "vod_en": "chishoucishan",
+      "vod_time": "2026-12-11 00:16:00",
+      "vod_remarks": "HD",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 83782,
+      "vod_name": "针线缘",
+      "type_id": 21,
+      "type_name": "台湾剧",
+      "vod_en": "zhenxianyuan",
+      "vod_time": "2026-12-11 00:12:39",
+      "vod_remarks": "更新至第88集",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85884,
+      "vod_name": "白色猎人第二季",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "baiselierendierji",
+      "vod_time": "2026-12-11 00:06:56",
+      "vod_remarks": "已完结",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85883,
+      "vod_name": "白色猎人",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "baiselieren",
+      "vod_time": "2026-12-11 00:02:50",
+      "vod_remarks": "已完结",
+      "vod_play_from": "dyttm3u8"
+    },
+    {
+      "vod_id": 85882,
+      "vod_name": "墨",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "mo",
+      "vod_time": "2026-12-10 23:51:39",
       "vod_remarks": "TC中字",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 84690,
-      "vod_name": "世界最强魔女，始动",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "shijiezuiqiangmonvshidong",
-      "vod_time": "2026-12-09 21:18:42",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 84689,
-      "vod_name": "佐佐木与文鸟小哔第二季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "zuozuomuyuwenniaoxiaobidierji",
-      "vod_time": "2026-12-09 21:14:48",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 85869,
-      "vod_name": "单程博弈法",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "danchengboyifa",
-      "vod_time": "2026-12-09 21:06:37",
-      "vod_remarks": "更新至第20261209期",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 84540,
-      "vod_name": "良药苦口第二季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "liangyaokukoudierji",
-      "vod_time": "2026-12-09 20:20:18",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 84686,
-      "vod_name": "海军罪案调查处：溯源第三季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "haijunzuiandiaochachusuyuandisanji",
-      "vod_time": "2026-12-09 20:20:10",
-      "vod_remarks": "更新至第08集",
-      "vod_play_from": "dyttm3u8"
-    },
-    {
-      "vod_id": 84688,
-      "vod_name": "海军罪案调查处：纽约第一季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "haijunzuiandiaochachuniuyuediyiji",
-      "vod_time": "2026-12-09 20:20:03",
-      "vod_remarks": "更新至第08集",
       "vod_play_from": "dyttm3u8"
     }
   ],
