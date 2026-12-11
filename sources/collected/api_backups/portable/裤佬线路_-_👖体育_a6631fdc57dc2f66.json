@@ -5,6 +5,22 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
+      "type_id": "league_孟加拉联",
+      "type_name": "孟加拉联"
+    },
+    {
+      "type_id": "league_澳女篮",
+      "type_name": "澳女篮"
+    },
+    {
+      "type_id": "league_澳女联",
+      "type_name": "澳女联"
+    },
+    {
+      "type_id": "league_澳超",
+      "type_name": "澳超"
+    },
+    {
       "type_id": "replay_all",
       "type_name": "📺 赛事回放"
     }
@@ -15,6 +31,66 @@
       "vod_name": "☁️官网jsnzkpg.com",
       "vod_pic": "https://jsnz.pages.dev/f/5ab7e916.gif",
       "vod_remarks": "置顶🔥"
+    },
+    {
+      "vod_id": "L34",
+      "vod_name": "孟加拉联 孟加拉国警察 vs 兄弟联盟 - 直播34",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb91ecdc44c2c2e09418c0f7885bb4c0.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L209",
+      "vod_name": "孟加拉联 孟加拉国警察 vs 兄弟联盟 - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb91ecdc44c2c2e09418c0f7885bb4c0.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L35",
+      "vod_name": "孟加拉联 穆罕默德SC vs MSPCC城市 - 直播35",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L212",
+      "vod_name": "孟加拉联 穆罕默德SC vs MSPCC城市 - 原声8",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L36",
+      "vod_name": "孟加拉联 达卡流浪者 vs 乔塔格拉姆城 - 直播36",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/db3ee1a7bb10684d84e5810ea0566519.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L7",
+      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 南区飞人女篮 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L208",
+      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 南区飞人女篮 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L2",
+      "vod_name": "澳女联 西悉尼流浪者女足 vs 纽卡斯尔喷气机女足 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f0d56832a72a49d8e9e3506658ad67b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L206",
+      "vod_name": "澳女联 西悉尼流浪者女足 vs 纽卡斯尔喷气机女足 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f0d56832a72a49d8e9e3506658ad67b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L4",
+      "vod_name": "澳超 阿德莱德联 vs 麦克阿瑟FC - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+      "vod_remarks": "直播中"
     }
   ]
 }
