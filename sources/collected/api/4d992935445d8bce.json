@@ -5,12 +5,40 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_埃及超",
-      "type_name": "埃及超"
+      "type_id": "league_奥乙",
+      "type_name": "奥乙"
     },
     {
-      "type_id": "league_欧足联",
-      "type_name": "欧足联"
+      "type_id": "league_德乙",
+      "type_name": "德乙"
+    },
+    {
+      "type_id": "league_土甲",
+      "type_name": "土甲"
+    },
+    {
+      "type_id": "league_土超",
+      "type_name": "土超"
+    },
+    {
+      "type_id": "league_摩洛超",
+      "type_name": "摩洛超"
+    },
+    {
+      "type_id": "league_沙特超",
+      "type_name": "沙特超"
+    },
+    {
+      "type_id": "league_波兰甲",
+      "type_name": "波兰甲"
+    },
+    {
+      "type_id": "league_罗甲",
+      "type_name": "罗甲"
+    },
+    {
+      "type_id": "league_罗篮甲",
+      "type_name": "罗篮甲"
     },
     {
       "type_id": "replay_all",
@@ -25,27 +53,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
+      "vod_id": "L3",
+      "vod_name": "土甲 安塔利亚 vs 文尼沙FK - 直播3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/5f8b2ea5af09dc3f9de834892bb20ce9.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L214",
+      "vod_name": "土甲 安塔利亚 vs 文尼沙FK - 原声10",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/5f8b2ea5af09dc3f9de834892bb20ce9.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L2",
+      "vod_name": "土超 乔鲁姆 vs 阿梅德体育 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0f2a369af39d8b5f8de389cca2a217ad.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L213",
+      "vod_name": "土超 乔鲁姆 vs 阿梅德体育 - 原声9",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0f2a369af39d8b5f8de389cca2a217ad.png",
+      "vod_remarks": "直播中"
+    },
+    {
       "vod_id": "L11",
-      "vod_name": "埃及超 佩特雷姆 vs 泽德FC - 直播11",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/37ba92a7284f471683e5089a19da39a5.png",
+      "vod_name": "奥乙 第一维也纳 vs 维也纳快速青年队 - 直播11",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0636fa6adc628b663bad30b92e1aa319.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L210",
-      "vod_name": "埃及超 佩特雷姆 vs 泽德FC - 原声6",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/37ba92a7284f471683e5089a19da39a5.png",
+      "vod_id": "L220",
+      "vod_name": "奥乙 第一维也纳 vs 维也纳快速青年队 - 原声16",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0636fa6adc628b663bad30b92e1aa319.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L1",
-      "vod_name": "欧足联 凯拉特 vs 克拉约瓦大学 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/3ef04912f88c3166f1a47864cde71949.png",
+      "vod_id": "L10",
+      "vod_name": "奥乙 阿姆斯特顿 vs 卡芬堡 - 直播10",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/67ee4fb3a5f27fc67e64eb0e3854ca46.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L208",
-      "vod_name": "欧足联 凯拉特 vs 克拉约瓦大学 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/3ef04912f88c3166f1a47864cde71949.png",
+      "vod_id": "L219",
+      "vod_name": "奥乙 阿姆斯特顿 vs 卡芬堡 - 原声15",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/67ee4fb3a5f27fc67e64eb0e3854ca46.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L9",
+      "vod_name": "奥乙 阿德米拉 vs FAC维也纳 - 直播9",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17f25472211b78b396faf8c420e7ea8c.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L218",
+      "vod_name": "奥乙 阿德米拉 vs FAC维也纳 - 原声14",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17f25472211b78b396faf8c420e7ea8c.png",
       "vod_remarks": "直播中"
     }
   ]
