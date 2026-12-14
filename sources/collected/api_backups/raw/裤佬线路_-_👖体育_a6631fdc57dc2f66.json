@@ -5,48 +5,8 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_日篮B1",
-      "type_name": "日篮B1"
-    },
-    {
-      "type_id": "league_日篮B2",
-      "type_name": "日篮B2"
-    },
-    {
-      "type_id": "league_日职联",
-      "type_name": "日职联"
-    },
-    {
-      "type_id": "league_韩篮甲",
-      "type_name": "韩篮甲"
-    },
-    {
-      "type_id": "league_中台联",
-      "type_name": "中台联"
-    },
-    {
-      "type_id": "league_乌克超",
-      "type_name": "乌克超"
-    },
-    {
-      "type_id": "league_日女甲",
-      "type_name": "日女甲"
-    },
-    {
-      "type_id": "league_澳NBL",
-      "type_name": "澳NBL"
-    },
-    {
-      "type_id": "league_澳女联",
-      "type_name": "澳女联"
-    },
-    {
-      "type_id": "league_韩女甲",
-      "type_name": "韩女甲"
-    },
-    {
-      "type_id": "league_香港超",
-      "type_name": "香港超"
+      "type_id": "league_女足协杯",
+      "type_name": "女足协杯"
     },
     {
       "type_id": "replay_all",
@@ -61,63 +21,9 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L22",
-      "vod_name": "中台联 新北航源 vs 高雄先锋 - 直播22",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/91e49a523ef52f9b264ce8c5a56d432b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L208",
-      "vod_name": "中台联 新北航源 vs 高雄先锋 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/91e49a523ef52f9b264ce8c5a56d432b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L62",
-      "vod_name": "乌克超 利维贝雷 vs 基辅迪纳摩 - 直播62",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0e0537b4a101de487fce7ecf184772a5.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L205",
-      "vod_name": "乌克超 利维贝雷 vs 基辅迪纳摩 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0e0537b4a101de487fce7ecf184772a5.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L26",
-      "vod_name": "日女甲 山梨县蜂王女篮 vs 东京日月女篮 - 直播26",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e416830f4083698237c559f8988ddb25.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L32",
-      "vod_name": "日女甲 爱信飞翼女篮 vs 向日葵女篮 - 直播32",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6806d45438584a5ce05b8ec04feab51b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L50",
-      "vod_name": "日篮B1 三远新凤凰 vs 群马雷鹤 - 直播50",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/324cc01635a186046d31bddd15807528.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L256",
-      "vod_name": "日篮B1 三远新凤凰 vs 群马雷鹤 - 原声52",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/324cc01635a186046d31bddd15807528.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L52",
-      "vod_name": "日篮B1 东京电击 vs 北海道风神 - 直播52",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L254",
-      "vod_name": "日篮B1 东京电击 vs 北海道风神 - 原声50",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png",
+      "vod_id": "L4",
+      "vod_name": "女足协杯 辽宁沈北禾丰女足 vs 长春大众卓越女足 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d056e1b2da2af1828a7f577ef8dba753.png",
       "vod_remarks": "直播中"
     }
   ]
