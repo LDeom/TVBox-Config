@@ -5,8 +5,20 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_女足协杯",
-      "type_name": "女足协杯"
+      "type_id": "league_沙特甲",
+      "type_name": "沙特甲"
+    },
+    {
+      "type_id": "league_印度甲",
+      "type_name": "印度甲"
+    },
+    {
+      "type_id": "league_孟加拉杯",
+      "type_name": "孟加拉杯"
+    },
+    {
+      "type_id": "league_CBA",
+      "type_name": "CBA"
     },
     {
       "type_id": "replay_all",
@@ -21,9 +33,57 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L4",
-      "vod_name": "女足协杯 辽宁沈北禾丰女足 vs 长春大众卓越女足 - 直播4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d056e1b2da2af1828a7f577ef8dba753.png",
+      "vod_id": "L222",
+      "vod_name": "CBA 深圳 vs 山东 - 原声18",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fb44eee02df789207dee98898982cc16.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L1",
+      "vod_name": "印度甲 纳加兰 vs 斯雷尼迪FC - 直播1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0d3bb2d6888675737416820204aa951f.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L211",
+      "vod_name": "印度甲 纳加兰 vs 斯雷尼迪FC - 原声7",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0d3bb2d6888675737416820204aa951f.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L2",
+      "vod_name": "孟加拉杯 穆罕默德SC vs MSPCC城市 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L209",
+      "vod_name": "孟加拉杯 穆罕默德SC vs MSPCC城市 - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L6",
+      "vod_name": "沙特甲 布凯里耶 vs 吉达体育 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/608b8974ad512df1293585825bef3cee.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L225",
+      "vod_name": "沙特甲 布凯里耶 vs 吉达体育 - 原声21",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/608b8974ad512df1293585825bef3cee.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L18",
+      "vod_name": "沙特甲 达马克 vs 布赖代先锋 - 直播18",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/5f0fa2c7f5502f43700281d32ee636d2.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L226",
+      "vod_name": "沙特甲 达马克 vs 布赖代先锋 - 原声22",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/5f0fa2c7f5502f43700281d32ee636d2.png",
       "vod_remarks": "直播中"
     }
   ]
