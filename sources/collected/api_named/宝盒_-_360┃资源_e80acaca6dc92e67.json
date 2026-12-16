@@ -2,188 +2,18 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 3859,
+  "pagecount": 3862,
   "limit": "20",
-  "total": 77165,
+  "total": 77231,
   "list": [
     {
-      "vod_id": 107187,
-      "vod_name": "绑架游戏2026",
-      "type_id": 31,
-      "type_name": "日本剧",
-      "vod_en": "bangjiayouxi2026",
-      "vod_time": "2026-12-15 23:51:03",
-      "vod_remarks": "更新至11集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 112007,
-      "vod_name": "叫我冠军队",
-      "type_id": 7,
-      "type_name": "喜剧片",
-      "vod_en": "jiaowoguanjundui",
-      "vod_time": "2026-12-15 23:49:55",
-      "vod_remarks": "正片",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 112006,
-      "vod_name": "家在澳门",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "jiazaiaomen",
-      "vod_time": "2026-12-15 23:48:19",
-      "vod_remarks": "更新至02集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 110054,
-      "vod_name": "碰撞搜查线第二季",
-      "type_id": 15,
-      "type_name": "韩国剧",
-      "vod_en": "pengzhuangsouchaxiandierji",
-      "vod_time": "2026-12-15 23:46:37",
-      "vod_remarks": "更新至10集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 111539,
-      "vod_name": "一拳倾心",
-      "type_id": 33,
-      "type_name": "泰国剧",
-      "vod_en": "yiquanqingxin",
-      "vod_time": "2026-12-15 23:46:18",
-      "vod_remarks": "更新至02集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 111471,
-      "vod_name": "第二个信号",
-      "type_id": 15,
-      "type_name": "韩国剧",
-      "vod_en": "diergexinhao",
-      "vod_time": "2026-12-15 23:46:01",
-      "vod_remarks": "更新至05集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 106951,
-      "vod_name": "幻想水浒传",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "huanxiangshuihuchuan",
-      "vod_time": "2026-12-15 23:45:37",
-      "vod_remarks": "更新至11集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 112003,
-      "vod_name": "警是个大佬国语",
+      "vod_id": 103352,
+      "vod_name": "爱·回家之三代同糖国语",
       "type_id": 14,
       "type_name": "香港剧",
-      "vod_en": "jingshigedalaoguoyu",
-      "vod_time": "2026-12-15 23:45:14",
-      "vod_remarks": "更新至02集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 112002,
-      "vod_name": "警是个大佬粤语",
-      "type_id": 14,
-      "type_name": "香港剧",
-      "vod_en": "jingshigedalaoyueyu",
-      "vod_time": "2026-12-15 23:44:42",
-      "vod_remarks": "更新至02集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 107191,
-      "vod_name": "超巡！超条前辈",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "chaoxunchaotiaoqianbei",
-      "vod_time": "2026-12-15 23:44:20",
-      "vod_remarks": "更新至11集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 107190,
-      "vod_name": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "luanshiqianjinniyalisidunzhuanshengweijiaoruoqianjindeshishenwurenhualiwushuang",
-      "vod_time": "2026-12-15 23:43:44",
-      "vod_remarks": "更新至11集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 107189,
-      "vod_name": "战斗之魂［Re］绝界之空",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "zhandouzhihunRejuejiezhikong",
-      "vod_time": "2026-12-15 23:43:23",
-      "vod_remarks": "更新至10集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 107192,
-      "vod_name": "冷淡的佐藤同学只对我撒娇",
-      "type_id": 40,
-      "type_name": "日韩动漫",
-      "vod_en": "lengdandezuotengtongxuezhiduiwosajiao",
-      "vod_time": "2026-12-15 21:54:31",
-      "vod_remarks": "更新至11集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 111187,
-      "vod_name": "此刻的生活",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "cikedeshenghuo",
-      "vod_time": "2026-12-15 21:54:08",
-      "vod_remarks": "全30集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 112005,
-      "vod_name": "不如去死",
-      "type_id": 24,
-      "type_name": "悬疑片",
-      "vod_en": "buruqusi",
-      "vod_time": "2026-12-15 20:50:55",
-      "vod_remarks": "正片",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 112004,
-      "vod_name": "纸老虎",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "zhilaohu",
-      "vod_time": "2026-12-15 20:44:36",
-      "vod_remarks": "正片",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 105668,
-      "vod_name": "女神配对计划2",
-      "type_id": 35,
-      "type_name": "港台综艺",
-      "vod_en": "nvshenpeiduijihua2",
-      "vod_time": "2026-12-15 20:26:57",
-      "vod_remarks": "更新至15集",
-      "vod_play_from": "360zy"
-    },
-    {
-      "vod_id": 109176,
-      "vod_name": "圣丹尼斯医院第三季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "shengdannisiyiyuandisanji",
-      "vod_time": "2026-12-15 20:26:23",
-      "vod_remarks": "更新至06集",
+      "vod_en": "aihuijiazhisandaitongtangguoyu",
+      "vod_time": "2026-12-16 20:10:28",
+      "vod_remarks": "更新至91集",
       "vod_play_from": "360zy"
     },
     {
@@ -192,18 +22,188 @@
       "type_id": 14,
       "type_name": "香港剧",
       "vod_en": "aihuijiazhisandaitongtangyueyu",
-      "vod_time": "2026-12-15 20:14:54",
-      "vod_remarks": "更新至90集",
+      "vod_time": "2026-12-16 20:09:56",
+      "vod_remarks": "更新至91集",
       "vod_play_from": "360zy"
     },
     {
-      "vod_id": 103352,
-      "vod_name": "爱·回家之三代同糖国语",
-      "type_id": 14,
-      "type_name": "香港剧",
-      "vod_en": "aihuijiazhisandaitongtangguoyu",
-      "vod_time": "2026-12-15 20:14:31",
-      "vod_remarks": "更新至90集",
+      "vod_id": 110579,
+      "vod_name": "妈祖在人间",
+      "type_id": 30,
+      "type_name": "台湾剧",
+      "vod_en": "mazuzairenjian",
+      "vod_time": "2026-12-16 19:54:53",
+      "vod_remarks": "更新至19集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 112072,
+      "vod_name": "新聊斋",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "xinliaozhai",
+      "vod_time": "2026-12-16 19:54:34",
+      "vod_remarks": "更新至06集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 104932,
+      "vod_name": "灵境行者",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "lingjingxingzhe",
+      "vod_time": "2026-12-16 19:47:10",
+      "vod_remarks": "更新至17集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 112073,
+      "vod_name": "人生来点甜",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "renshenglaidiantian",
+      "vod_time": "2026-12-16 19:38:54",
+      "vod_remarks": "正片",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 107708,
+      "vod_name": "时空爱戒",
+      "type_id": 33,
+      "type_name": "泰国剧",
+      "vod_en": "shikongaijie",
+      "vod_time": "2026-12-16 18:40:55",
+      "vod_remarks": "更新至22集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 112001,
+      "vod_name": "同行相轻",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "tongxingxiangqing",
+      "vod_time": "2026-12-16 18:23:27",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 110915,
+      "vod_name": "古乐风华录",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "gulefenghualu",
+      "vod_time": "2026-12-16 18:22:47",
+      "vod_remarks": "更新至32集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 111598,
+      "vod_name": "贵族高中：我们之间的鸿沟第三季",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "guizugaozhongwomenzhijiandehonggoudisanji",
+      "vod_time": "2026-12-16 18:22:26",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 111113,
+      "vod_name": "坏猴子第二季",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "huaihouzidierji",
+      "vod_time": "2026-12-16 18:15:13",
+      "vod_remarks": "更新至03集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 101006,
+      "vod_name": "家庭关系证明书",
+      "type_id": 15,
+      "type_name": "韩国剧",
+      "vod_en": "jiatingguanxizhengmingshu",
+      "vod_time": "2026-12-16 18:14:58",
+      "vod_remarks": "更新至101集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 111596,
+      "vod_name": "宝珠之归航录",
+      "type_id": 38,
+      "type_name": "国产动漫",
+      "vod_en": "baozhuzhiguihang",
+      "vod_time": "2026-12-16 18:14:38",
+      "vod_remarks": "更新至13集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 111601,
+      "vod_name": "云初令",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "yunchuling",
+      "vod_time": "2026-12-16 18:06:55",
+      "vod_remarks": "更新至19集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 74298,
+      "vod_name": "11点热吵店",
+      "type_id": 35,
+      "type_name": "港台综艺",
+      "vod_en": "11dianrechaodian",
+      "vod_time": "2026-12-16 14:37:52",
+      "vod_remarks": "更新至20261215期",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 110015,
+      "vod_name": "日落时分说爱你第二季",
+      "type_id": 34,
+      "type_name": "大陆综艺",
+      "vod_en": "riluoshifenshuoainidierji",
+      "vod_time": "2026-12-16 14:37:34",
+      "vod_remarks": "更新至20261216期特别加更",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 106877,
+      "vod_name": "花朵盛开",
+      "type_id": 31,
+      "type_name": "日本剧",
+      "vod_en": "huaduoshengkai",
+      "vod_time": "2026-12-16 14:36:06",
+      "vod_remarks": "更新至58集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 107327,
+      "vod_name": "我们的抒情曲2",
+      "type_id": 36,
+      "type_name": "日韩综艺",
+      "vod_en": "womendeshuqingqu2",
+      "vod_time": "2026-12-16 14:35:30",
+      "vod_remarks": "更新至11集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 107856,
+      "vod_name": "针线缘",
+      "type_id": 30,
+      "type_name": "台湾剧",
+      "vod_en": "zhenxianyuan",
+      "vod_time": "2026-12-16 14:35:07",
+      "vod_remarks": "更新至91集",
+      "vod_play_from": "360zy"
+    },
+    {
+      "vod_id": 74340,
+      "vod_name": "郊廉出发吧！",
+      "type_id": 35,
+      "type_name": "港台综艺",
+      "vod_en": "jiaolianchufaba",
+      "vod_time": "2026-12-16 14:34:49",
+      "vod_remarks": "更新至202611129期",
       "vod_play_from": "360zy"
     }
   ],

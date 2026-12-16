@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-15T21:54:43.215538+00:00",
+  "checked_at_utc": "2026-12-16T13:36:51.227157+00:00",
   "repository": "LDeom/TVBox-Config",
   "source": "this repository only; no upstream sync",
-  "total_json": 769,
-  "valid_count": 765,
+  "total_json": 811,
+  "valid_count": 807,
   "repaired_count": 0,
   "invalid_count": 4,
   "missing_local_reference_count": 102,

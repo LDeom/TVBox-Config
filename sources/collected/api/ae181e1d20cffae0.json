@@ -2,178 +2,48 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 4981,
+  "pagecount": 4982,
   "limit": "20",
-  "total": 99606,
+  "total": 99623,
   "list": [
     {
-      "vod_id": 98900,
-      "vod_name": "天是红河岸",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "tianshihonghean",
-      "vod_time": "2026-12-16 01:43:49",
-      "vod_remarks": "已完结",
+      "vod_id": 100898,
+      "vod_name": "复仇者联盟5",
+      "type_id": 6,
+      "type_name": "动作片",
+      "vod_en": "fuchouzhelianmeng5",
+      "vod_time": "2026-12-16 21:15:54",
+      "vod_remarks": "TS抢先",
       "vod_play_from": "feifan,ffm3u8"
     },
     {
-      "vod_id": 99830,
-      "vod_name": "弹珠汽水瓶里的千岁同学Part 2",
+      "vod_id": 99705,
+      "vod_name": "佐佐木与文鸟小哔第二季",
       "type_id": 30,
       "type_name": "日韩动漫",
-      "vod_en": "danzhuqishuipinglideqiansuitongxuePart2",
-      "vod_time": "2026-12-16 01:11:21",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 100544,
-      "vod_name": "假面骑士麦斯国语",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "jiamianqishimaisiguoyu",
-      "vod_time": "2026-12-16 00:25:46",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 99694,
-      "vod_name": "假面骑士麦斯",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "jiamianqishimaisi",
-      "vod_time": "2026-12-16 00:24:54",
-      "vod_remarks": "更新至第14集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 49329,
-      "vod_name": "新宝可梦",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "xinbaokemeng",
-      "vod_time": "2026-12-16 00:23:31",
-      "vod_remarks": "更新至第161集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 99691,
-      "vod_name": "被流放的开挂魔术师讴歌随心所欲第二人生",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "beiliufangdekaiguamoshushiougesuixinsuoyudierrensheng",
-      "vod_time": "2026-12-15 23:46:29",
+      "vod_en": "zuozuomuyuwenniaoxiaobidierji",
+      "vod_time": "2026-12-16 21:13:32",
       "vod_remarks": "更新至第11集",
       "vod_play_from": "feifan,ffm3u8"
     },
     {
-      "vod_id": 99690,
-      "vod_name": "超巡！超条前辈",
+      "vod_id": 99704,
+      "vod_name": "世界最强魔女，始动",
       "type_id": 30,
       "type_name": "日韩动漫",
-      "vod_en": "chaoxunchaotiaoqianbei",
-      "vod_time": "2026-12-15 23:10:23",
+      "vod_en": "shijiezuiqiangmonvshidong",
+      "vod_time": "2026-12-16 21:13:03",
       "vod_remarks": "更新至第11集",
       "vod_play_from": "feifan,ffm3u8"
     },
     {
-      "vod_id": 99688,
-      "vod_name": "战斗之魂［Re］绝界之空",
+      "vod_id": 100897,
+      "vod_name": "来自深渊：觉醒的神秘",
       "type_id": 30,
       "type_name": "日韩动漫",
-      "vod_en": "zhandouzhihunRejuejiezhikong",
-      "vod_time": "2026-12-15 23:09:17",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 99626,
-      "vod_name": "幻想水浒传",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "huanxiangshuihuchuan",
-      "vod_time": "2026-12-15 23:08:13",
-      "vod_remarks": "更新至第11集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 100754,
-      "vod_name": "第二个信号",
-      "type_id": 15,
-      "type_name": "韩国剧",
-      "vod_en": "diergexinhao",
-      "vod_time": "2026-12-15 23:04:22",
-      "vod_remarks": "更新至第05集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 100434,
-      "vod_name": "碰撞搜查线第二季",
-      "type_id": 15,
-      "type_name": "韩国剧",
-      "vod_en": "pengzhuangsouchaxiandierji",
-      "vod_time": "2026-12-15 22:52:41",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 99689,
-      "vod_name": "绑架游戏2026",
-      "type_id": 22,
-      "type_name": "日本剧",
-      "vod_en": "bangjiayouxi2026",
-      "vod_time": "2026-12-15 22:27:58",
-      "vod_remarks": "已完结",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 100694,
-      "vod_name": "此刻的生活",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "cikedeshenghuo",
-      "vod_time": "2026-12-15 22:13:27",
-      "vod_remarks": "已完结",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 99687,
-      "vod_name": "冷淡的佐藤同学只对我撒娇",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "lengdandezuotengtongxuezhiduiwosajiao",
-      "vod_time": "2026-12-15 21:43:55",
-      "vod_remarks": "更新至第11集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 100767,
-      "vod_name": "心之战",
-      "type_id": 24,
-      "type_name": "泰国剧",
-      "vod_en": "xinzhizhan",
-      "vod_time": "2026-12-15 21:17:58",
-      "vod_remarks": "更新至第02集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 99686,
-      "vod_name": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "luanshiqianjinniyalisidunzhuanshengweijiaoruoqianjindeshishenwurenhualiwushuanglu",
-      "vod_time": "2026-12-15 21:01:12",
-      "vod_remarks": "更新至第11集",
-      "vod_play_from": "feifan,ffm3u8"
-    },
-    {
-      "vod_id": 100192,
-      "vod_name": "圣丹尼斯医院第三季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "shengdannisiyiyuandisanji",
-      "vod_time": "2026-12-15 21:00:57",
-      "vod_remarks": "更新至第06集",
+      "vod_en": "laizishenyuanjuexingdeshenmi",
+      "vod_time": "2026-12-16 21:12:08",
+      "vod_remarks": "TC中字",
       "vod_play_from": "feifan,ffm3u8"
     },
     {
@@ -182,8 +52,8 @@
       "type_id": 14,
       "type_name": "香港剧",
       "vod_en": "jingshigedalaoyueyu",
-      "vod_time": "2026-12-15 20:47:08",
-      "vod_remarks": "更新至第02集",
+      "vod_time": "2026-12-16 21:01:05",
+      "vod_remarks": "更新至第03集",
       "vod_play_from": "feifan,ffm3u8"
     },
     {
@@ -192,8 +62,38 @@
       "type_id": 14,
       "type_name": "香港剧",
       "vod_en": "jingshigedalaoguoyu",
-      "vod_time": "2026-12-15 20:46:27",
-      "vod_remarks": "更新至第02集",
+      "vod_time": "2026-12-16 21:00:37",
+      "vod_remarks": "更新至第03集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 100896,
+      "vod_name": "公元元年",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "gongyuanyuannian",
+      "vod_time": "2026-12-16 20:41:17",
+      "vod_remarks": "TC中字",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 98985,
+      "vod_name": "爱·回家之三代同糖国语",
+      "type_id": 14,
+      "type_name": "香港剧",
+      "vod_en": "aihuijiazhisandaitongtangguoyu",
+      "vod_time": "2026-12-16 20:20:12",
+      "vod_remarks": "更新至第91集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 98770,
+      "vod_name": "东京三十岁左右",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "dongjingsanshisuizuoyou",
+      "vod_time": "2026-12-16 20:09:56",
+      "vod_remarks": "已完结+SP",
       "vod_play_from": "feifan,ffm3u8"
     },
     {
@@ -202,8 +102,108 @@
       "type_id": 14,
       "type_name": "香港剧",
       "vod_en": "aihuijiazhisandaitongtangyueyu",
-      "vod_time": "2026-12-15 20:09:30",
-      "vod_remarks": "更新至第90集",
+      "vod_time": "2026-12-16 20:08:12",
+      "vod_remarks": "更新至第91集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 100895,
+      "vod_name": "广州风云",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "guangzhoufengyun",
+      "vod_time": "2026-12-16 20:05:08",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 100559,
+      "vod_name": "逆位恋人",
+      "type_id": 15,
+      "type_name": "韩国剧",
+      "vod_en": "niweilianren",
+      "vod_time": "2026-12-16 20:00:44",
+      "vod_remarks": "更新至第03集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 99224,
+      "vod_name": "灵境行者",
+      "type_id": 29,
+      "type_name": "国产动漫",
+      "vod_en": "lingjingxingzhe",
+      "vod_time": "2026-12-16 19:02:04",
+      "vod_remarks": "更新至第17集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 100894,
+      "vod_name": "新聊斋",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "xinliaozhai",
+      "vod_time": "2026-12-16 18:15:50",
+      "vod_remarks": "更新至第06集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 100777,
+      "vod_name": "云初令",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "yunchuling",
+      "vod_time": "2026-12-16 18:01:47",
+      "vod_remarks": "更新至第19集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 100621,
+      "vod_name": "古乐风华录",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "gulefenghualu",
+      "vod_time": "2026-12-16 17:56:09",
+      "vod_remarks": "更新至第32集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 100773,
+      "vod_name": "贵族高中：我们之间的鸿沟第三季",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "guizugaozhongwomenzhijiandehonggoudisanji",
+      "vod_time": "2026-12-16 17:24:54",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 7474,
+      "vod_name": "小姐不熙娣",
+      "type_id": 26,
+      "type_name": "港台综艺",
+      "vod_en": "xiaojiebuxidi",
+      "vod_time": "2026-12-16 15:23:42",
+      "vod_remarks": "更新至第20261209期",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 7746,
+      "vod_name": "食尚玩家",
+      "type_id": 26,
+      "type_name": "港台综艺",
+      "vod_en": "shishangwanji20260901a",
+      "vod_time": "2026-12-16 15:22:50",
+      "vod_remarks": "更新至第20261215期",
+      "vod_play_from": "feifan,ffm3u8"
+    },
+    {
+      "vod_id": 7470,
+      "vod_name": "全民星攻略",
+      "type_id": 26,
+      "type_name": "港台综艺",
+      "vod_en": "quanminxinggonglue",
+      "vod_time": "2026-12-16 15:21:54",
+      "vod_remarks": "更新至第20261215期",
       "vod_play_from": "feifan,ffm3u8"
     }
   ],

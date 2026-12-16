@@ -5,20 +5,28 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_国王杯",
-      "type_name": "国王杯"
+      "type_id": "league_CBA",
+      "type_name": "CBA"
     },
     {
-      "type_id": "league_欧篮联",
-      "type_name": "欧篮联"
+      "type_id": "league_中NBL",
+      "type_name": "中NBL"
     },
     {
-      "type_id": "league_意杯",
-      "type_name": "意杯"
+      "type_id": "league_菲州长杯",
+      "type_name": "菲州长杯"
     },
     {
-      "type_id": "league_葡U23",
-      "type_name": "葡U23"
+      "type_id": "league_WCBA",
+      "type_name": "WCBA"
+    },
+    {
+      "type_id": "league_东盟锦",
+      "type_name": "东盟锦"
+    },
+    {
+      "type_id": "league_沙特甲",
+      "type_name": "沙特甲"
     },
     {
       "type_id": "replay_all",
@@ -33,63 +41,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L2",
-      "vod_name": "国王杯 CF安特克拉 vs 比利亚雷亚尔 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/6b4e377974d6bd4cfa5486987a614a66.png",
+      "vod_id": "L41",
+      "vod_name": "CBA 广州 vs 四川 - 直播41",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/858cde8d2c075296f24e7ee61929fbeb.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L239",
-      "vod_name": "国王杯 CF安特克拉 vs 比利亚雷亚尔 - 原声35",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/6b4e377974d6bd4cfa5486987a614a66.png",
+      "vod_name": "CBA 广州 vs 四川 - 原声35",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/858cde8d2c075296f24e7ee61929fbeb.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L10",
-      "vod_name": "国王杯 卡塔赫纳 vs 塞维利亚 - 直播10",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d5809db0321d41ee34ba5b481f86e01f.png",
+      "vod_id": "L408",
+      "vod_name": "CBA 辽宁 vs 北京 - 中文解说4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/03173dab50b9418d1a834a91104d90a4.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L219",
-      "vod_name": "国王杯 卡塔赫纳 vs 塞维利亚 - 原声15",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d5809db0321d41ee34ba5b481f86e01f.png",
+      "vod_id": "L36",
+      "vod_name": "CBA 辽宁 vs 北京 - 直播36",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/03173dab50b9418d1a834a91104d90a4.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L3",
-      "vod_name": "意杯 博洛尼亚 vs 巴勒莫 - 直播3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/de1764657d2642e0893928e7ed86a19c.png",
+      "vod_id": "L240",
+      "vod_name": "CBA 辽宁 vs 北京 - 原声36",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/03173dab50b9418d1a834a91104d90a4.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L205",
-      "vod_name": "意杯 博洛尼亚 vs 巴勒莫 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/de1764657d2642e0893928e7ed86a19c.png",
+      "vod_id": "L42",
+      "vod_name": "WCBA 新疆天山女篮 vs 河南豫光金铅女篮 - 直播42",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/f7f59b30d166277fab63075d539a5c93.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L34",
-      "vod_name": "欧篮联 巴黎 vs 奥林匹亚科斯 - 直播34",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/f96bb22cdad391337c9f1a8585b07dcc.png",
+      "vod_id": "L245",
+      "vod_name": "东盟锦 婆罗洲FC vs 拉查武里 - 原声41",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L234",
-      "vod_name": "欧篮联 巴黎 vs 奥林匹亚科斯 - 原声30",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/f96bb22cdad391337c9f1a8585b07dcc.png",
+      "vod_id": "L29",
+      "vod_name": "中NBL 山东蜜獾 vs 长沙勇胜 - 直播29",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8b40ca8271bd1a8f5236116a3b20b77e.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L33",
-      "vod_name": "欧篮联 皇家马德里 vs 拜仁慕尼黑 - 直播33",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
+      "vod_id": "L238",
+      "vod_name": "中NBL 山东蜜獾 vs 长沙勇胜 - 原声34",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8b40ca8271bd1a8f5236116a3b20b77e.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L228",
-      "vod_name": "欧篮联 皇家马德里 vs 拜仁慕尼黑 - 原声24",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
+      "vod_id": "L247",
+      "vod_name": "沙特甲 积尼达 vs 塞卡凯阿拉伯 - 原声43",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/fd5aee9ffe07250e37324ffc26a296a3.png",
       "vod_remarks": "直播中"
     }
   ]
