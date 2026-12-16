@@ -1,0 +1,242 @@
+{
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 7263,
+  "limit": 20,
+  "total": 145252,
+  "list": [
+    {
+      "vod_id": 307730,
+      "vod_name": "火旺",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "huowang",
+      "vod_time": "2026-12-16 16:09:39",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "co,bfzym3u8,qq,hhm3u8,rym3u8,NBY,shvip,PAN1,fym3u8,ffm3u8"
+    },
+    {
+      "vod_id": 310376,
+      "vod_name": "神兽助我成后",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "shenshouzhuwochenghou",
+      "vod_time": "2026-12-16 16:09:12",
+      "vod_remarks": "更新至61话",
+      "vod_play_from": "co"
+    },
+    {
+      "vod_id": 304048,
+      "vod_name": "灵气复苏：我养的宠物是祖龙",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "lingqifusuwoyangdechongwushizulong",
+      "vod_time": "2026-12-16 16:09:12",
+      "vod_remarks": "更新至52话",
+      "vod_play_from": "co"
+    },
+    {
+      "vod_id": 302233,
+      "vod_name": "三岁姑奶奶驾到，豪门全家宠",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "sansuigunainaijiadaohaomenquanjiachong",
+      "vod_time": "2026-12-16 16:09:12",
+      "vod_remarks": "更新至58/116话",
+      "vod_play_from": "co"
+    },
+    {
+      "vod_id": 293217,
+      "vod_name": "永恒：辛追的一生",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "yonghengxinzhuideyisheng",
+      "vod_time": "2026-12-16 16:09:12",
+      "vod_remarks": "共4集，更新至4集",
+      "vod_play_from": "rym3u8,mgtv,co"
+    },
+    {
+      "vod_id": 288057,
+      "vod_name": "小表弟之无限纵横图",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "xiaobiaodizhiwuxianzonghengtu",
+      "vod_time": "2026-12-16 16:09:12",
+      "vod_remarks": "更新至19/32话，2026年8月15日10点首更2集，后续每周六10点更新1集，从2027年1月2日起每周六、周三10点更新1集",
+      "vod_play_from": "co,shvip,hhm3u8"
+    },
+    {
+      "vod_id": 98920,
+      "vod_name": "哈哈哈哈哈第4季",
+      "type_id": 23,
+      "type_name": "综艺",
+      "vod_en": "hahahahahadisiji",
+      "vod_time": "2026-12-16 16:09:12",
+      "vod_remarks": "超赫鹿爆改大澡堂",
+      "vod_play_from": "qq,qiyi,hhm3u8,NBY,rym3u8,co"
+    },
+    {
+      "vod_id": 310375,
+      "vod_name": "半拍误会",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "banpaiwuhui",
+      "vod_time": "2026-12-16 16:09:10",
+      "vod_remarks": "更新至28/60话",
+      "vod_play_from": "co"
+    },
+    {
+      "vod_id": 309958,
+      "vod_name": "火场追凶",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "huochangzhuixiong",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "更新至第10集",
+      "vod_play_from": "co,youku,rym3u8,bfzym3u8,hhm3u8,fym3u8,NBY,shvip,PAN1,ffm3u8"
+    },
+    {
+      "vod_id": 308782,
+      "vod_name": "胜意昭华",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "shengyizhaohua",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "更新至第15集",
+      "vod_play_from": "co,rym3u8,mgtv,bfzym3u8,hhm3u8,fym3u8,shvip,ffm3u8,PAN1"
+    },
+    {
+      "vod_id": 308067,
+      "vod_name": "疾风劲草",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "jifengjincao",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "已完结",
+      "vod_play_from": "co,rym3u8,youku,bfzym3u8,shvip,NBY,hhm3u8,PAN1,fym3u8,ffm3u8"
+    },
+    {
+      "vod_id": 307944,
+      "vod_name": "此刻的生活",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "cikedeshenghuo",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "更新至第30集",
+      "vod_play_from": "co,hhm3u8,bfzym3u8,rym3u8,PAN1,qq,NBY,shvip,fym3u8,ffm3u8"
+    },
+    {
+      "vod_id": 304698,
+      "vod_name": "不为人知的故事",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "buweirenzhidegushi",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "全21集",
+      "vod_play_from": "co,rym3u8,bfzym3u8,hhm3u8,fym3u8,shvip,NBY,PAN1,youku,ffm3u8"
+    },
+    {
+      "vod_id": 303914,
+      "vod_name": "碰撞搜查线2",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "pengzhuangsouchaxian2",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "连载中，更新至10集，每周一,二更新",
+      "vod_play_from": "PAN1"
+    },
+    {
+      "vod_id": 293480,
+      "vod_name": "妈妈发疯了",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "mamafafengliao",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "更新至56集/全80集",
+      "vod_play_from": "bfzym3u8,hhm3u8,rym3u8,NBY,fym3u8,PAN1,co,ffm3u8"
+    },
+    {
+      "vod_id": 41249,
+      "vod_name": "吞噬星空",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "tunshixingkong",
+      "vod_time": "2026-12-16 16:08:06",
+      "vod_remarks": "更新至第253集",
+      "vod_play_from": "qq,hhm3u8,NBY,rym3u8,bfzym3u8,NSYS,fym3u8,shvip,co,PAN1,ffm3u8"
+    },
+    {
+      "vod_id": 304616,
+      "vod_name": "古乐风华录",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "gulefenghualu",
+      "vod_time": "2026-12-16 16:08:05",
+      "vod_remarks": "更新至第31集",
+      "vod_play_from": "co,bfzym3u8,hhm3u8,qq,rym3u8,mgtv,NBY,shvip,fym3u8,PAN1,ffm3u8"
+    },
+    {
+      "vod_id": 293804,
+      "vod_name": "花朵盛开",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "huaduoshengkai",
+      "vod_time": "2026-12-16 16:08:04",
+      "vod_remarks": "58",
+      "vod_play_from": "bfzym3u8,rym3u8,hhm3u8,NBY,fym3u8,PAN1,co,ffm3u8"
+    },
+    {
+      "vod_id": 307786,
+      "vod_name": "第五名发家",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "diwumingfajia",
+      "vod_time": "2026-12-16 16:08:03",
+      "vod_remarks": "完结",
+      "vod_play_from": "rym3u8,youku,co,bfzym3u8,hhm3u8,fym3u8,PAN1,NBY,shvip,ffm3u8"
+    },
+    {
+      "vod_id": 308643,
+      "vod_name": "夜玲珑",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "yelinglong",
+      "vod_time": "2026-12-16 16:08:02",
+      "vod_remarks": "更新至第16集",
+      "vod_play_from": "hhm3u8,rym3u8,bfzym3u8,co,shvip,ffm3u8,fym3u8,PAN1,qq"
+    }
+  ],
+  "class": [
+    {
+      "type_id": 20,
+      "type_pid": 0,
+      "type_name": "文章"
+    },
+    {
+      "type_id": 21,
+      "type_pid": 0,
+      "type_name": "电影"
+    },
+    {
+      "type_id": 22,
+      "type_pid": 0,
+      "type_name": "剧集"
+    },
+    {
+      "type_id": 23,
+      "type_pid": 0,
+      "type_name": "综艺"
+    },
+    {
+      "type_id": 24,
+      "type_pid": 0,
+      "type_name": "动漫"
+    },
+    {
+      "type_id": 25,
+      "type_pid": 0,
+      "type_name": "短剧"
+    }
+  ]
+}
