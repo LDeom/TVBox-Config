@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T13:37:25.238573+00:00",
+  "generated_at": "2026-12-17T08:40:14.094239+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
   "valid_config_count": 49,
   "failed_config_count": 27,
-  "tested_vod_api_count": 104,
-  "valid_vod_api_count": 74,
-  "new_manifest_entries": 0,
+  "tested_vod_api_count": 110,
+  "valid_vod_api_count": 84,
+  "new_manifest_entries": 8,
   "configs": [
     {
       "group": "裤佬线路",
@@ -126,7 +126,7 @@
       "group": "小虎斑",
       "url": "http://hb.小虎斑.site:25252/仅供测试",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='103.205.254.65', port=25252): Max retries exceeded with url: /%C3%A4%C2%BB%C2%85%C3%A4%C2%BE%C2%9B%C3%A6%C2%B5%C2%8B%C3%A8%C2%AF%C2%95 (Caused by ConnectTimeoutError(<HTTPConnection(host='1"
+      "detail": "HTTP 404"
     },
     {
       "group": "王二小",
@@ -240,7 +240,7 @@
       "group": "嗨哥魔改",
       "url": "https://api.hgyx.vip/hgyx.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='api.hgyx.vip', port=443): Max retries exceeded with url: /hgyx.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.hgyx.vip', port=443) at 0x7ebe7c70d970>, 'Connection to api.hg"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='api.hgyx.vip', port=443): Max retries exceeded with url: /hgyx.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.hgyx.vip', port=443) at 0x7fe380cbf7d0>, 'Connection to api.hg"
     },
     {
       "group": "讴歌",
@@ -324,7 +324,7 @@
       "group": "clun",
       "url": "https://clun.top/box.json",
       "status": "配置有效",
-      "site_count": 20
+      "site_count": 30
     },
     {
       "group": "夏夏影视",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7ebe7c746a20>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7fe380cbc410>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -473,7 +473,7 @@
       "group": "裤佬线路",
       "status": "有效影视 JSON",
       "http": 200,
-      "detail": "列表项目数≥11; 字段=vod_id,vod_name,vod_pic",
+      "detail": "列表项目数≥8; 字段=vod_id,vod_name,vod_pic",
       "valid": true
     },
     {
@@ -541,8 +541,10 @@
       "api": "https://jszyapi.com/api.php/provide/vod/",
       "type": "1",
       "group": "宝盒",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "360┃资源",
@@ -599,9 +601,10 @@
       "api": "https://www.qlys.cc/api.php/provide/vod/",
       "type": "1",
       "group": "宝盒",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='www.qlys.cc', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "优质┃采集",
@@ -699,7 +702,7 @@
       "type": "1",
       "group": "宝盒",
       "status": "请求失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='hong.hgyx.vip', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by ConnectTimeoutError(<HTTPSConnection(host='hong.hgyx.vip', port=443) at 0x7ebe7c744d70>, ",
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='hong.hgyx.vip', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by ConnectTimeoutError(<HTTPSConnection(host='hong.hgyx.vip', port=443) at 0x7fe380cc7e60>, ",
       "valid": false
     },
     {
@@ -795,8 +798,10 @@
       "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "小马",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "影视 | 建安",
@@ -982,7 +987,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 252744465386 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 402947716457 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1061,13 +1066,14 @@
       "valid": true
     },
     {
-      "name": "豆瓣 | 采集",
-      "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
+      "name": "ikun | 采集",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "请求失败",
-      "detail": "域名解析或 URL 校验失败：[Errno -5] No address associated with hostname",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "创享 | 采集",
@@ -1088,8 +1094,18 @@
       "valid": true
     },
     {
+      "name": "量子 | 采集",
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "valid": true
+    },
+    {
       "name": "非凡 | 采集",
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
       "status": "有效影视 JSON",
@@ -1099,7 +1115,7 @@
     },
     {
       "name": "无尽 | 采集",
-      "api": "https://api.wujinapi.net/api.php/provide/vod/",
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
       "status": "有效影视 JSON",
@@ -1128,16 +1144,6 @@
       "valid": true
     },
     {
-      "name": "速播 | 采集",
-      "api": "https://subocaiji.com/api.php/provide/vod/",
-      "type": "1",
-      "group": "clun",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
       "name": "樱花 | 采集",
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
       "type": "1",
@@ -1146,7 +1152,7 @@
       "http": 403
     },
     {
-      "name": "黑木耳 | 采集",
+      "name": "木耳 | 采集",
       "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
@@ -1164,18 +1170,8 @@
       "valid": true
     },
     {
-      "name": "ikun | 采集",
-      "api": "https://ikunzyapi.com/api.php/provide/vod/",
-      "type": "1",
-      "group": "clun",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "暴風 | 采集",
-      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "name": "暴风 | 采集",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
       "status": "有效影视 JSON",
@@ -1220,6 +1216,76 @@
       "status": "请求失败",
       "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='mtzy.me', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))",
       "valid": false
+    },
+    {
+      "name": "巨量 | 采集",
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "valid": true
+    },
+    {
+      "name": "魔都 | 采集",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "最大 | 采集",
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "如意 | 采集",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "极速 | 采集",
+      "api": "https://jszyapicj.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "牛牛 | 采集",
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "鸭鸭 | 采集",
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "type": "1",
+      "group": "clun",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "移动｜星源",
@@ -1358,7 +1424,7 @@
       "group": "哈吉米",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 637684200403 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 747014797755 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {

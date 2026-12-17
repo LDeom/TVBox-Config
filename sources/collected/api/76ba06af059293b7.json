@@ -1,0 +1,632 @@
+{
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 8440,
+  "limit": 20,
+  "total": 168784,
+  "list": [
+    {
+      "vod_id": 171482,
+      "vod_name": "伪人千金归来，全家天天破大防第二季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "weirenqianjinguilaiquanjiatiantianpodafangdierji",
+      "vod_time": "2026-12-17 16:40:06",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/0d80c7cbdc3939c418d9e184a8722937.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "W",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171481,
+      "vod_name": "春秋蝉鸣时，帝师归来日",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "chunqiuchanmingshidishiguilairi",
+      "vod_time": "2026-12-17 16:34:44",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/8d3260b786463ab4df8b1ce2d0e2a4ed.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "C",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171480,
+      "vod_name": "上班哪有吃饭香第二季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "shangbannayouchifanxiangdierji",
+      "vod_time": "2026-12-17 16:33:57",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/ab971875a2902a57dfd009601f065144.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "S",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171479,
+      "vod_name": "搬空国库医妃带着空间流放千里3",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "bankongguokuyifeidaizhuokongjianliufangqianli3",
+      "vod_time": "2026-12-17 16:33:13",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/3d9201af638b615f5fffb96fcadee9d2.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "B",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171478,
+      "vod_name": "被主播背刺开除，我开下午营业早餐店第9季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "beizhubobeicikaichuwokaixiawuyingyezaocandiandi9ji",
+      "vod_time": "2026-12-17 16:32:22",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/fa2d7064271c8349df8cde424539a6f3.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "B",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171477,
+      "vod_name": "地摊神厨，我一开张大佬排队等撸串",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "ditanshenchuwoyikaizhangdalaopaiduidengluchuan",
+      "vod_time": "2026-12-17 16:31:39",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/30c9942d6694e070b1b49ac0351fa944.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "D",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171476,
+      "vod_name": "王爷的佛珠又碎了",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "wangyedefozhuyousuiliao",
+      "vod_time": "2026-12-17 16:30:53",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/028e42d5a400dca8b8d2de405f82ca5d.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "W",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171475,
+      "vod_name": "墨总超护短，夫人每天在线打脸第一季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "mozongchaohuduanfurenmeitianzaixiandaliandiyiji",
+      "vod_time": "2026-12-17 16:30:06",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/6a1854a5708db961ac50d8ac0cfced01.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "M",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171474,
+      "vod_name": "当时只道是卿卿AI漫剧",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "dangshizhidaoshiqingqingAImanju",
+      "vod_time": "2026-12-17 16:26:12",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/ada202fb831cae7a33da56bb19d8ba09.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "D",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171473,
+      "vod_name": "系统绑错穿二代，一吻逼疯清冷世家子",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "xitongbangcuochuanerdaiyiwenbifengqinglengshijiazi",
+      "vod_time": "2026-12-17 16:24:37",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/30778de06db87809f8cc5a0bc7466c9e.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "X",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171472,
+      "vod_name": "谁见日出东方照扶桑第二季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "shuijianrichudongfangzhaofusangdierji",
+      "vod_time": "2026-12-17 16:21:30",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/a380c6dcff79f0d118825565e84e4057.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "S",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171471,
+      "vod_name": "小宁的归途",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "xiaoningdeguitu",
+      "vod_time": "2026-12-17 16:20:25",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/f404d4ab4b32d9cd3d3e2f07e0871e88.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "X",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171470,
+      "vod_name": "天命神算",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "tianmingshensuan",
+      "vod_time": "2026-12-17 16:19:46",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/43822153bce052171cee4b4a08f0e6f4.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "T",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171469,
+      "vod_name": "异闻管理局第二季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "yiwenguanlijudierji",
+      "vod_time": "2026-12-17 16:19:07",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/c88942564ebce6d60343eff040b11e46.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "Y",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171468,
+      "vod_name": "异闻管理局",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "yiwenguanliju",
+      "vod_time": "2026-12-17 16:18:29",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/329707349d1cf7ae651314c2b708423a.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "Y",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171467,
+      "vod_name": "全球杀机：天黑请睁眼",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "quanqiushajitianheiqingzhengyan",
+      "vod_time": "2026-12-17 16:17:48",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/e32365b5e465d2ee7ef339e41c48bfc2.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "Q",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171466,
+      "vod_name": "酒痴师兄一剑无敌",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "jiuchishixiongyijianwudi",
+      "vod_time": "2026-12-17 16:17:07",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/0e66b7b5f38ee17f39edeb16b8984b4d.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "J",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171465,
+      "vod_name": "穿越古代，全家都是行业大佬第二季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "chuanyuegudaiquanjiadushixingyedalaodierji",
+      "vod_time": "2026-12-17 16:16:25",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/337794bdfe1acfc41f4276c065a97771.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "C",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171464,
+      "vod_name": "“栀”属于你！恰好是你",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "zhishuyuniqiahaoshini",
+      "vod_time": "2026-12-17 16:15:37",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/c1648bae7a61a14ba41fa7c1cd803f1c.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "Z",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171463,
+      "vod_name": "悍妻归来2，将军请接招",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "hanqiguilai2jiangjunqingjiezhao",
+      "vod_time": "2026-12-17 16:14:51",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261217-1/b7907543040cac1384347c0d35442b58.jpg",
+      "vod_area": "",
+      "vod_lang": "",
+      "vod_year": "2026",
+      "vod_letter": "H",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    }
+  ],
+  "class": [
+    {
+      "type_id": 1,
+      "type_pid": 0,
+      "type_name": "电影片"
+    },
+    {
+      "type_id": 2,
+      "type_pid": 0,
+      "type_name": "连续剧"
+    },
+    {
+      "type_id": 3,
+      "type_pid": 0,
+      "type_name": "综艺片"
+    },
+    {
+      "type_id": 4,
+      "type_pid": 0,
+      "type_name": "动漫片"
+    },
+    {
+      "type_id": 6,
+      "type_pid": 1,
+      "type_name": "动作片"
+    },
+    {
+      "type_id": 7,
+      "type_pid": 1,
+      "type_name": "喜剧片"
+    },
+    {
+      "type_id": 8,
+      "type_pid": 1,
+      "type_name": "爱情片"
+    },
+    {
+      "type_id": 9,
+      "type_pid": 1,
+      "type_name": "科幻片"
+    },
+    {
+      "type_id": 10,
+      "type_pid": 1,
+      "type_name": "恐怖片"
+    },
+    {
+      "type_id": 11,
+      "type_pid": 1,
+      "type_name": "剧情片"
+    },
+    {
+      "type_id": 12,
+      "type_pid": 1,
+      "type_name": "战争片"
+    },
+    {
+      "type_id": 13,
+      "type_pid": 2,
+      "type_name": "国产剧"
+    },
+    {
+      "type_id": 14,
+      "type_pid": 2,
+      "type_name": "香港剧"
+    },
+    {
+      "type_id": 15,
+      "type_pid": 2,
+      "type_name": "韩国剧"
+    },
+    {
+      "type_id": 16,
+      "type_pid": 2,
+      "type_name": "欧美剧"
+    },
+    {
+      "type_id": 20,
+      "type_pid": 1,
+      "type_name": "记录片"
+    },
+    {
+      "type_id": 21,
+      "type_pid": 2,
+      "type_name": "台湾剧"
+    },
+    {
+      "type_id": 22,
+      "type_pid": 2,
+      "type_name": "日本剧"
+    },
+    {
+      "type_id": 23,
+      "type_pid": 2,
+      "type_name": "海外剧"
+    },
+    {
+      "type_id": 24,
+      "type_pid": 2,
+      "type_name": "泰国剧"
+    },
+    {
+      "type_id": 25,
+      "type_pid": 3,
+      "type_name": "大陆综艺"
+    },
+    {
+      "type_id": 26,
+      "type_pid": 3,
+      "type_name": "港台综艺"
+    },
+    {
+      "type_id": 27,
+      "type_pid": 3,
+      "type_name": "日韩综艺"
+    },
+    {
+      "type_id": 28,
+      "type_pid": 3,
+      "type_name": "欧美综艺"
+    },
+    {
+      "type_id": 29,
+      "type_pid": 4,
+      "type_name": "国产动漫"
+    },
+    {
+      "type_id": 30,
+      "type_pid": 4,
+      "type_name": "日韩动漫"
+    },
+    {
+      "type_id": 31,
+      "type_pid": 4,
+      "type_name": "欧美动漫"
+    },
+    {
+      "type_id": 32,
+      "type_pid": 4,
+      "type_name": "港台动漫"
+    },
+    {
+      "type_id": 33,
+      "type_pid": 4,
+      "type_name": "海外动漫"
+    },
+    {
+      "type_id": 34,
+      "type_pid": 1,
+      "type_name": "伦理片"
+    },
+    {
+      "type_id": 35,
+      "type_pid": 0,
+      "type_name": "电影解说"
+    },
+    {
+      "type_id": 36,
+      "type_pid": 0,
+      "type_name": "体育"
+    },
+    {
+      "type_id": 37,
+      "type_pid": 36,
+      "type_name": "足球"
+    },
+    {
+      "type_id": 38,
+      "type_pid": 36,
+      "type_name": "篮球"
+    },
+    {
+      "type_id": 39,
+      "type_pid": 36,
+      "type_name": "网球"
+    },
+    {
+      "type_id": 40,
+      "type_pid": 36,
+      "type_name": "斯诺克"
+    },
+    {
+      "type_id": 45,
+      "type_pid": 1,
+      "type_name": "预告片"
+    },
+    {
+      "type_id": 46,
+      "type_pid": 0,
+      "type_name": "短剧"
+    },
+    {
+      "type_id": 49,
+      "type_pid": 1,
+      "type_name": "动画片"
+    },
+    {
+      "type_id": 52,
+      "type_pid": 0,
+      "type_name": "AI漫剧"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-16T13:37:25.355724+00:00",
+  "generated_at": "2026-12-17T08:40:14.249933+00:00",
   "sites": [
     {
       "key": "百度",
@@ -15,7 +15,7 @@
       "key": "量子",
       "name": "量子┃采集",
       "type": 0,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -304,6 +304,15 @@
       "name": "影视 • 尤酷[直连]",
       "type": 1,
       "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "极速资源",
+      "name": "影视 • 极速[直连]",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -732,6 +741,15 @@
       "filterable": 1
     },
     {
+      "key": "宝盒 - 麒麟┃影音 [0d2cdaaa]",
+      "name": "宝盒 - 麒麟┃影音 [0d2cdaaa]",
+      "type": 0,
+      "api": "https://www.qlys.cc/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "小马 - 影视 建安 [8661fe83]",
       "name": "小马 - 影视 建安 [8661fe83]",
       "type": 0,
@@ -969,7 +987,7 @@
       "key": "clu  - 非凡   采集",
       "name": "clu  - 非凡   采集",
       "type": 0,
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1155,6 +1173,15 @@
       "filterable": 1
     },
     {
+      "key": "宝盒 - 极速┃资源",
+      "name": "宝盒 - 极速┃资源",
+      "type": 0,
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "宝盒 - 极速┃零一",
       "name": "宝盒 - 极速┃零一",
       "type": 0,
@@ -1276,6 +1303,15 @@
       "name": "宝盒 - 非凡┃镜像",
       "type": 0,
       "api": "http://ffzy5.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "宝盒 - 麒麟┃影音",
+      "name": "宝盒 - 麒麟┃影音",
+      "type": 0,
+      "api": "https://www.qlys.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1450,16 +1486,79 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "clu  - 如意   采集",
+      "name": "clu  - 如意   采集",
+      "type": 0,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 巨量   采集",
+      "name": "clu  - 巨量   采集",
+      "type": 0,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 暴风   采集",
+      "name": "clu  - 暴风   采集",
+      "type": 0,
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 最大   采集",
+      "name": "clu  - 最大   采集",
+      "type": 0,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 极速   采集",
+      "name": "clu  - 极速   采集",
+      "type": 0,
+      "api": "https://jszyapicj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 量子   采集",
+      "name": "clu  - 量子   采集",
+      "type": 0,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "clu  - 魔都   采集",
+      "name": "clu  - 魔都   采集",
+      "type": 0,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "fallbacks": {
     "量子": [
       "https://cj.lziapi.com/api.php/provide/vod",
-      "https://cj.lziapi.com/api.php/provide/vod/"
+      "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
     ],
     "非凡": [
-      "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
-      "http://cj.ffzyapi.com/api.php/provide/vod"
+      "http://cj.ffzyapi.com/api.php/provide/vod",
+      "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [
       "https://bfzyapi.com/api.php/provide/vod/?ac=list"
@@ -1468,6 +1567,9 @@
       "https://suoniapi.com/api.php/provide/vod/at/xml/"
     ],
     "afasu.com": [],
+    "clu  - 非凡   采集": [
+      "https://cj.ffzyapi.com/api.php/provide/vod/"
+    ],
     "宝盒 - 暴风┃资源": [
       "https://bfzy2.tv/api.php/provide/vod/"
     ]

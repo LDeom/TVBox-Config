@@ -5,28 +5,20 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_CBA",
-      "type_name": "CBA"
+      "type_id": "league_印尼甲",
+      "type_name": "印尼甲"
     },
     {
-      "type_id": "league_中NBL",
-      "type_name": "中NBL"
+      "type_id": "league_澳NBL",
+      "type_name": "澳NBL"
     },
     {
-      "type_id": "league_菲州长杯",
-      "type_name": "菲州长杯"
+      "type_id": "league_越青锦U19",
+      "type_name": "越青锦U19"
     },
     {
-      "type_id": "league_WCBA",
-      "type_name": "WCBA"
-    },
-    {
-      "type_id": "league_东盟锦",
-      "type_name": "东盟锦"
-    },
-    {
-      "type_id": "league_沙特甲",
-      "type_name": "沙特甲"
+      "type_id": "league_女足协杯",
+      "type_name": "女足协杯"
     },
     {
       "type_id": "replay_all",
@@ -41,63 +33,45 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L41",
-      "vod_name": "CBA 广州 vs 四川 - 直播41",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/858cde8d2c075296f24e7ee61929fbeb.png",
+      "vod_id": "L1",
+      "vod_name": "印尼甲 PSM望加锡 vs 加鲁达亚克萨 - 直播1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0d74d0d263697b29a9ad3bfc78a6cc46.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L239",
-      "vod_name": "CBA 广州 vs 四川 - 原声35",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/858cde8d2c075296f24e7ee61929fbeb.png",
+      "vod_id": "L208",
+      "vod_name": "印尼甲 PSM望加锡 vs 加鲁达亚克萨 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0d74d0d263697b29a9ad3bfc78a6cc46.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L408",
-      "vod_name": "CBA 辽宁 vs 北京 - 中文解说4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/03173dab50b9418d1a834a91104d90a4.png",
+      "vod_id": "L3",
+      "vod_name": "女足协杯 江苏南京女足 vs 北京城建女足 - 直播3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb8b049f72b583c7f1f99b1d92ea3ce5.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L36",
-      "vod_name": "CBA 辽宁 vs 北京 - 直播36",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/03173dab50b9418d1a834a91104d90a4.png",
+      "vod_id": "L9",
+      "vod_name": "澳NBL 悉尼国王 vs 凯恩斯太攀蛇 - 直播9",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L240",
-      "vod_name": "CBA 辽宁 vs 北京 - 原声36",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/03173dab50b9418d1a834a91104d90a4.png",
+      "vod_id": "L209",
+      "vod_name": "澳NBL 悉尼国王 vs 凯恩斯太攀蛇 - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L42",
-      "vod_name": "WCBA 新疆天山女篮 vs 河南豫光金铅女篮 - 直播42",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/f7f59b30d166277fab63075d539a5c93.png",
+      "vod_id": "L4",
+      "vod_name": "越青锦U19 人民公安U19 vs PVF越南U19 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/97f8457d91605025853e7ac854386191.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L245",
-      "vod_name": "东盟锦 婆罗洲FC vs 拉查武里 - 原声41",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L29",
-      "vod_name": "中NBL 山东蜜獾 vs 长沙勇胜 - 直播29",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8b40ca8271bd1a8f5236116a3b20b77e.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L238",
-      "vod_name": "中NBL 山东蜜獾 vs 长沙勇胜 - 原声34",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8b40ca8271bd1a8f5236116a3b20b77e.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L247",
-      "vod_name": "沙特甲 积尼达 vs 塞卡凯阿拉伯 - 原声43",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/fd5aee9ffe07250e37324ffc26a296a3.png",
+      "vod_id": "L207",
+      "vod_name": "越青锦U19 人民公安U19 vs PVF越南U19 - 原声3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/97f8457d91605025853e7ac854386191.png",
       "vod_remarks": "直播中"
     }
   ]

@@ -7,14 +7,144 @@
   "total": 542,
   "list": [
     {
+      "vod_id": 564,
+      "vod_name": "宇宙闪烁请注意第二季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "yuzhoushanshuoqingzhuyidierji",
+      "vod_time": "2026-12-17 13:12:21",
+      "vod_remarks": "",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 536,
+      "vod_name": "声生不息天涯共此时",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "shengshengbuxitianyagongcishi",
+      "vod_time": "2026-12-17 13:12:21",
+      "vod_remarks": "更新至2026-11-20期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 537,
+      "vod_name": "闪光的创始人第三季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "shanguangdechuangshirendisanji",
+      "vod_time": "2026-12-17 13:12:21",
+      "vod_remarks": "更新至2026-11-19期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 532,
+      "vod_name": "趁热打铁",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "chenredatie",
+      "vod_time": "2026-12-17 13:12:21",
+      "vod_remarks": "",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 511,
+      "vod_name": "音乐缘计划第三季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "yinleyuanjihuadisanji",
+      "vod_time": "2026-12-17 13:12:21",
+      "vod_remarks": "",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 497,
+      "vod_name": "爱的修学旅行第二季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "aidexiuxuelvxingdierji",
+      "vod_time": "2026-12-17 13:12:21",
+      "vod_remarks": "更新至2026-10-29期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 490,
+      "vod_name": "后会友期",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "houhuiyouqi",
+      "vod_time": "2026-12-17 13:12:21",
+      "vod_remarks": "更新至2026-10-22期期",
+      "vod_play_from": "mgtv"
+    },
+    {
       "vod_id": 560,
       "vod_name": "云初令",
       "type_id": 21,
       "type_name": "剧集",
       "vod_en": "yunchuling",
-      "vod_time": "2026-12-16 21:35:44",
+      "vod_time": "2026-12-17 13:12:20",
       "vod_remarks": "更新至5集/共24集",
       "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 555,
+      "vod_name": "喜人奇妙夜 第三季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "xirenqimiaoyedisanji",
+      "vod_time": "2026-12-17 13:12:20",
+      "vod_remarks": "更新至2026-12-11期",
+      "vod_play_from": "qq"
+    },
+    {
+      "vod_id": 496,
+      "vod_name": "超正的我们",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "chaozhengdewomen",
+      "vod_time": "2026-12-17 13:12:20",
+      "vod_remarks": "更新至20261029期",
+      "vod_play_from": "youku"
+    },
+    {
+      "vod_id": 489,
+      "vod_name": "偏爱之恋 第二季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "pianaizhiliandierji",
+      "vod_time": "2026-12-17 13:12:20",
+      "vod_remarks": "更新至20261021期",
+      "vod_play_from": "youku"
+    },
+    {
+      "vod_id": 567,
+      "vod_name": "火场追凶",
+      "type_id": 21,
+      "type_name": "剧集",
+      "vod_en": "huochangzhuixiong",
+      "vod_time": "2026-12-17 13:12:20",
+      "vod_remarks": "更新至5集",
+      "vod_play_from": "youku"
+    },
+    {
+      "vod_id": 568,
+      "vod_name": "家在澳门",
+      "type_id": 21,
+      "type_name": "剧集",
+      "vod_en": "jiazaiaomen",
+      "vod_time": "2026-12-17 12:00:03",
+      "vod_remarks": "更新至2集/共28集",
+      "vod_play_from": "qiyi,qq"
+    },
+    {
+      "vod_id": 438,
+      "vod_name": "灵境行者",
+      "type_id": 23,
+      "type_name": "动漫",
+      "vod_en": "lingjingxingzhe",
+      "vod_time": "2026-12-16 22:00:04",
+      "vod_remarks": "更新至6集/共24集",
+      "vod_play_from": "qq"
     },
     {
       "vod_id": 569,
@@ -27,16 +157,6 @@
       "vod_play_from": "qq"
     },
     {
-      "vod_id": 568,
-      "vod_name": "家在澳门",
-      "type_id": 21,
-      "type_name": "剧集",
-      "vod_en": "jiazaiaomen",
-      "vod_time": "2026-12-16 21:35:44",
-      "vod_remarks": "更新至2集/共28集",
-      "vod_play_from": "qiyi,qq"
-    },
-    {
       "vod_id": 549,
       "vod_name": "快乐老家第二季",
       "type_id": 22,
@@ -47,26 +167,6 @@
       "vod_play_from": "mgtv"
     },
     {
-      "vod_id": 497,
-      "vod_name": "爱的修学旅行第二季",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "aidexiuxuelvxingdierji",
-      "vod_time": "2026-12-16 20:00:03",
-      "vod_remarks": "更新至2026-10-29期期",
-      "vod_play_from": "mgtv"
-    },
-    {
-      "vod_id": 489,
-      "vod_name": "偏爱之恋 第二季",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "pianaizhiliandierji",
-      "vod_time": "2026-12-16 20:00:03",
-      "vod_remarks": "更新至20261021期",
-      "vod_play_from": "youku"
-    },
-    {
       "vod_id": 552,
       "vod_name": "古乐风华录",
       "type_id": 21,
@@ -75,16 +175,6 @@
       "vod_time": "2026-12-16 20:00:02",
       "vod_remarks": "更新至4集",
       "vod_play_from": "qq,mgtv"
-    },
-    {
-      "vod_id": 567,
-      "vod_name": "火场追凶",
-      "type_id": 21,
-      "type_name": "剧集",
-      "vod_en": "huochangzhuixiong",
-      "vod_time": "2026-12-16 18:00:04",
-      "vod_remarks": "更新至5集",
-      "vod_play_from": "youku"
     },
     {
       "vod_id": 474,
@@ -107,36 +197,6 @@
       "vod_play_from": "qq"
     },
     {
-      "vod_id": 564,
-      "vod_name": "宇宙闪烁请注意第二季",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "yuzhoushanshuoqingzhuyidierji",
-      "vod_time": "2026-12-16 14:00:04",
-      "vod_remarks": "",
-      "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 532,
-      "vod_name": "趁热打铁",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "chenredatie",
-      "vod_time": "2026-12-16 14:00:04",
-      "vod_remarks": "",
-      "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 511,
-      "vod_name": "音乐缘计划第三季",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "yinleyuanjihuadisanji",
-      "vod_time": "2026-12-16 14:00:04",
-      "vod_remarks": "",
-      "vod_play_from": "qiyi"
-    },
-    {
       "vod_id": 501,
       "vod_name": "听，谁在唱歌第二季",
       "type_id": 22,
@@ -145,66 +205,6 @@
       "vod_time": "2026-12-16 14:00:04",
       "vod_remarks": "",
       "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 221,
-      "vod_name": "遮天",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "zhetian",
-      "vod_time": "2026-12-16 12:00:04",
-      "vod_remarks": "更新至162集",
-      "vod_play_from": "qq"
-    },
-    {
-      "vod_id": 554,
-      "vod_name": "此刻的生活",
-      "type_id": 21,
-      "type_name": "剧集",
-      "vod_en": "cikedeshenghuo",
-      "vod_time": "2026-12-16 02:00:03",
-      "vod_remarks": "更新至4集/共30集",
-      "vod_play_from": "qq"
-    },
-    {
-      "vod_id": 240,
-      "vod_name": "炼气十万年",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "lianqishiwannian",
-      "vod_time": "2026-12-15 20:00:03",
-      "vod_remarks": "更新至344集",
-      "vod_play_from": "qq"
-    },
-    {
-      "vod_id": 236,
-      "vod_name": "万界独尊",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "wanjieduzun",
-      "vod_time": "2026-12-15 20:00:03",
-      "vod_remarks": "更新至448集",
-      "vod_play_from": "qq"
-    },
-    {
-      "vod_id": 227,
-      "vod_name": "武神主宰",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "wushenzhuzai",
-      "vod_time": "2026-12-15 20:00:03",
-      "vod_remarks": "更新至657集",
-      "vod_play_from": "qq,youku"
-    },
-    {
-      "vod_id": 208,
-      "vod_name": "吞噬星空",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "tunshixingkong",
-      "vod_time": "2026-12-15 16:00:04",
-      "vod_remarks": "更新至223集",
-      "vod_play_from": "qq"
     }
   ],
   "class": [

@@ -157,3 +157,11 @@ Fo gMI线路 - 量子, https://cj.lziapi.com/api.php/provide/vod
 宝盒 - 虎牙┃资源, https://huyazy.net/api.php/provide/vod/
 宝盒 - 量子┃二号, https://lzizy8.com/api.php/provide/vod/
 宝盒 - 闪电┃二号, https://shandianzy.com/api.php/provide/vod/
+clu  - 如意   采集, https://cj.rycjapi.com/api.php/provide/vod/
+clu  - 巨量   采集, https://api.juliang.live/api/provide/vod/
+clu  - 暴风   采集, https://apibfzy.com/api.php/provide/vod/
+clu  - 最大   采集, https://api.zuidapi.com/api.php/provide/vod/
+clu  - 极速   采集, https://jszyapicj.com/api.php/provide/vod/
+clu  - 量子   采集, https://lzzyapi.com/api.php/provide/vod/
+clu  - 非凡   采集, https://api.ffzyapi.com/api.php/provide/vod/
+clu  - 魔都   采集, https://caiji.moduapi.cc/api.php/provide/vod/
