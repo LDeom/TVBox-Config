@@ -2,19 +2,189 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 7267,
+  "pagecount": 7271,
   "limit": 20,
-  "total": 145332,
+  "total": 145407,
   "list": [
+    {
+      "vod_id": 310464,
+      "vod_name": "我们仅有一次的人生",
+      "type_id": 21,
+      "type_name": "电影",
+      "vod_en": "womenjinyouyiciderensheng",
+      "vod_time": "2026-12-17 21:48:03",
+      "vod_remarks": "1080P",
+      "vod_play_from": "co,qq,bilibili,qiyi,bfzym3u8,youku,hhm3u8,fym3u8,PAN1"
+    },
+    {
+      "vod_id": 297509,
+      "vod_name": "偏爱之恋2",
+      "type_id": 23,
+      "type_name": "综艺",
+      "vod_en": "pianaizhilian2",
+      "vod_time": "2026-12-17 21:48:03",
+      "vod_remarks": "20261217",
+      "vod_play_from": "bfzym3u8,rym3u8,PAN1,ffm3u8"
+    },
+    {
+      "vod_id": 296621,
+      "vod_name": "现在就出发4",
+      "type_id": 23,
+      "type_name": "综艺",
+      "vod_en": "xianzaijiuchufa4",
+      "vod_time": "2026-12-17 21:48:03",
+      "vod_remarks": "20261217(第10期花絮特辑)",
+      "vod_play_from": "PAN1"
+    },
+    {
+      "vod_id": 247888,
+      "vod_name": "余罪",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "yuzui",
+      "vod_time": "2026-12-17 21:48:03",
+      "vod_remarks": "完结",
+      "vod_play_from": "NSYS,fym3u8,PAN1"
+    },
+    {
+      "vod_id": 310100,
+      "vod_name": "北派笔记2",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "beipaibiji2",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "更新至第23集",
+      "vod_play_from": "PAN1"
+    },
+    {
+      "vod_id": 309639,
+      "vod_name": "云初令",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "yunchuling",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "已完结",
+      "vod_play_from": "bfzym3u8,co,qiyi,hhm3u8,rym3u8,NBY,fym3u8,shvip,PAN1,ffm3u8"
+    },
     {
       "vod_id": 307944,
       "vod_name": "此刻的生活",
       "type_id": 22,
       "type_name": "剧集",
       "vod_en": "cikedeshenghuo",
-      "vod_time": "2026-12-17 07:32:02",
-      "vod_remarks": "更新至第30集",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "已完结",
       "vod_play_from": "co,hhm3u8,bfzym3u8,rym3u8,PAN1,qq,NBY,shvip,fym3u8,ffm3u8"
+    },
+    {
+      "vod_id": 302842,
+      "vod_name": "归还者的魔法要特别2",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "guihuanzhedemofayaotebie2",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "11",
+      "vod_play_from": "PAN1"
+    },
+    {
+      "vod_id": 298256,
+      "vod_name": "诛仙4",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "zhuxian4",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "更新至第20集",
+      "vod_play_from": "PAN1"
+    },
+    {
+      "vod_id": 296573,
+      "vod_name": "转生成为魔剑了2",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "zhuanshengchengweimojianliao2",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "12",
+      "vod_play_from": "PAN1"
+    },
+    {
+      "vod_id": 295216,
+      "vod_name": "兽王武神丹帝拜恩",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "shouwangwushendandibaien",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "11",
+      "vod_play_from": "bfzym3u8,rym3u8,hhm3u8,NBY,fym3u8,PAN1,ffm3u8"
+    },
+    {
+      "vod_id": 293195,
+      "vod_name": "FX战士久留美",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "FXzhanshijiuliumei",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "12集全",
+      "vod_play_from": "bfzym3u8,rym3u8,hhm3u8,fym3u8,NBY,PAN1,ffm3u8"
+    },
+    {
+      "vod_id": 274214,
+      "vod_name": "东大高武学院",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "dongdagaowuxueyuan",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "更新至23集",
+      "vod_play_from": "bfzym3u8,hhm3u8,rym3u8,NBY,youku,NSYS,fym3u8,co,PAN1,shvip,ffm3u8"
+    },
+    {
+      "vod_id": 153773,
+      "vod_name": "诛仙最终季",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "zhuxianzuizhongji",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "更新至20集/共26集",
+      "vod_play_from": "qq,NSYS,hhm3u8,NBY,co,shvip,PAN1"
+    },
+    {
+      "vod_id": 16536,
+      "vod_name": "雪中悍刀行",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "xuezhonghandaoxing",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "04",
+      "vod_play_from": "hhm3u8,qq,NBY,rym3u8,NSYS,PAN1,fym3u8"
+    },
+    {
+      "vod_id": 548,
+      "vod_name": "遮天",
+      "type_id": 24,
+      "type_name": "动漫",
+      "vod_en": "zhetian",
+      "vod_time": "2026-12-17 21:48:02",
+      "vod_remarks": "更新至第194集",
+      "vod_play_from": "hhm3u8,qq,NBY,rym3u8,NSYS,fym3u8,co,shvip,PAN1,ffm3u8"
+    },
+    {
+      "vod_id": 300646,
+      "vod_name": "自然公开课第2季",
+      "type_id": 23,
+      "type_name": "综艺",
+      "vod_en": "zirangongkaikedierji",
+      "vod_time": "2026-12-17 21:45:23",
+      "vod_remarks": "更新至2026-12-17期",
+      "vod_play_from": "co,mgtv,hhm3u8"
+    },
+    {
+      "vod_id": 309974,
+      "vod_name": "风景这边独好",
+      "type_id": 22,
+      "type_name": "剧集",
+      "vod_en": "fengjingzhebianduhao",
+      "vod_time": "2026-12-17 21:45:17",
+      "vod_remarks": "更新至60集",
+      "vod_play_from": "co,bfzym3u8,qiyi,rym3u8,mgtv,PAN1,fym3u8,ffm3u8,qq,hhm3u8"
     },
     {
       "vod_id": 98920,
@@ -22,189 +192,19 @@
       "type_id": 23,
       "type_name": "综艺",
       "vod_en": "hahahahahadisiji",
-      "vod_time": "2026-12-17 07:27:16",
+      "vod_time": "2026-12-17 21:45:17",
       "vod_remarks": "超赫鹿爆改大澡堂",
       "vod_play_from": "qq,qiyi,hhm3u8,NBY,rym3u8,co"
     },
     {
-      "vod_id": 310456,
-      "vod_name": "小公主来现代被天幕直播了",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "xiaogongzhulaixiandaibeitianmuzhiboliao",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "更新至120话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 310455,
-      "vod_name": "变成怪兽是什么鬼",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "bianchengguaishoushishimegui",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "32话全",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 310454,
-      "vod_name": "我有财富马甲系统第2季",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "woyoucaifumajiaxitongdierji",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "更新至204/241话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 307287,
-      "vod_name": "别被王爷的冷脸骗了",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "biebeiwangyedelenglianpianliao",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "更新至52/53话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 304225,
-      "vod_name": "以婚为契，以爱收尾",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "yihunweiqiyiaishouwei",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "更新至56/57话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 303548,
-      "vod_name": "MC冒险征途之旅",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "MCmaoxianzhengtuzhilv",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "更新至29/100话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 297889,
-      "vod_name": "开学第一天我和学姐闪婚了",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "kaixuediyitianwohexuejieshanhunliao",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "更新至54/68话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 293217,
-      "vod_name": "永恒：辛追的一生",
+      "vod_id": 308805,
+      "vod_name": "月隐传说",
       "type_id": 22,
       "type_name": "剧集",
-      "vod_en": "yonghengxinzhuideyisheng",
-      "vod_time": "2026-12-17 07:18:07",
-      "vod_remarks": "共1集，更新至1集",
-      "vod_play_from": "rym3u8,mgtv,co"
-    },
-    {
-      "vod_id": 293480,
-      "vod_name": "妈妈发疯了",
-      "type_id": 22,
-      "type_name": "剧集",
-      "vod_en": "mamafafengliao",
-      "vod_time": "2026-12-17 07:08:02",
-      "vod_remarks": "57",
-      "vod_play_from": "bfzym3u8,hhm3u8,rym3u8,NBY,fym3u8,PAN1,co,ffm3u8"
-    },
-    {
-      "vod_id": 284108,
-      "vod_name": "欲望的陷阱",
-      "type_id": 22,
-      "type_name": "剧集",
-      "vod_en": "yuwangdexianjing",
-      "vod_time": "2026-12-17 07:08:02",
-      "vod_remarks": "80",
-      "vod_play_from": "bfzym3u8,NBY,fym3u8,PAN1"
-    },
-    {
-      "vod_id": 178802,
-      "vod_name": "我在末世搬金砖",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "wozaimoshibanjinzhuan",
-      "vod_time": "2026-12-17 07:08:02",
-      "vod_remarks": "每周六10:00更新",
-      "vod_play_from": "PAN1"
-    },
-    {
-      "vod_id": 310453,
-      "vod_name": "方块积木闯关大作战",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "fangkuaijimuchuangguandazuozhan",
-      "vod_time": "2026-12-17 07:00:06",
-      "vod_remarks": "更新至40/100话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 292550,
-      "vod_name": "反派偏执爱我",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "fanpaipianzhiaiwo",
-      "vod_time": "2026-12-17 07:00:06",
-      "vod_remarks": "更新至15/33话",
-      "vod_play_from": "co"
-    },
-    {
-      "vod_id": 309958,
-      "vod_name": "火场追凶",
-      "type_id": 22,
-      "type_name": "剧集",
-      "vod_en": "huochangzhuixiong",
-      "vod_time": "2026-12-17 07:00:02",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "co,youku,rym3u8,bfzym3u8,hhm3u8,fym3u8,NBY,shvip,PAN1,ffm3u8"
-    },
-    {
-      "vod_id": 304616,
-      "vod_name": "古乐风华录",
-      "type_id": 22,
-      "type_name": "剧集",
-      "vod_en": "gulefenghualu",
-      "vod_time": "2026-12-17 07:00:02",
-      "vod_remarks": "更新至第32集",
-      "vod_play_from": "co,bfzym3u8,hhm3u8,qq,rym3u8,mgtv,NBY,shvip,fym3u8,PAN1,ffm3u8"
-    },
-    {
-      "vod_id": 302296,
-      "vod_name": "青之箱2",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "qingzhixiang2",
-      "vod_time": "2026-12-17 07:00:02",
-      "vod_remarks": "10|周日16:05后",
-      "vod_play_from": "PAN1"
-    },
-    {
-      "vod_id": 294581,
-      "vod_name": "战车椅子",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "zhancheyizi",
-      "vod_time": "2026-12-17 07:00:02",
-      "vod_remarks": "更新至第11集",
-      "vod_play_from": "bfzym3u8,rym3u8,NBY,hhm3u8,fym3u8,PAN1,ffm3u8"
-    },
-    {
-      "vod_id": 310452,
-      "vod_name": "物价贬值重启征途",
-      "type_id": 24,
-      "type_name": "动漫",
-      "vod_en": "wujiabianzhizhongqizhengtu",
-      "vod_time": "2026-12-17 06:45:08",
-      "vod_remarks": "更新至129/200话，2024年10月19日10:00更新1-6集，此后每周二、周六10:00更新1集",
-      "vod_play_from": "co"
+      "vod_en": "yueyinchuanshuo",
+      "vod_time": "2026-12-17 21:45:05",
+      "vod_remarks": "21集全",
+      "vod_play_from": "co,hhm3u8,qiyi,mgtv,fym3u8,bfzym3u8,shvip,rym3u8,PAN1,ffm3u8"
     }
   ],
   "class": [

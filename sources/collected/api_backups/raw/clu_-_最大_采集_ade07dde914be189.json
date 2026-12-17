@@ -1,0 +1,448 @@
+{
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 6363,
+  "limit": "20",
+  "total": 127251,
+  "list": [
+    {
+      "vod_id": 133772,
+      "vod_name": "朝九晚六",
+      "type_id": 15,
+      "type_name": "韩剧",
+      "vod_en": "chaojiuwanliu",
+      "vod_time": "2026-12-18 01:08:07",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 31501,
+      "vod_name": "型男大主厨",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "xingnandazhuchu",
+      "vod_time": "2026-12-18 01:08:05",
+      "vod_remarks": "更新20261217",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 31540,
+      "vod_name": "娱乐百分百",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "yulebaifenbai",
+      "vod_time": "2026-12-18 01:07:58",
+      "vod_remarks": "更新30230724",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 134218,
+      "vod_name": "斯特莱克探案集：流动的墓碑",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "sitelaiketananjiliudongdemubei",
+      "vod_time": "2026-12-18 01:07:49",
+      "vod_remarks": "更新第05集",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 128480,
+      "vod_name": "AI了，大医生",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "AIliaodayisheng",
+      "vod_time": "2026-12-18 01:07:47",
+      "vod_remarks": "更新20261217",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 76662,
+      "vod_name": "人气美食",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "renqimeishi",
+      "vod_time": "2026-12-18 01:07:45",
+      "vod_remarks": "更新202606010",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 76654,
+      "vod_name": "新老娘舅",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "xinlaoniangjiu",
+      "vod_time": "2026-12-18 01:07:42",
+      "vod_remarks": "更新20261217",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 76851,
+      "vod_name": "欢乐集结号",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "huanlejijiehao",
+      "vod_time": "2026-12-18 01:07:39",
+      "vod_remarks": "更新202610028",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 133656,
+      "vod_name": "此生要去的100个地方 第二季",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "cishengyaoqude100gedifangdierji",
+      "vod_time": "2026-12-18 01:07:34",
+      "vod_remarks": "更新20261217",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 134722,
+      "vod_name": "温暖的客栈·元气篇",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "wennuandekezhanyuanqipian",
+      "vod_time": "2026-12-18 01:07:32",
+      "vod_remarks": "更新20261217",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 134721,
+      "vod_name": "刺灯",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "cideng",
+      "vod_time": "2026-12-18 01:07:04",
+      "vod_remarks": "更新第04集",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 132599,
+      "vod_name": "微妙关系",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "weimiaoguanxi",
+      "vod_time": "2026-12-18 01:06:41",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 133264,
+      "vod_name": "老板的露骨取向",
+      "type_id": 15,
+      "type_name": "韩剧",
+      "vod_en": "laobandeluguquxiang",
+      "vod_time": "2026-12-18 01:06:39",
+      "vod_remarks": "更新第12集",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 31541,
+      "vod_name": "女人我最大",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "nvrenwozuida",
+      "vod_time": "2026-12-18 01:06:37",
+      "vod_remarks": "更新20261217",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 133771,
+      "vod_name": "冬季",
+      "type_id": 15,
+      "type_name": "韩剧",
+      "vod_en": "dongji",
+      "vod_time": "2026-12-18 01:06:29",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 20556,
+      "vod_name": "步步惊心",
+      "type_id": 19,
+      "type_name": "泰剧",
+      "vod_en": "bubujingxin",
+      "vod_time": "2026-12-18 01:06:26",
+      "vod_remarks": "更新第13集",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 80084,
+      "vod_name": "命运好好玩",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "mingyunhaohaowan",
+      "vod_time": "2026-12-18 01:06:24",
+      "vod_remarks": "更新202507140",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 59297,
+      "vod_name": "百变智多星",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "baibianzhiduoxing",
+      "vod_time": "2026-12-18 01:06:22",
+      "vod_remarks": "更新20261216",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 31552,
+      "vod_name": "11点热吵店",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "11dianrechaodian",
+      "vod_time": "2026-12-18 01:06:20",
+      "vod_remarks": "更新202512225",
+      "vod_play_from": "zuidam3u8"
+    },
+    {
+      "vod_id": 31503,
+      "vod_name": "闹着玩",
+      "type_id": 27,
+      "type_name": "港台综艺",
+      "vod_en": "naozhuowan",
+      "vod_time": "2026-12-18 01:06:17",
+      "vod_remarks": "更新20261217",
+      "vod_play_from": "zuidam3u8"
+    }
+  ],
+  "class": [
+    {
+      "type_id": 1,
+      "type_name": "电影"
+    },
+    {
+      "type_id": 2,
+      "type_name": "电视剧"
+    },
+    {
+      "type_id": 3,
+      "type_name": "综艺"
+    },
+    {
+      "type_id": 4,
+      "type_name": "动漫"
+    },
+    {
+      "type_id": 6,
+      "type_name": "动作片"
+    },
+    {
+      "type_id": 7,
+      "type_name": "喜剧片"
+    },
+    {
+      "type_id": 8,
+      "type_name": "爱情片"
+    },
+    {
+      "type_id": 9,
+      "type_name": "科幻片"
+    },
+    {
+      "type_id": 10,
+      "type_name": "恐怖片"
+    },
+    {
+      "type_id": 11,
+      "type_name": "剧情片"
+    },
+    {
+      "type_id": 12,
+      "type_name": "战争片"
+    },
+    {
+      "type_id": 13,
+      "type_name": "国产剧"
+    },
+    {
+      "type_id": 14,
+      "type_name": "欧美剧"
+    },
+    {
+      "type_id": 15,
+      "type_name": "韩剧"
+    },
+    {
+      "type_id": 16,
+      "type_name": "日剧"
+    },
+    {
+      "type_id": 17,
+      "type_name": "港剧"
+    },
+    {
+      "type_id": 18,
+      "type_name": "台剧"
+    },
+    {
+      "type_id": 19,
+      "type_name": "泰剧"
+    },
+    {
+      "type_id": 20,
+      "type_name": "纪录片"
+    },
+    {
+      "type_id": 23,
+      "type_name": "海外剧"
+    },
+    {
+      "type_id": 25,
+      "type_name": "大陆综艺"
+    },
+    {
+      "type_id": 26,
+      "type_name": "日韩综艺"
+    },
+    {
+      "type_id": 27,
+      "type_name": "港台综艺"
+    },
+    {
+      "type_id": 28,
+      "type_name": "欧美综艺"
+    },
+    {
+      "type_id": 29,
+      "type_name": "国产动漫"
+    },
+    {
+      "type_id": 30,
+      "type_name": "日韩动漫"
+    },
+    {
+      "type_id": 31,
+      "type_name": "欧美动漫"
+    },
+    {
+      "type_id": 39,
+      "type_name": "动画片"
+    },
+    {
+      "type_id": 44,
+      "type_name": "港台动漫"
+    },
+    {
+      "type_id": 45,
+      "type_name": "海外动漫"
+    },
+    {
+      "type_id": 47,
+      "type_name": "演唱会"
+    },
+    {
+      "type_id": 48,
+      "type_name": "体育赛事"
+    },
+    {
+      "type_id": 49,
+      "type_name": "篮球"
+    },
+    {
+      "type_id": 50,
+      "type_name": "足球"
+    },
+    {
+      "type_id": 51,
+      "type_name": "预告片"
+    },
+    {
+      "type_id": 52,
+      "type_name": "斯诺克"
+    },
+    {
+      "type_id": 53,
+      "type_name": "影视解说"
+    },
+    {
+      "type_id": 54,
+      "type_name": "爽文短剧"
+    },
+    {
+      "type_id": 55,
+      "type_name": "伦理"
+    },
+    {
+      "type_id": 56,
+      "type_name": "港台三级"
+    },
+    {
+      "type_id": 57,
+      "type_name": "韩国伦理"
+    },
+    {
+      "type_id": 58,
+      "type_name": "西方伦理"
+    },
+    {
+      "type_id": 59,
+      "type_name": "日本伦理"
+    },
+    {
+      "type_id": 60,
+      "type_name": "两性课堂"
+    },
+    {
+      "type_id": 61,
+      "type_name": "写真热舞"
+    },
+    {
+      "type_id": 62,
+      "type_name": "4K电影"
+    },
+    {
+      "type_id": 63,
+      "type_name": "有声动漫"
+    },
+    {
+      "type_id": 64,
+      "type_name": "女频恋爱"
+    },
+    {
+      "type_id": 65,
+      "type_name": "反转爽剧"
+    },
+    {
+      "type_id": 66,
+      "type_name": "古装仙侠"
+    },
+    {
+      "type_id": 67,
+      "type_name": "年代穿越"
+    },
+    {
+      "type_id": 68,
+      "type_name": "脑洞悬疑"
+    },
+    {
+      "type_id": 69,
+      "type_name": "现代都市"
+    },
+    {
+      "type_id": 70,
+      "type_name": "邵氏电影"
+    },
+    {
+      "type_id": 71,
+      "type_name": "Netflix电影"
+    },
+    {
+      "type_id": 72,
+      "type_name": "Netflix自制剧"
+    },
+    {
+      "type_id": 73,
+      "type_name": "擦边短剧"
+    },
+    {
+      "type_id": 74,
+      "type_name": "科普学习"
+    },
+    {
+      "type_id": 75,
+      "type_name": "漫剧"
+    }
+  ]
+}

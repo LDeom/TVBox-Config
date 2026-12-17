@@ -1,0 +1,632 @@
+{
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 8441,
+  "limit": 20,
+  "total": 168818,
+  "list": [
+    {
+      "vod_id": 160311,
+      "vod_name": "冰剑的魔术师将要统一世界第二季",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "bingjiandemoshushijiangyaotongyishijiedierji",
+      "vod_time": "2026-12-18 01:09:33",
+      "vod_remarks": "更新至第11集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261009-1/919bc4d754e35fde1cfd6c54be81e51e.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "B",
+      "vod_actor": "榎木淳弥,佐伯伊织,关根明良,久保田未梦,和气杏未,本渡枫,梅原裕一郎,天崎滉平,青木志贵,保志总一朗,白石晴香,菱川花菜,种崎敦美,木村良平,古贺葵,小原好美",
+      "vod_director": "高田真宏",
+      "vod_class": "动画,奇幻,冒险",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 160314,
+      "vod_name": "工地恋歌",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "gongdiliange",
+      "vod_time": "2026-12-18 00:42:12",
+      "vod_remarks": "更新至第11集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261009-1/3edbab3c152d625ced5cc62401191094.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "G",
+      "vod_actor": "黑崎煌代,鸣海唯,内田雅乐,滨田麻里,铃木纱理奈,木村佑一,宮田佳典,チノ,稲光亜依,川﨑,佐藤じゃろ丸",
+      "vod_director": "泷悠辅,熊野桂太,長谷川賢三",
+      "vod_class": "剧情,爱情",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171516,
+      "vod_name": "欲望沉沦",
+      "type_id": 24,
+      "type_name": "泰国剧",
+      "vod_en": "yuwangchenlun",
+      "vod_time": "2026-12-18 00:42:03",
+      "vod_remarks": "更新至第01集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261218-1/e0d53500ee502efb873acd43bb1500be.webp",
+      "vod_area": "泰国",
+      "vod_lang": "泰语",
+      "vod_year": "2026",
+      "vod_letter": "Y",
+      "vod_actor": "帕他勒彭·德浦沃拉侬,Korn Palat Chayutnithiroj,Than Buranrat Hombut,Focus Wachirawit Panta,Fong Bovorn Kongnawdee",
+      "vod_director": "内·内蒂·苏万金达",
+      "vod_class": "剧情,同性",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 165163,
+      "vod_name": "步步惊心(泰国版)",
+      "type_id": 24,
+      "type_name": "泰国剧",
+      "vod_en": "bubujingxintaiguoban",
+      "vod_time": "2026-12-18 00:42:01",
+      "vod_remarks": "更新至第13集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261108-1/0971bf90af7cec9d6577ffb9a64d0f56.webp",
+      "vod_area": "泰国",
+      "vod_lang": "泰语",
+      "vod_year": "2026",
+      "vod_letter": "B",
+      "vod_actor": "彤达婉·奔提维此弓,梅塔文·欧帕西安卡琼,格拉帕·格潘,塔湾·维弘可塔纳,普威·丹萨优,纳塔瓦特·吉罗提昆,塔纳朋·苏库潘塔纳汕,吉拉查彭·斯里桑",
+      "vod_director": "卡尼塔·宽尤",
+      "vod_class": "剧情,爱情,奇幻",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 168233,
+      "vod_name": "冬季2026",
+      "type_id": 15,
+      "type_name": "韩国剧",
+      "vod_en": "dongji2026",
+      "vod_time": "2026-12-18 00:41:57",
+      "vod_remarks": "更新至第08集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261127-1/3384b44c7df94bbc4b7ed816798dfa1c.webp",
+      "vod_area": "韩国",
+      "vod_lang": "韩语",
+      "vod_year": "2026",
+      "vod_letter": "D",
+      "vod_actor": "林煐岷,이동건",
+      "vod_director": "李顺音",
+      "vod_class": "剧情,同性,犯罪",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 164208,
+      "vod_name": "化学反应",
+      "type_id": 24,
+      "type_name": "泰国剧",
+      "vod_en": "huaxuefanying",
+      "vod_time": "2026-12-18 00:41:53",
+      "vod_remarks": "更新至第08集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261031-1/13666175e1153ca409999226d416426f.webp",
+      "vod_area": "泰国",
+      "vod_lang": "泰语",
+      "vod_year": "2026",
+      "vod_letter": "H",
+      "vod_actor": "BEVER PATSAPON,通琉维·梅塔帕·钦穆奎尔",
+      "vod_director": "",
+      "vod_class": "剧情,同性",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171515,
+      "vod_name": "国民Quiz",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "guominQuiz",
+      "vod_time": "2026-12-18 00:41:46",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261218-1/50746ac9b0a84365678dbabe39bfe381.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "G",
+      "vod_actor": "山田孝之,石田莉子,仓科加奈,濑户康史,片冈凛,青木柚,松川尚瑠辉,今井悠贵,大东骏介,前原滉,星野迪斯科,初夏优香,堀内敬子,尾美利德,高岛政宏,小池荣子,石桥莲司",
+      "vod_director": "吉田照幸",
+      "vod_class": "剧情,科幻,惊悚",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 159229,
+      "vod_name": "伤痕累累的圣女的复仇第二季",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "shanghenleileideshengnvdefuchoudierji",
+      "vod_time": "2026-12-18 00:32:41",
+      "vod_remarks": "更新至第12集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261002-1/6a76ab018673340701ff574d3f496158.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "S",
+      "vod_actor": "濑户麻沙美,齐藤壮马,麻仓桃,浦和希,兴津和幸,芹泽优",
+      "vod_director": "深濑沙哉",
+      "vod_class": "动画",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 151532,
+      "vod_name": "针线缘",
+      "type_id": 21,
+      "type_name": "台湾剧",
+      "vod_en": "zhenxianyuan",
+      "vod_time": "2026-12-18 00:15:52",
+      "vod_remarks": "更新至第93集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20260812-1/96883bae5f8d462c59449ae90ec27723.webp",
+      "vod_area": "中国台湾",
+      "vod_lang": "闽南语",
+      "vod_year": "2026",
+      "vod_letter": "Z",
+      "vod_actor": "陈珮骐,李燕,陈冠霖,霍正奇,倪齐民,黄文星,李易,林昀希,茵芙,李睿绅,邱子芯,刘书宏,赖郁庭,张静懿,叶华,陈小菁,罗巧伦,林秀玲,林佑星,苗真,马幼兴,王惠五,洪瑞霞,邱逸峰,温少淮,尹彦凯,潘逸安,刘芳芸,王上豪,陈子语,邱凯伟",
+      "vod_director": "卓群超,连春利",
+      "vod_class": "剧情",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 164245,
+      "vod_name": "“味”你而来第2季",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "weinierlaidi2ji",
+      "vod_time": "2026-12-18 00:09:38",
+      "vod_remarks": "更新至20261217期",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261030-1/dbe488f50b0e83b4c4f3ce86b1fc7092.webp",
+      "vod_area": "内地",
+      "vod_lang": "国语",
+      "vod_year": "",
+      "vod_letter": "W",
+      "vod_actor": "马凡舒 胡夏 符龙飞 鹭卓 井胧",
+      "vod_director": "",
+      "vod_class": "真人秀",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171233,
+      "vod_name": "悠长假期2026",
+      "type_id": 14,
+      "type_name": "香港剧",
+      "vod_en": "youchangjiaqi",
+      "vod_time": "2026-12-18 00:09:23",
+      "vod_remarks": "更新至第03集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261216-1/e6d828425fe50c31ab22b51458200b65.webp",
+      "vod_area": "中国香港",
+      "vod_lang": "粤语",
+      "vod_year": "2026",
+      "vod_letter": "Y",
+      "vod_actor": "吕爵安,李佳芯,江熚生,林恺铃,陈凯咏,陈苡臻",
+      "vod_director": "杨承恩,李绍波",
+      "vod_class": "喜剧,爱情",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 144595,
+      "vod_name": "被追放的转生重骑士用游戏知识开无双",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "beizhuifangdezhuanshengzhongqishiyongyouxizhishikaiwushuang",
+      "vod_time": "2026-12-18 00:08:25",
+      "vod_remarks": "更新至第25集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20260703-1/9dab106e801d34818ddadeba5114fefb.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "B",
+      "vod_actor": "大冢刚央,若山诗音,阿部菜摘子",
+      "vod_director": "铃木信吾,横峰克昌",
+      "vod_class": "动画",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 160310,
+      "vod_name": "铁旅邂逅铁道少女",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "tielvxiehoutiedaoshaonv",
+      "vod_time": "2026-12-18 00:07:51",
+      "vod_remarks": "更新至第11集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261009-1/6c08678087969dd59024d9ddcd03da13.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "T",
+      "vod_actor": "橘芽衣,庄子真央,福岛晴菜,月城日花,和泉风花,安斋由香里,中岛由贵,濑户麻沙美,菱川花菜,大桥彩香,远野光,天麻优希,久保由利香,久野美咲,熊崎爱,高桥未奈美,岩田阳葵,稗田宁宁,佐伯伊织,濑川美沙,原凉歌,市之濑加那,三上枝织",
+      "vod_director": "星野美铃",
+      "vod_class": "动画",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 171514,
+      "vod_name": "反常的世界",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "fanchangdeshijie",
+      "vod_time": "2026-12-18 00:04:24",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261218-1/40c694ecb08b6f8e57eae0b84172117b.webp",
+      "vod_area": "美国",
+      "vod_lang": "英语",
+      "vod_year": "2026",
+      "vod_letter": "F",
+      "vod_actor": "芙蕾达·平托,悉塔尔特,因德兰尼尔·森古普多",
+      "vod_director": "尼萨·加纳特",
+      "vod_class": "剧情,爱情",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 166116,
+      "vod_name": "老板的露骨取向",
+      "type_id": 15,
+      "type_name": "韩国剧",
+      "vod_en": "laobandeluguquxiang",
+      "vod_time": "2026-12-18 00:04:15",
+      "vod_remarks": "已完结",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261112-1/2e6ed19ae149067bc7fd8fe941eeb765.webp",
+      "vod_area": "韩国",
+      "vod_lang": "韩语",
+      "vod_year": "2026",
+      "vod_letter": "L",
+      "vod_actor": "成勋,吴世英,李正信,朴政学,金在仁,吴丞芽",
+      "vod_director": "姜率",
+      "vod_class": "爱情",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 168101,
+      "vod_name": "朝九晚六",
+      "type_id": 15,
+      "type_name": "韩国剧",
+      "vod_en": "chaojiuwanliu",
+      "vod_time": "2026-12-18 00:03:57",
+      "vod_remarks": "更新至第08集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261126-1/48cebe7e2e744a22bcf1edce9f044748.webp",
+      "vod_area": "韩国",
+      "vod_lang": "韩语",
+      "vod_year": "2026",
+      "vod_letter": "C",
+      "vod_actor": "朴敏英,陆星材,高洙,朱玄英,金美卿,崔智秀",
+      "vod_director": "李亨民,吴松禧",
+      "vod_class": "剧情,爱情",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 160186,
+      "vod_name": "政盗鲁邦",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "zhengdaolubang",
+      "vod_time": "2026-12-18 00:03:38",
+      "vod_remarks": "更新至第10集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261008-1/25805a3f09f971e6cc90d6af9d3c64d9.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "Z",
+      "vod_actor": "石原里美,高桥一生,河合优实,渡部笃郎,草刈正雄,宽一郎",
+      "vod_director": "高野舞",
+      "vod_class": "剧情,犯罪",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 159227,
+      "vod_name": "冰之城墙第2季",
+      "type_id": 30,
+      "type_name": "日韩动漫",
+      "vod_en": "bingzhichengqiangdi2ji",
+      "vod_time": "2026-12-18 00:01:32",
+      "vod_remarks": "更新至第12集",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20261002-1/c161f1e8ec65b1825b59933a6e1f739b.webp",
+      "vod_area": "日本",
+      "vod_lang": "日语",
+      "vod_year": "2026",
+      "vod_letter": "B",
+      "vod_actor": "永濑安奈,和泉风花,千叶翔也,猪股慧士,新福樱,小林千晃",
+      "vod_director": "万球",
+      "vod_class": "喜剧,爱情,动画",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 156987,
+      "vod_name": "梦想改造家第13季",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "mengxianggaizaojiadi13ji",
+      "vod_time": "2026-12-17 23:15:40",
+      "vod_remarks": "更新至20261217期",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20260911-1/1f92f3b703c407642a250593440fa184.jpg",
+      "vod_area": "大陆",
+      "vod_lang": "国语",
+      "vod_year": "2026",
+      "vod_letter": "M",
+      "vod_actor": "",
+      "vod_director": "",
+      "vod_class": "真人秀",
+      "vod_score": "0.0",
+      "vod_state": "",
+      "vod_serial": ""
+    },
+    {
+      "vod_id": 25981,
+      "vod_name": "木曜4超玩",
+      "type_id": 26,
+      "type_name": "港台综艺",
+      "vod_en": "muyao4chaowan",
+      "vod_time": "2026-12-17 23:15:24",
+      "vod_remarks": "更新至20261217期",
+      "vod_play_from": "liangzi,lzm3u8",
+      "vod_pic": "https://p.lzp261211.com/upload/vod/20251027-1/2c8a928bebeb9fd5b5a4c39e3b49f7da.jpg",
+      "vod_area": "台湾",
+      "vod_lang": "国语",
+      "vod_year": "2015",
+      "vod_letter": "M",
+      "vod_actor": "邰智源,林柏昇,黄于恩,吴泱潾,谢坤达,阿部玛利亚",
+      "vod_director": "李俊杰,廖啟璋（监制）",
+      "vod_class": "真人秀 脱口秀",
+      "vod_score": "9.4",
+      "vod_state": "正片",
+      "vod_serial": ""
+    }
+  ],
+  "class": [
+    {
+      "type_id": 1,
+      "type_pid": 0,
+      "type_name": "电影片"
+    },
+    {
+      "type_id": 2,
+      "type_pid": 0,
+      "type_name": "连续剧"
+    },
+    {
+      "type_id": 3,
+      "type_pid": 0,
+      "type_name": "综艺片"
+    },
+    {
+      "type_id": 4,
+      "type_pid": 0,
+      "type_name": "动漫片"
+    },
+    {
+      "type_id": 6,
+      "type_pid": 1,
+      "type_name": "动作片"
+    },
+    {
+      "type_id": 7,
+      "type_pid": 1,
+      "type_name": "喜剧片"
+    },
+    {
+      "type_id": 8,
+      "type_pid": 1,
+      "type_name": "爱情片"
+    },
+    {
+      "type_id": 9,
+      "type_pid": 1,
+      "type_name": "科幻片"
+    },
+    {
+      "type_id": 10,
+      "type_pid": 1,
+      "type_name": "恐怖片"
+    },
+    {
+      "type_id": 11,
+      "type_pid": 1,
+      "type_name": "剧情片"
+    },
+    {
+      "type_id": 12,
+      "type_pid": 1,
+      "type_name": "战争片"
+    },
+    {
+      "type_id": 13,
+      "type_pid": 2,
+      "type_name": "国产剧"
+    },
+    {
+      "type_id": 14,
+      "type_pid": 2,
+      "type_name": "香港剧"
+    },
+    {
+      "type_id": 15,
+      "type_pid": 2,
+      "type_name": "韩国剧"
+    },
+    {
+      "type_id": 16,
+      "type_pid": 2,
+      "type_name": "欧美剧"
+    },
+    {
+      "type_id": 20,
+      "type_pid": 1,
+      "type_name": "记录片"
+    },
+    {
+      "type_id": 21,
+      "type_pid": 2,
+      "type_name": "台湾剧"
+    },
+    {
+      "type_id": 22,
+      "type_pid": 2,
+      "type_name": "日本剧"
+    },
+    {
+      "type_id": 23,
+      "type_pid": 2,
+      "type_name": "海外剧"
+    },
+    {
+      "type_id": 24,
+      "type_pid": 2,
+      "type_name": "泰国剧"
+    },
+    {
+      "type_id": 25,
+      "type_pid": 3,
+      "type_name": "大陆综艺"
+    },
+    {
+      "type_id": 26,
+      "type_pid": 3,
+      "type_name": "港台综艺"
+    },
+    {
+      "type_id": 27,
+      "type_pid": 3,
+      "type_name": "日韩综艺"
+    },
+    {
+      "type_id": 28,
+      "type_pid": 3,
+      "type_name": "欧美综艺"
+    },
+    {
+      "type_id": 29,
+      "type_pid": 4,
+      "type_name": "国产动漫"
+    },
+    {
+      "type_id": 30,
+      "type_pid": 4,
+      "type_name": "日韩动漫"
+    },
+    {
+      "type_id": 31,
+      "type_pid": 4,
+      "type_name": "欧美动漫"
+    },
+    {
+      "type_id": 32,
+      "type_pid": 4,
+      "type_name": "港台动漫"
+    },
+    {
+      "type_id": 33,
+      "type_pid": 4,
+      "type_name": "海外动漫"
+    },
+    {
+      "type_id": 34,
+      "type_pid": 1,
+      "type_name": "伦理片"
+    },
+    {
+      "type_id": 35,
+      "type_pid": 0,
+      "type_name": "电影解说"
+    },
+    {
+      "type_id": 36,
+      "type_pid": 0,
+      "type_name": "体育"
+    },
+    {
+      "type_id": 37,
+      "type_pid": 36,
+      "type_name": "足球"
+    },
+    {
+      "type_id": 38,
+      "type_pid": 36,
+      "type_name": "篮球"
+    },
+    {
+      "type_id": 39,
+      "type_pid": 36,
+      "type_name": "网球"
+    },
+    {
+      "type_id": 40,
+      "type_pid": 36,
+      "type_name": "斯诺克"
+    },
+    {
+      "type_id": 45,
+      "type_pid": 1,
+      "type_name": "预告片"
+    },
+    {
+      "type_id": 46,
+      "type_pid": 0,
+      "type_name": "短剧"
+    },
+    {
+      "type_id": 49,
+      "type_pid": 1,
+      "type_name": "动画片"
+    },
+    {
+      "type_id": 52,
+      "type_pid": 0,
+      "type_name": "AI漫剧"
+    }
+  ]
+}

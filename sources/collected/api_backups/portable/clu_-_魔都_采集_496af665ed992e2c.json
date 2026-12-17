@@ -1,0 +1,422 @@
+{
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 4674,
+  "limit": "20",
+  "total": 93479,
+  "list": [
+    {
+      "vod_id": 94496,
+      "vod_name": "巫师的忏悔",
+      "type_id": 14,
+      "type_name": "恐怖片",
+      "vod_en": "wushidechanhui",
+      "vod_time": "2026-12-17 22:45:59",
+      "vod_remarks": "正片",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94495,
+      "vod_name": "走心男",
+      "type_id": 11,
+      "type_name": "喜剧片",
+      "vod_en": "zouxinnan",
+      "vod_time": "2026-12-17 22:38:33",
+      "vod_remarks": "正片",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90529,
+      "vod_name": "FX战士久留美",
+      "type_id": 2,
+      "type_name": "日韩动漫",
+      "vod_en": "FXzhanshijiuliumei",
+      "vod_time": "2026-12-17 22:36:18",
+      "vod_remarks": "更新至12集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 8800,
+      "vod_name": "全民星攻略",
+      "type_id": 35,
+      "type_name": "港台综艺",
+      "vod_en": "quanminxinggonglue",
+      "vod_time": "2026-12-17 22:28:50",
+      "vod_remarks": "更新至20261216期",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94494,
+      "vod_name": "欲望沉沦",
+      "type_id": 33,
+      "type_name": "泰国剧",
+      "vod_en": "yuwangchenlun",
+      "vod_time": "2026-12-17 22:05:20",
+      "vod_remarks": "更新至01集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94399,
+      "vod_name": "警是个大佬粤语",
+      "type_id": 27,
+      "type_name": "香港剧",
+      "vod_en": "jingshigedalaoyueyu",
+      "vod_time": "2026-12-17 20:44:58",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94400,
+      "vod_name": "警是个大佬国语",
+      "type_id": 27,
+      "type_name": "香港剧",
+      "vod_en": "jingshigedalaoguoyu",
+      "vod_time": "2026-12-17 20:43:38",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94493,
+      "vod_name": "功夫",
+      "type_id": 10,
+      "type_name": "动作片",
+      "vod_en": "gongfu",
+      "vod_time": "2026-12-17 20:41:28",
+      "vod_remarks": "正片",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94193,
+      "vod_name": "刺灯",
+      "type_id": 26,
+      "type_name": "国产剧",
+      "vod_en": "cideng",
+      "vod_time": "2026-12-17 20:25:45",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 87917,
+      "vod_name": "爱·回家之三代同糖国语",
+      "type_id": 27,
+      "type_name": "香港剧",
+      "vod_en": "aihuijiazhisandaitongtangguoyu",
+      "vod_time": "2026-12-17 20:10:50",
+      "vod_remarks": "更新至92集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 87916,
+      "vod_name": "爱·回家之三代同糖粤语",
+      "type_id": 27,
+      "type_name": "香港剧",
+      "vod_en": "aihuijiazhisandaitongtangyueyu",
+      "vod_time": "2026-12-17 20:10:01",
+      "vod_remarks": "更新至92集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94485,
+      "vod_name": "雪中悍刀行",
+      "type_id": 1,
+      "type_name": "国产动漫",
+      "vod_en": "xuezhonghandaoxing",
+      "vod_time": "2026-12-17 20:09:05",
+      "vod_remarks": "更新至04集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 93325,
+      "vod_name": "妈祖在人间",
+      "type_id": 30,
+      "type_name": "台湾剧",
+      "vod_en": "mazuzairenjian",
+      "vod_time": "2026-12-17 19:59:40",
+      "vod_remarks": "更新至20集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 88444,
+      "vod_name": "诛仙第四季",
+      "type_id": 1,
+      "type_name": "国产动漫",
+      "vod_en": "zhuxiandisiji",
+      "vod_time": "2026-12-17 19:58:45",
+      "vod_remarks": "更新至20集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94492,
+      "vod_name": "诱惑我的冰球劲敌",
+      "type_id": 12,
+      "type_name": "爱情片",
+      "vod_en": "youhuowodebingqiujindi",
+      "vod_time": "2026-12-17 19:52:15",
+      "vod_remarks": "正片",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94491,
+      "vod_name": "野兽游戏第三季",
+      "type_id": 37,
+      "type_name": "欧美综艺",
+      "vod_en": "yeshouyouxidisanji",
+      "vod_time": "2026-12-17 19:38:09",
+      "vod_remarks": "更新至03集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 90913,
+      "vod_name": "政盗鲁邦",
+      "type_id": 31,
+      "type_name": "日本剧",
+      "vod_en": "zhengdaolubang",
+      "vod_time": "2026-12-17 19:30:36",
+      "vod_remarks": "全10集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94490,
+      "vod_name": "国民Quiz",
+      "type_id": 31,
+      "type_name": "日本剧",
+      "vod_en": "guominQuiz",
+      "vod_time": "2026-12-17 19:29:24",
+      "vod_remarks": "全08集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 94489,
+      "vod_name": "堕落的兼职妻子沈溺于和自己小的男人的情事",
+      "type_id": 6,
+      "type_name": "里番动漫",
+      "vod_en": "duoluodejianzhiqizishenniyuhezijixiaodenanrendeqingshi",
+      "vod_time": "2026-12-17 19:05:56",
+      "vod_remarks": "更新至01集",
+      "vod_play_from": "modum3u8"
+    },
+    {
+      "vod_id": 91378,
+      "vod_name": "NTR骑士",
+      "type_id": 6,
+      "type_name": "里番动漫",
+      "vod_en": "NTRqishi",
+      "vod_time": "2026-12-17 19:04:54",
+      "vod_remarks": "更新至02集",
+      "vod_play_from": "modum3u8"
+    }
+  ],
+  "class": [
+    {
+      "type_id": 1,
+      "type_pid": 0,
+      "type_name": "国产动漫"
+    },
+    {
+      "type_id": 2,
+      "type_pid": 0,
+      "type_name": "日韩动漫"
+    },
+    {
+      "type_id": 3,
+      "type_pid": 0,
+      "type_name": "欧美动漫"
+    },
+    {
+      "type_id": 4,
+      "type_pid": 0,
+      "type_name": "港台动漫"
+    },
+    {
+      "type_id": 5,
+      "type_pid": 0,
+      "type_name": "动漫电影"
+    },
+    {
+      "type_id": 6,
+      "type_pid": 0,
+      "type_name": "里番动漫"
+    },
+    {
+      "type_id": 7,
+      "type_pid": 0,
+      "type_name": "电影"
+    },
+    {
+      "type_id": 8,
+      "type_pid": 0,
+      "type_name": "连续剧"
+    },
+    {
+      "type_id": 9,
+      "type_pid": 0,
+      "type_name": "综艺"
+    },
+    {
+      "type_id": 10,
+      "type_pid": 7,
+      "type_name": "动作片"
+    },
+    {
+      "type_id": 11,
+      "type_pid": 7,
+      "type_name": "喜剧片"
+    },
+    {
+      "type_id": 12,
+      "type_pid": 7,
+      "type_name": "爱情片"
+    },
+    {
+      "type_id": 13,
+      "type_pid": 7,
+      "type_name": "科幻片"
+    },
+    {
+      "type_id": 14,
+      "type_pid": 7,
+      "type_name": "恐怖片"
+    },
+    {
+      "type_id": 15,
+      "type_pid": 7,
+      "type_name": "剧情片"
+    },
+    {
+      "type_id": 16,
+      "type_pid": 7,
+      "type_name": "战争片"
+    },
+    {
+      "type_id": 17,
+      "type_pid": 7,
+      "type_name": "惊悚片"
+    },
+    {
+      "type_id": 18,
+      "type_pid": 7,
+      "type_name": "家庭片"
+    },
+    {
+      "type_id": 19,
+      "type_pid": 7,
+      "type_name": "古装片"
+    },
+    {
+      "type_id": 20,
+      "type_pid": 7,
+      "type_name": "历史片"
+    },
+    {
+      "type_id": 21,
+      "type_pid": 7,
+      "type_name": "悬疑片"
+    },
+    {
+      "type_id": 22,
+      "type_pid": 7,
+      "type_name": "犯罪片"
+    },
+    {
+      "type_id": 23,
+      "type_pid": 7,
+      "type_name": "灾难片"
+    },
+    {
+      "type_id": 24,
+      "type_pid": 7,
+      "type_name": "记录片"
+    },
+    {
+      "type_id": 25,
+      "type_pid": 7,
+      "type_name": "短片"
+    },
+    {
+      "type_id": 26,
+      "type_pid": 8,
+      "type_name": "国产剧"
+    },
+    {
+      "type_id": 27,
+      "type_pid": 8,
+      "type_name": "香港剧"
+    },
+    {
+      "type_id": 28,
+      "type_pid": 8,
+      "type_name": "韩国剧"
+    },
+    {
+      "type_id": 29,
+      "type_pid": 8,
+      "type_name": "欧美剧"
+    },
+    {
+      "type_id": 30,
+      "type_pid": 8,
+      "type_name": "台湾剧"
+    },
+    {
+      "type_id": 31,
+      "type_pid": 8,
+      "type_name": "日本剧"
+    },
+    {
+      "type_id": 32,
+      "type_pid": 8,
+      "type_name": "海外剧"
+    },
+    {
+      "type_id": 33,
+      "type_pid": 8,
+      "type_name": "泰国剧"
+    },
+    {
+      "type_id": 34,
+      "type_pid": 9,
+      "type_name": "大陆综艺"
+    },
+    {
+      "type_id": 35,
+      "type_pid": 9,
+      "type_name": "港台综艺"
+    },
+    {
+      "type_id": 36,
+      "type_pid": 9,
+      "type_name": "日韩综艺"
+    },
+    {
+      "type_id": 37,
+      "type_pid": 9,
+      "type_name": "欧美综艺"
+    },
+    {
+      "type_id": 38,
+      "type_pid": 8,
+      "type_name": "短剧"
+    },
+    {
+      "type_id": 39,
+      "type_pid": 7,
+      "type_name": "伦理片"
+    },
+    {
+      "type_id": 40,
+      "type_pid": 0,
+      "type_name": "体育"
+    },
+    {
+      "type_id": 41,
+      "type_pid": 40,
+      "type_name": "足球"
+    },
+    {
+      "type_id": 42,
+      "type_pid": 0,
+      "type_name": "AI漫剧"
+    }
+  ]
+}

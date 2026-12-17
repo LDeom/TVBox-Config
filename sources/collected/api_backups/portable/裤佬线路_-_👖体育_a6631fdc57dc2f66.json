@@ -5,16 +5,28 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_巴西甲",
-      "type_name": "巴西甲"
+      "type_id": "league_欧足联",
+      "type_name": "欧足联"
     },
     {
-      "type_id": "league_NCAA",
-      "type_name": "NCAA"
+      "type_id": "league_国王杯",
+      "type_name": "国王杯"
     },
     {
-      "type_id": "league_玻利甲",
-      "type_name": "玻利甲"
+      "type_id": "league_欧篮联",
+      "type_name": "欧篮联"
+    },
+    {
+      "type_id": "league_英联杯",
+      "type_name": "英联杯"
+    },
+    {
+      "type_id": "league_葡杯",
+      "type_name": "葡杯"
+    },
+    {
+      "type_id": "league_英乙",
+      "type_name": "英乙"
     },
     {
       "type_id": "replay_all",
@@ -29,63 +41,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L19",
-      "vod_name": "NCAA 西佐治亚 vs 佐治亚大学 - 直播19",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/522d4b43efc78097d9d8829b499829ce.png",
+      "vod_id": "L4",
+      "vod_name": "国王杯 格拉纳达 vs 毕尔巴鄂 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L21",
-      "vod_name": "NCAA 诺佛克州立大学 vs 哥伦比亚大学 - 直播21",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/a207a22d968c060ac16e721fd864bbee.png",
+      "vod_id": "L820",
+      "vod_name": "国王杯 格拉纳达 vs 毕尔巴鄂 - 高清4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L20",
-      "vod_name": "NCAA 费舍尔学院 vs 马萨诸塞罗威尔分校 - 直播20",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4f8c39a69c6d44bda583fdd1da5f09b6.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L9",
-      "vod_name": "巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯 - 直播9",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/34b73382aa564a1bbbd91140d1e4f143.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L206",
-      "vod_name": "巴西甲 克鲁塞罗 vs 摩日达斯克鲁济斯 - 原声2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/34b73382aa564a1bbbd91140d1e4f143.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L10",
-      "vod_name": "巴西甲 巴乌鲁 vs 乌法兹萨 - 直播10",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/80131394fd203e73393b93ae8202fba7.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L209",
-      "vod_name": "巴西甲 巴乌鲁 vs 乌法兹萨 - 原声5",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/80131394fd203e73393b93ae8202fba7.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L11",
-      "vod_name": "巴西甲 巴西利亚 vs 奥萨斯科 - 直播11",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1ab0b9cebf92c2d7e98ed4536109e6ae.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L208",
-      "vod_name": "巴西甲 巴西利亚 vs 奥萨斯科 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1ab0b9cebf92c2d7e98ed4536109e6ae.png",
+      "vod_id": "L235",
+      "vod_name": "国王杯 格拉纳达 vs 毕尔巴鄂 - 原声31",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L7",
-      "vod_name": "玻利甲 波托西矿工 vs 玻利维亚巴洛比学院 - 直播7",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/25de5ed364b3c1adadada20ec7be69e0.png",
+      "vod_name": "国王杯 皇家阿维拉 vs 皇马 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L823",
+      "vod_name": "国王杯 皇家阿维拉 vs 皇马 - 高清7",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L234",
+      "vod_name": "国王杯 皇家阿维拉 vs 皇马 - 原声30",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L32",
+      "vod_name": "欧篮联 皇家马德里 vs 瓦伦西亚 - 直播32",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L848",
+      "vod_name": "欧篮联 皇家马德里 vs 瓦伦西亚 - 高清32",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L215",
+      "vod_name": "欧篮联 皇家马德里 vs 瓦伦西亚 - 原声11",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L23",
+      "vod_name": "欧足联 中日德兰 vs 哈伊杜克 - 直播23",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/870815ca7c7545f7dc8c0716eecdb708.png",
       "vod_remarks": "直播中"
     }
   ]
