@@ -5,28 +5,52 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_欧足联",
-      "type_name": "欧足联"
-    },
-    {
-      "type_id": "league_国王杯",
-      "type_name": "国王杯"
+      "type_id": "league_法国杯",
+      "type_name": "法国杯"
     },
     {
       "type_id": "league_欧篮联",
       "type_name": "欧篮联"
     },
     {
-      "type_id": "league_英联杯",
-      "type_name": "英联杯"
+      "type_id": "league_英篮超",
+      "type_name": "英篮超"
     },
     {
-      "type_id": "league_葡杯",
-      "type_name": "葡杯"
+      "type_id": "league_德甲",
+      "type_name": "德甲"
     },
     {
-      "type_id": "league_英乙",
-      "type_name": "英乙"
+      "type_id": "league_意乙",
+      "type_name": "意乙"
+    },
+    {
+      "type_id": "league_意甲",
+      "type_name": "意甲"
+    },
+    {
+      "type_id": "league_比甲",
+      "type_name": "比甲"
+    },
+    {
+      "type_id": "league_英冠",
+      "type_name": "英冠"
+    },
+    {
+      "type_id": "league_葡甲",
+      "type_name": "葡甲"
+    },
+    {
+      "type_id": "league_摩洛超",
+      "type_name": "摩洛超"
+    },
+    {
+      "type_id": "league_苏冠",
+      "type_name": "苏冠"
+    },
+    {
+      "type_id": "league_英甲",
+      "type_name": "英甲"
     },
     {
       "type_id": "replay_all",
@@ -41,63 +65,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L4",
-      "vod_name": "国王杯 格拉纳达 vs 毕尔巴鄂 - 直播4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L820",
-      "vod_name": "国王杯 格拉纳达 vs 毕尔巴鄂 - 高清4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L235",
-      "vod_name": "国王杯 格拉纳达 vs 毕尔巴鄂 - 原声31",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L7",
-      "vod_name": "国王杯 皇家阿维拉 vs 皇马 - 直播7",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L823",
-      "vod_name": "国王杯 皇家阿维拉 vs 皇马 - 高清7",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L234",
-      "vod_name": "国王杯 皇家阿维拉 vs 皇马 - 原声30",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/e5c323ac27d1484791d2ae8fd1839246.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L32",
-      "vod_name": "欧篮联 皇家马德里 vs 瓦伦西亚 - 直播32",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L848",
-      "vod_name": "欧篮联 皇家马德里 vs 瓦伦西亚 - 高清32",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L215",
-      "vod_name": "欧篮联 皇家马德里 vs 瓦伦西亚 - 原声11",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/64da3b30721ca7c898892c6baec2ec4e.png",
-      "vod_remarks": "直播中"
-    },
-    {
       "vod_id": "L23",
-      "vod_name": "欧足联 中日德兰 vs 哈伊杜克 - 直播23",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/870815ca7c7545f7dc8c0716eecdb708.png",
+      "vod_name": "德甲 拜仁 vs 云达不莱梅 - 直播23",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d7d1832604de46559909b010b33e60ab.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L242",
+      "vod_name": "德甲 拜仁 vs 云达不莱梅 - 原声38",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d7d1832604de46559909b010b33e60ab.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L839",
+      "vod_name": "德甲 拜仁 vs 云达不莱梅 - 高清23",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d7d1832604de46559909b010b33e60ab.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L25",
+      "vod_name": "意乙 维罗纳 vs 克雷莫纳 - 直播25",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b8e39abb18bb1c69396c59ff73ecf124.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L244",
+      "vod_name": "意乙 维罗纳 vs 克雷莫纳 - 原声40",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b8e39abb18bb1c69396c59ff73ecf124.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L841",
+      "vod_name": "意乙 维罗纳 vs 克雷莫纳 - 高清25",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b8e39abb18bb1c69396c59ff73ecf124.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L26",
+      "vod_name": "意甲 莱切 vs 国米 - 直播26",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L205",
+      "vod_name": "意甲 莱切 vs 国米 - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L842",
+      "vod_name": "意甲 莱切 vs 国米 - 高清26",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L28",
+      "vod_name": "摩洛超 拉巴特联盟 vs DHJ哈斯沙尼亚 - 直播28",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f0293c89e32800cf5132bd8ed169fec.png",
       "vod_remarks": "直播中"
     }
   ]
