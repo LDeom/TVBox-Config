@@ -2,128 +2,28 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 4260,
+  "pagecount": 4261,
   "limit": "20",
-  "total": 85187,
+  "total": 85201,
   "list": [
     {
-      "vod_id": 85043,
-      "vod_name": "鬼屋欢乐送第六季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "guiwuhuanlesongdiliuji",
-      "vod_time": "2026-12-17 16:30:34",
-      "vod_remarks": "更新至第04集",
+      "vod_id": 85691,
+      "vod_name": "心迷宫之三重罪",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "xinmigongzhisanzhongzui",
+      "vod_time": "2026-12-18 15:17:21",
+      "vod_remarks": "HD国语",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
-      "vod_id": 85677,
-      "vod_name": "杀敌",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "shadi",
-      "vod_time": "2026-12-17 16:11:17",
-      "vod_remarks": "已完结",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85644,
-      "vod_name": "厨娘·雪见问情",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "chuniangxuejianwenqing",
-      "vod_time": "2026-12-17 15:51:21",
-      "vod_remarks": "已完结",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85619,
-      "vod_name": "宇宙闪烁请注意第2季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "yuzhoushanshuoqingzhuyidi2ji",
-      "vod_time": "2026-12-17 15:01:31",
-      "vod_remarks": "更新至20261217期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85656,
-      "vod_name": "请再好好活一次",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "qingzaihaohaohuoyici",
-      "vod_time": "2026-12-17 13:43:05",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85626,
-      "vod_name": "大事件2026",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "dashijian2026",
-      "vod_time": "2026-12-17 13:38:45",
-      "vod_remarks": "已完结",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85457,
-      "vod_name": "我拿什么奉献给你",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wonashimefengxiangeini",
-      "vod_time": "2026-12-17 13:23:01",
-      "vod_remarks": "更新至第36集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85624,
-      "vod_name": "我的大小姐",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wodedaxiaojie",
-      "vod_time": "2026-12-17 13:19:31",
-      "vod_remarks": "更新至第16集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85583,
-      "vod_name": "胜意昭华",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "shengyizhaohua",
-      "vod_time": "2026-12-17 13:06:50",
-      "vod_remarks": "更新至第16集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85645,
-      "vod_name": "桂北十九日·绝境归队",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "guibeishijiurijuejingguidui",
-      "vod_time": "2026-12-17 12:53:13",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 84498,
-      "vod_name": "花朵盛开",
-      "type_id": 22,
-      "type_name": "日本剧",
-      "vod_en": "huaduoshengkai",
-      "vod_time": "2026-12-17 12:46:50",
-      "vod_remarks": "更新至第59集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85578,
-      "vod_name": "云初令",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "yunchuling",
-      "vod_time": "2026-12-17 12:46:27",
-      "vod_remarks": "已完结",
+      "vod_id": 83860,
+      "vod_name": "诛仙第四季",
+      "type_id": 29,
+      "type_name": "国产动漫",
+      "vod_en": "zhuxiandisiji",
+      "vod_time": "2026-12-18 15:05:01",
+      "vod_remarks": "更新至第26集",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
@@ -132,8 +32,148 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "houhuiyouqi",
-      "vod_time": "2026-12-17 12:39:11",
-      "vod_remarks": "更新至20261217期",
+      "vod_time": "2026-12-18 14:45:10",
+      "vod_remarks": "更新至20261218期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84986,
+      "vod_name": "夜曲2026",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "yequ2026",
+      "vod_time": "2026-12-18 14:34:32",
+      "vod_remarks": "更新至第09集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85498,
+      "vod_name": "一人为众，众皆为凶",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "yirenweizhongzhongjieweixiong",
+      "vod_time": "2026-12-18 14:25:21",
+      "vod_remarks": "更新至第03集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85232,
+      "vod_name": "设得兰谜案第十一季",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "shedelanmiandishiyiji",
+      "vod_time": "2026-12-18 14:21:58",
+      "vod_remarks": "更新至第06集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 83199,
+      "vod_name": "家庭关系证明书",
+      "type_id": 15,
+      "type_name": "韩国剧",
+      "vod_en": "jiatingguanxizhengmingshu",
+      "vod_time": "2026-12-18 14:07:51",
+      "vod_remarks": "更新至第103集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84781,
+      "vod_name": "波光和煦，夫妻良辰第二季",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "boguanghexufuqiliangchendierji",
+      "vod_time": "2026-12-18 14:05:55",
+      "vod_remarks": "更新至第10集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85690,
+      "vod_name": "长安异事录",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "changanyishilu",
+      "vod_time": "2026-12-18 13:59:07",
+      "vod_remarks": "更新至第23集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84716,
+      "vod_name": "时空爱戒",
+      "type_id": 24,
+      "type_name": "泰国剧",
+      "vod_en": "shikongaijie",
+      "vod_time": "2026-12-18 13:40:49",
+      "vod_remarks": "更新至第22集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84647,
+      "vod_name": "人生交换",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "renshengjiaohuan",
+      "vod_time": "2026-12-18 13:34:08",
+      "vod_remarks": "更新至第11集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85656,
+      "vod_name": "请再好好活一次",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "qingzaihaohaohuoyici",
+      "vod_time": "2026-12-18 13:17:32",
+      "vod_remarks": "更新至第12集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85645,
+      "vod_name": "桂北十九日·绝境归队",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "guibeishijiurijuejingguidui",
+      "vod_time": "2026-12-18 12:59:28",
+      "vod_remarks": "更新至第12集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85457,
+      "vod_name": "我拿什么奉献给你",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "wonashimefengxiangeini",
+      "vod_time": "2026-12-18 12:59:12",
+      "vod_remarks": "更新至第38集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84498,
+      "vod_name": "花朵盛开",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "huaduoshengkai",
+      "vod_time": "2026-12-18 12:42:45",
+      "vod_remarks": "更新至第60集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84985,
+      "vod_name": "女帝之路",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "nvdizhilu",
+      "vod_time": "2026-12-18 12:33:48",
+      "vod_remarks": "更新至第09集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85583,
+      "vod_name": "胜意昭华",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "shengyizhaohua",
+      "vod_time": "2026-12-18 12:33:08",
+      "vod_remarks": "更新至第17集",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
@@ -142,68 +182,28 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "baogaoshanchangyouguaiwu",
-      "vod_time": "2026-12-17 12:29:12",
+      "vod_time": "2026-12-18 12:31:41",
+      "vod_remarks": "更新至第08集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85619,
+      "vod_name": "宇宙闪烁请注意第2季",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "yuzhoushanshuoqingzhuyidi2ji",
+      "vod_time": "2026-12-18 12:26:21",
+      "vod_remarks": "更新至20261218期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85678,
+      "vod_name": "隐瞒之事2026",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "yinmanzhishi2026",
+      "vod_time": "2026-12-18 12:25:45",
       "vod_remarks": "更新至第06集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85648,
-      "vod_name": "北派笔记第二季",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "beipaibijidierji",
-      "vod_time": "2026-12-17 12:27:58",
-      "vod_remarks": "更新至第23集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85283,
-      "vod_name": "趁热打铁",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "chenredatie",
-      "vod_time": "2026-12-17 12:25:42",
-      "vod_remarks": "更新至20261217期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 84880,
-      "vod_name": "爱的修学旅行第二季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "aidexiuxuelvxingdierji",
-      "vod_time": "2026-12-17 12:05:20",
-      "vod_remarks": "更新至20261217期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85323,
-      "vod_name": "声生不息·天涯共此时",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "shengshengbuxitianyagongcishi",
-      "vod_time": "2026-12-17 12:03:17",
-      "vod_remarks": "更新至20261217期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85594,
-      "vod_name": "火场追凶",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "huochangzhuixiong",
-      "vod_time": "2026-12-17 12:02:47",
-      "vod_remarks": "更新至第11集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85271,
-      "vod_name": "日落时分说爱你第二季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "riluoshifenshuoainidierji",
-      "vod_time": "2026-12-17 11:54:56",
-      "vod_remarks": "更新至20261217期",
       "vod_play_from": "jjzy,jjm3u8"
     }
   ],

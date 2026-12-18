@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T08:40:14.094239+00:00",
+  "generated_at": "2026-12-18T08:32:19.402103+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 49,
-  "failed_config_count": 27,
+  "valid_config_count": 47,
+  "failed_config_count": 29,
   "tested_vod_api_count": 110,
-  "valid_vod_api_count": 84,
-  "new_manifest_entries": 8,
+  "valid_vod_api_count": 83,
+  "new_manifest_entries": 0,
   "configs": [
     {
       "group": "裤佬线路",
@@ -41,8 +41,8 @@
     {
       "group": "饭太硬",
       "url": "http://www.饭太硬.art/tv",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 404"
     },
     {
       "group": "饭太硬",
@@ -143,8 +143,8 @@
     {
       "group": "王二小",
       "url": "http://tvbox.王二小放牛娃.top",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='tvbox.xn--4kq62z5rby2qupq9ub.top', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "集多",
@@ -240,7 +240,7 @@
       "group": "嗨哥魔改",
       "url": "https://api.hgyx.vip/hgyx.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='api.hgyx.vip', port=443): Max retries exceeded with url: /hgyx.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.hgyx.vip', port=443) at 0x7fe380cbf7d0>, 'Connection to api.hg"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='api.hgyx.vip', port=443): Max retries exceeded with url: /hgyx.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.hgyx.vip', port=443) at 0x7465226b18b0>, 'Connection to api.hg"
     },
     {
       "group": "讴歌",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7fe380cbc410>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7465226b3470>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -473,7 +473,7 @@
       "group": "裤佬线路",
       "status": "有效影视 JSON",
       "http": 200,
-      "detail": "列表项目数≥8; 字段=vod_id,vod_name,vod_pic",
+      "detail": "列表项目数≥9; 字段=vod_id,vod_name,vod_pic",
       "valid": true
     },
     {
@@ -601,10 +601,10 @@
       "api": "https://www.qlys.cc/api.php/provide/vod/",
       "type": "1",
       "group": "宝盒",
-      "status": "有效影视 JSON",
+      "status": "格式异常",
       "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
+      "detail": "<html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html>",
+      "valid": false
     },
     {
       "name": "优质┃采集",
@@ -702,7 +702,7 @@
       "type": "1",
       "group": "宝盒",
       "status": "请求失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='hong.hgyx.vip', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by ConnectTimeoutError(<HTTPSConnection(host='hong.hgyx.vip', port=443) at 0x7fe380cc7e60>, ",
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='hong.hgyx.vip', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by ConnectTimeoutError(<HTTPSConnection(host='hong.hgyx.vip', port=443) at 0x7465226cff20>, ",
       "valid": false
     },
     {
@@ -987,7 +987,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 402947716457 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 256185264437 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1422,9 +1422,8 @@
       "api": "https://wolongzyw.com/api.php/provide/vod",
       "type": "1",
       "group": "哈吉米",
-      "status": "格式异常",
-      "http": 200,
-      "detail": "<!-- 747014797755 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "status": "请求失败",
+      "detail": "单 URL 总请求预算耗尽（12.0s）",
       "valid": false
     },
     {

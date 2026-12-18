@@ -5,20 +5,16 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_印尼甲",
-      "type_name": "印尼甲"
+      "type_id": "league_孟加拉联",
+      "type_name": "孟加拉联"
     },
     {
-      "type_id": "league_澳NBL",
-      "type_name": "澳NBL"
+      "type_id": "league_澳女篮",
+      "type_name": "澳女篮"
     },
     {
-      "type_id": "league_越青锦U19",
-      "type_name": "越青锦U19"
-    },
-    {
-      "type_id": "league_女足协杯",
-      "type_name": "女足协杯"
+      "type_id": "league_越南甲",
+      "type_name": "越南甲"
     },
     {
       "type_id": "replay_all",
@@ -33,45 +29,57 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L1",
-      "vod_name": "印尼甲 PSM望加锡 vs 加鲁达亚克萨 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0d74d0d263697b29a9ad3bfc78a6cc46.png",
+      "vod_id": "L36",
+      "vod_name": "孟加拉联 兄弟联盟 vs 巴斯顺达拉国王 - 直播36",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/971d8ffad95cbdfb0e3d54245656a603.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L210",
+      "vod_name": "孟加拉联 兄弟联盟 vs 巴斯顺达拉国王 - 原声6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/971d8ffad95cbdfb0e3d54245656a603.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L38",
+      "vod_name": "孟加拉联 富通FC vs PWD体育 - 直播38",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/03032f281ba9ef416f4f84a19dfd160a.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L212",
+      "vod_name": "孟加拉联 富通FC vs PWD体育 - 原声8",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/03032f281ba9ef416f4f84a19dfd160a.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L5",
+      "vod_name": "澳女篮 本迪高精灵女篮 vs 悉尼火焰女篮 - 直播5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/59d79f751df984595a6d5384f476efec.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L821",
+      "vod_name": "澳女篮 本迪高精灵女篮 vs 悉尼火焰女篮 - 高清5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/59d79f751df984595a6d5384f476efec.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L205",
+      "vod_name": "澳女篮 本迪高精灵女篮 vs 悉尼火焰女篮 - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/59d79f751df984595a6d5384f476efec.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L32",
+      "vod_name": "越南甲 林同 vs TNG太原 - 直播32",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/775fb8eca2172951b0f3d904cabfd337.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L208",
-      "vod_name": "印尼甲 PSM望加锡 vs 加鲁达亚克萨 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0d74d0d263697b29a9ad3bfc78a6cc46.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L3",
-      "vod_name": "女足协杯 江苏南京女足 vs 北京城建女足 - 直播3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb8b049f72b583c7f1f99b1d92ea3ce5.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L9",
-      "vod_name": "澳NBL 悉尼国王 vs 凯恩斯太攀蛇 - 直播9",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L209",
-      "vod_name": "澳NBL 悉尼国王 vs 凯恩斯太攀蛇 - 原声5",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L4",
-      "vod_name": "越青锦U19 人民公安U19 vs PVF越南U19 - 直播4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/97f8457d91605025853e7ac854386191.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L207",
-      "vod_name": "越青锦U19 人民公安U19 vs PVF越南U19 - 原声3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/97f8457d91605025853e7ac854386191.png",
+      "vod_name": "越南甲 林同 vs TNG太原 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/775fb8eca2172951b0f3d904cabfd337.png",
       "vod_remarks": "直播中"
     }
   ]
