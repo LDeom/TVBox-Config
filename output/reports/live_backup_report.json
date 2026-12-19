@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T21:20:03.394653+00:00",
+  "generated_at": "2026-12-19T20:36:43.676289+00:00",
   "source": "local TVBox config files (sites/lives)",
   "source_count": 36,
   "success_count": 14,
   "failure_count": 22,
-  "channel_count": 25015,
+  "channel_count": 25056,
   "note": "每个源独立保存；并发数 5；最多 5 层 URL 套壳展开；失败时保留旧备份。",
   "results": [
     {
@@ -393,7 +393,7 @@
       "final_url": "http://ww19.gh-proxy.net/",
       "unwrap_chain": [
         "https://gh-proxy.net/https://raw.githubusercontent.com/wwb521/live/main/tv.m3u",
-        "https://gh-proxy.net/https://raw.githubusercontent.com/wwb521/live/main/tv.m3u?ch=1&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc5NzYzNTk5NCwiaWF0IjoxNzk3NjI4Nzk0LCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzM3A3Ym5hanAwMG8wdDRiYWMyNG41ODUiLCJuYmYiOjE3OTc2Mjg3OTQsInRzIjoxNzk3NjI4Nzk0NzI4MDM1fQ.MVqTglS0v6mbVEMw9xNyVB91G7g0_1ieVGKi5j0RA1Y&sid=c4fb72fc-fb28-11f1-b9d1-36b202f7a111"
+        "https://gh-proxy.net/https://raw.githubusercontent.com/wwb521/live/main/tv.m3u?ch=1&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc5NzcxOTc5NSwiaWF0IjoxNzk3NzEyNTk1LCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzM3BjNDU1MXIydW1ldmFmdjgxcWtxMDgiLCJuYmYiOjE3OTc3MTI1OTUsInRzIjoxNzk3NzEyNTk1MTQ0NjYzfQ.1T4FcpAA25qyIyXWs9GdjuwhybXWWaqTGfFd6ciVV_U&sid=e1ec4325-fbeb-11f1-8fd7-c3089e47eac2"
       ],
       "unwrap_depth": 1,
       "saved_file": "",
@@ -409,9 +409,9 @@
         "sources/configs/vod/0826.json"
       ],
       "status": "请求失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='gh-proxy.net', port=443): Max retries exceeded with url: /https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u?ch=1&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc5NzYzNTk5NCwiaWF0IjoxNzk3NjI4Nzk0LCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzM3A3Ym5hanRsdnRwN211bjQyNGdiZzYiLCJuYmYiOjE3OTc2Mjg3OTQsInRzIjoxNzk3NjI4Nzk0NzMwNTAxfQ._uYcrj2m52K6TnSDCEcG3FjSPid9nseLPBD7sgWEPME&sid=c4fbccd8-fb28-11f1-94bb-36b27c0be5ae (Caused by ConnectTimeoutError(<HTTPSConnection(host='gh-proxy.net', port=443) at 0x7f6994a7b470>, 'Connection to gh-proxy.net timed out. (connect timeout=4.0)'))",
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='gh-proxy.net', port=443): Max retries exceeded with url: /https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u?ch=1&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc5NzcxOTc5NSwiaWF0IjoxNzk3NzEyNTk1LCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzM3BjNDU1MW4yM2cxZmQ2aHMxcWRhc3AiLCJuYmYiOjE3OTc3MTI1OTUsInRzIjoxNzk3NzEyNTk1MTQyNTI1fQ.oyEXX4Fb_-ZWSXovcGHygnPLnH8eqlBbSo4q_kUhVw0&sid=e1ebee8c-fbeb-11f1-bad6-c308a3638e30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='gh-proxy.net', port=443) at 0x7f2c81f322a0>, 'Connection to gh-proxy.net timed out. (connect timeout=4.0)'))",
       "channels": 0,
-      "final_url": "https://gh-proxy.net/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u?ch=1&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc5NzYzNTk5NCwiaWF0IjoxNzk3NjI4Nzk0LCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzM3A3Ym5hanRsdnRwN211bjQyNGdiZzYiLCJuYmYiOjE3OTc2Mjg3OTQsInRzIjoxNzk3NjI4Nzk0NzMwNTAxfQ._uYcrj2m52K6TnSDCEcG3FjSPid9nseLPBD7sgWEPME&sid=c4fbccd8-fb28-11f1-94bb-36b27c0be5ae",
+      "final_url": "https://gh-proxy.net/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u?ch=1&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc5NzcxOTc5NSwiaWF0IjoxNzk3NzEyNTk1LCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzM3BjNDU1MW4yM2cxZmQ2aHMxcWRhc3AiLCJuYmYiOjE3OTc3MTI1OTUsInRzIjoxNzk3NzEyNTk1MTQyNTI1fQ.oyEXX4Fb_-ZWSXovcGHygnPLnH8eqlBbSo4q_kUhVw0&sid=e1ebee8c-fbeb-11f1-bad6-c308a3638e30",
       "unwrap_chain": [
         "https://gh-proxy.net/https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u"
       ],
@@ -430,7 +430,7 @@
         "sources/configs/vod/0826.json"
       ],
       "status": "请求失败",
-      "detail": "主机熔断中：tv.iill.top，冷却剩余约 58.1s",
+      "detail": "主机熔断中：tv.iill.top，冷却剩余约 56.1s",
       "channels": 0,
       "final_url": "http://tv.iill.top/m3u/Live",
       "unwrap_chain": [],
@@ -615,14 +615,14 @@
         "sources/configs/vod/fty.json"
       ],
       "status": "直播列表已备份",
-      "channels": 1001,
+      "channels": 1004,
       "final_url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "unwrap_chain": [
         "https://sub.ottiptv.cc/huyayqk.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/虎牙一起看_ab938de16e0d3d1c.m3u",
-      "sha256": "11211099409e961c6a99d5dd367234a4f83523e2f08e1874b2df7415b9a0bfc2",
+      "sha256": "998a6ecc9ea1f7c026de50ffe72b2b16b67e5548905071ee53669799404cf601",
       "cached_previous": false
     },
     {
@@ -637,14 +637,14 @@
         "sources/configs/vod/fty.json"
       ],
       "status": "直播列表已备份",
-      "channels": 919,
+      "channels": 918,
       "final_url": "https://sub.ottiptv.cc/douyuyqk.m3u",
       "unwrap_chain": [
         "https://sub.ottiptv.cc/douyuyqk.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/斗鱼一起看_b42d6380e935f40e.m3u",
-      "sha256": "9a130d0470cb7b9eeba4add3e11ee65fb17a055c3f8cba5bdbac2ff1fd650b90",
+      "sha256": "eda869cd72a191dc185d171382f7dd2b25cee06b69a9801eb9438ad18ecb8b9c",
       "cached_previous": false
     },
     {
@@ -659,14 +659,14 @@
         "sources/configs/vod/fty.json"
       ],
       "status": "直播列表已备份",
-      "channels": 529,
+      "channels": 531,
       "final_url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "unwrap_chain": [
         "https://sub.ottiptv.cc/yylunbo.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/YY轮播_a80070047d71f47a.m3u",
-      "sha256": "88ef11586fa7530ba1daebcc53b714bff92d26f4f8d660d065bc791089f051ba",
+      "sha256": "a28fb86ed99a6ac8330b3dee795d2c67c0b98f7b0d54fb7f2841c680b7d18e7d",
       "cached_previous": false
     },
     {
@@ -730,14 +730,14 @@
         "sources/configs/vod/jsm.json"
       ],
       "status": "直播列表已备份",
-      "channels": 1699,
+      "channels": 1736,
       "final_url": "https://epg.pw/test_channels.m3u",
       "unwrap_chain": [
         "https://epg.pw/test_channels.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/live_3841a404f185d145.m3u",
-      "sha256": "5074093675508a22cdf1264596a3596f32bb905cbe9440cc31c3b2ddc9e4a314",
+      "sha256": "e755b3d062349e220f8cb0937579ccb0b768902498b5eddb8187770b6e3666cd",
       "cached_previous": false
     },
     {
