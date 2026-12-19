@@ -2,208 +2,208 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 6356,
+  "pagecount": 6357,
   "limit": "20",
-  "total": 127107,
+  "total": 127123,
   "list": [
     {
-      "vod_id": 140966,
-      "vod_name": "12月18日 26-27赛季NBA常规赛 老鹰VS掘金",
-      "type_id": 49,
-      "type_name": "篮球",
-      "vod_en": "12yue18ri2627saijiNBAchangguisailaoyingVSjuejin",
-      "vod_time": "2026-12-18 16:26:10",
-      "vod_remarks": "更新国语",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140965,
-      "vod_name": "时光在意的少年",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "shiguangzaiyideshaonian",
-      "vod_time": "2026-12-18 16:26:00",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140964,
-      "vod_name": "12月18日 26-27赛季NBA常规赛 独行侠VS76人",
-      "type_id": 49,
-      "type_name": "篮球",
-      "vod_en": "12yue18ri2627saijiNBAchangguisaiduxingxiaVS76ren",
-      "vod_time": "2026-12-18 15:52:19",
-      "vod_remarks": "更新国语",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140963,
-      "vod_name": "异影降临：深渊收割",
-      "type_id": 10,
-      "type_name": "恐怖片",
-      "vod_en": "yiyingjianglinshenyuanshouge",
-      "vod_time": "2026-12-18 15:52:08",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140962,
-      "vod_name": "心迷宫之三重罪",
-      "type_id": 11,
-      "type_name": "剧情片",
-      "vod_en": "xinmigongzhisanzhongzui",
-      "vod_time": "2026-12-18 15:52:00",
-      "vod_remarks": "更新HD",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140961,
-      "vod_name": "女婿考察期",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "nvxukaochaqi",
-      "vod_time": "2026-12-18 15:21:19",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140960,
-      "vod_name": "婚姻的真相和抉择",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "hunyindezhenxianghejueze",
-      "vod_time": "2026-12-18 15:21:11",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140959,
-      "vod_name": "弹幕助攻他越躲我越近",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "danmuzhugongtayueduowoyuejin",
-      "vod_time": "2026-12-18 15:21:03",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140958,
-      "vod_name": "我本将心向暖阳",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "wobenjiangxinxiangnuanyang",
-      "vod_time": "2026-12-18 15:20:53",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140957,
-      "vod_name": "我靠种地火遍全村",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "wokaozhongdihuobianquancun",
-      "vod_time": "2026-12-18 15:20:45",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140956,
-      "vod_name": "掌中鸾",
-      "type_id": 66,
-      "type_name": "古装仙侠",
-      "vod_en": "zhangzhongluan",
-      "vod_time": "2026-12-18 15:20:37",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140955,
-      "vod_name": "极品王牌保镖",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "jipinwangpaibaobiao",
-      "vod_time": "2026-12-18 15:20:30",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140954,
-      "vod_name": "疯狂办公室",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "fengkuangbangongshi",
-      "vod_time": "2026-12-18 15:20:22",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140953,
-      "vod_name": "违建拆除，人心向暖",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "weijianchaichurenxinxiangnuan",
-      "vod_time": "2026-12-18 15:20:07",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140952,
-      "vod_name": "逃婚遇到陆先生，他心动了",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "taohunyudaoluxianshengtaxindongliao",
-      "vod_time": "2026-12-18 15:20:00",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140951,
-      "vod_name": "阎罗帝君",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "yanluodijun",
-      "vod_time": "2026-12-18 15:19:51",
-      "vod_remarks": "更新全集",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 31552,
-      "vod_name": "11点热吵店",
-      "type_id": 27,
-      "type_name": "港台综艺",
-      "vod_en": "11dianrechaodian",
-      "vod_time": "2026-12-18 15:19:25",
-      "vod_remarks": "更新202512225",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 138313,
-      "vod_name": "后会友期",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "houhuiyouqi",
-      "vod_time": "2026-12-18 15:17:46",
-      "vod_remarks": "更新20261218加更版",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 140950,
-      "vod_name": "12月18日 26-27赛季NBA常规赛 开拓者VS步行者",
-      "type_id": 49,
-      "type_name": "篮球",
-      "vod_en": "12yue18ri2627saijiNBAchangguisaikaituozheVSbuxingzhe",
-      "vod_time": "2026-12-18 15:16:58",
-      "vod_remarks": "更新国语",
-      "vod_play_from": "sdm3u8"
-    },
-    {
-      "vod_id": 137328,
-      "vod_name": "Doubt?15年后的复仇",
+      "vod_id": 138055,
+      "vod_name": "LOST10",
       "type_id": 16,
       "type_name": "日剧",
-      "vod_en": "Doubt15nianhoudefuchou",
-      "vod_time": "2026-12-18 15:16:57",
-      "vod_remarks": "更新第12集",
+      "vod_en": "LOST10",
+      "vod_time": "2026-12-19 16:01:58",
+      "vod_remarks": "更新第10集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 138105,
+      "vod_name": "造雨人第二季",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "zaoyurendierji",
+      "vod_time": "2026-12-19 16:01:57",
+      "vod_remarks": "更新第10集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 31629,
+      "vod_name": "我独自生活",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "woduzishenghuo",
+      "vod_time": "2026-12-19 16:01:55",
+      "vod_remarks": "更新202230414",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 137718,
+      "vod_name": "治安官之乡第二季",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "zhianguanzhixiangdierji",
+      "vod_time": "2026-12-19 16:01:54",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140982,
+      "vod_name": "世外劫余",
+      "type_id": 23,
+      "type_name": "海外剧",
+      "vod_en": "shiwaijieyu",
+      "vod_time": "2026-12-19 16:01:52",
+      "vod_remarks": "更新第03集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 136014,
+      "vod_name": "任何事都为你做 - 秘书镇2",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "renheshiduweinizuomishuzhen2",
+      "vod_time": "2026-12-19 16:01:41",
+      "vod_remarks": "更新第15集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140981,
+      "vod_name": "人生海海2025",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "renshenghaihai2025",
+      "vod_time": "2026-12-19 13:48:38",
+      "vod_remarks": "更新HD",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140980,
+      "vod_name": "法医罪影",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fayizuiying",
+      "vod_time": "2026-12-19 13:48:37",
+      "vod_remarks": "更新第08集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140614,
+      "vod_name": "北派笔记第二季",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "beipaibijidierji",
+      "vod_time": "2026-12-19 13:48:22",
+      "vod_remarks": "更新第24集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140979,
+      "vod_name": "她们的罪名",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "tamendezuiming",
+      "vod_time": "2026-12-19 13:48:21",
+      "vod_remarks": "更新第06集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140736,
+      "vod_name": "我的大小姐",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "wodedaxiaojie",
+      "vod_time": "2026-12-19 13:48:11",
+      "vod_remarks": "更新第24集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140938,
+      "vod_name": "报告山长，有怪物！",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "baogaoshanchangyouguaiwu",
+      "vod_time": "2026-12-19 13:48:09",
+      "vod_remarks": "更新第10集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140588,
+      "vod_name": "胜意昭华",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "shengyizhaohua",
+      "vod_time": "2026-12-19 13:48:07",
+      "vod_remarks": "更新第19集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140258,
+      "vod_name": "我拿什么奉献给你",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "wonashimefengxiangeini",
+      "vod_time": "2026-12-19 13:47:54",
+      "vod_remarks": "更新第40集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140646,
+      "vod_name": "风景这边独好",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "fengjingzhebianduhao",
+      "vod_time": "2026-12-19 13:47:52",
+      "vod_remarks": "更新第80集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140613,
+      "vod_name": "火场追凶",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "huochangzhuixiong",
+      "vod_time": "2026-12-19 13:47:35",
+      "vod_remarks": "更新第13集",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 138249,
+      "vod_name": "偏爱之恋2",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "pianaizhilian2",
+      "vod_time": "2026-12-19 13:47:32",
+      "vod_remarks": "更新20261219加载中",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 139550,
+      "vod_name": "名侦探学院 第十季",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "mingzhentanxueyuandishiji",
+      "vod_time": "2026-12-19 13:47:31",
+      "vod_remarks": "更新20261219",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 139659,
+      "vod_name": "声生不息·天涯共此时",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "shengshengbuxitianyagongcishi",
+      "vod_time": "2026-12-19 13:47:30",
+      "vod_remarks": "更新20261219加更版",
+      "vod_play_from": "sdm3u8"
+    },
+    {
+      "vod_id": 140031,
+      "vod_name": "好好生活2026",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "haohaoshenghuo2026",
+      "vod_time": "2026-12-19 13:47:29",
+      "vod_remarks": "更新20261219",
       "vod_play_from": "sdm3u8"
     }
   ],
