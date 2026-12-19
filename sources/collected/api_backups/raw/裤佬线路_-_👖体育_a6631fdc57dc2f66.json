@@ -5,52 +5,64 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_法国杯",
-      "type_name": "法国杯"
-    },
-    {
-      "type_id": "league_欧篮联",
-      "type_name": "欧篮联"
-    },
-    {
-      "type_id": "league_英篮超",
-      "type_name": "英篮超"
-    },
-    {
-      "type_id": "league_德甲",
-      "type_name": "德甲"
-    },
-    {
-      "type_id": "league_意乙",
-      "type_name": "意乙"
-    },
-    {
-      "type_id": "league_意甲",
-      "type_name": "意甲"
+      "type_id": "league_NCAA",
+      "type_name": "NCAA"
     },
     {
       "type_id": "league_比甲",
       "type_name": "比甲"
     },
     {
-      "type_id": "league_英冠",
-      "type_name": "英冠"
+      "type_id": "league_德乙",
+      "type_name": "德乙"
     },
     {
-      "type_id": "league_葡甲",
-      "type_name": "葡甲"
+      "type_id": "league_德篮甲",
+      "type_name": "德篮甲"
     },
     {
-      "type_id": "league_摩洛超",
-      "type_name": "摩洛超"
+      "type_id": "league_意甲",
+      "type_name": "意甲"
     },
     {
-      "type_id": "league_苏冠",
-      "type_name": "苏冠"
+      "type_id": "league_法国杯",
+      "type_name": "法国杯"
     },
     {
-      "type_id": "league_英甲",
-      "type_name": "英甲"
+      "type_id": "league_瑞士超",
+      "type_name": "瑞士超"
+    },
+    {
+      "type_id": "league_荷乙",
+      "type_name": "荷乙"
+    },
+    {
+      "type_id": "league_荷甲",
+      "type_name": "荷甲"
+    },
+    {
+      "type_id": "league_西乙",
+      "type_name": "西乙"
+    },
+    {
+      "type_id": "league_西甲",
+      "type_name": "西甲"
+    },
+    {
+      "type_id": "league_比乙",
+      "type_name": "比乙"
+    },
+    {
+      "type_id": "league_法篮甲",
+      "type_name": "法篮甲"
+    },
+    {
+      "type_id": "league_葡超",
+      "type_name": "葡超"
+    },
+    {
+      "type_id": "league_西篮甲",
+      "type_name": "西篮甲"
     },
     {
       "type_id": "replay_all",
@@ -65,63 +77,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L23",
-      "vod_name": "德甲 拜仁 vs 云达不莱梅 - 直播23",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d7d1832604de46559909b010b33e60ab.png",
+      "vod_id": "L4",
+      "vod_name": "NCAA 东密歇根 vs 路易斯维尔大学 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/15240897b3d7f668e0ea093d8c97e014.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L242",
-      "vod_name": "德甲 拜仁 vs 云达不莱梅 - 原声38",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d7d1832604de46559909b010b33e60ab.png",
+      "vod_id": "L212",
+      "vod_name": "NCAA 东密歇根 vs 路易斯维尔大学 - 原声8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/15240897b3d7f668e0ea093d8c97e014.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L839",
-      "vod_name": "德甲 拜仁 vs 云达不莱梅 - 高清23",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/d7d1832604de46559909b010b33e60ab.png",
+      "vod_id": "L19",
+      "vod_name": "NCAA 乔治亚南方学院 vs 阿肯色州立 - 直播19",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/f86b674dd864616859c1d52029176c93.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L25",
-      "vod_name": "意乙 维罗纳 vs 克雷莫纳 - 直播25",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b8e39abb18bb1c69396c59ff73ecf124.png",
+      "vod_id": "L17",
+      "vod_name": "NCAA 塔尔顿州立大学 vs 佛罗里达湾岸大学 - 直播17",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8de1834402d4fdb3b5b706ed4fd95400.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L244",
-      "vod_name": "意乙 维罗纳 vs 克雷莫纳 - 原声40",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b8e39abb18bb1c69396c59ff73ecf124.png",
+      "vod_id": "L16",
+      "vod_name": "NCAA 布法罗大学 vs 俄亥俄大学 - 直播16",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/186540a2e3737bbd32b45379894aae94.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L841",
-      "vod_name": "意乙 维罗纳 vs 克雷莫纳 - 高清25",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b8e39abb18bb1c69396c59ff73ecf124.png",
+      "vod_id": "L20",
+      "vod_name": "NCAA 摩根州立大学 vs 朗沃德大学 - 直播20",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/0afbcb26a517c5c635df80bfc2281336.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L26",
-      "vod_name": "意甲 莱切 vs 国米 - 直播26",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+      "vod_id": "L18",
+      "vod_name": "NCAA 莱斯大学 vs 丹佛大学 - 直播18",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ac9ac334d5702ff218024418ba6bd1a7.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L205",
-      "vod_name": "意甲 莱切 vs 国米 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+      "vod_id": "L10",
+      "vod_name": "NCAA 莱特州立大学 vs 天普大学 - 直播10",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/df1f776b6cc5e467341b5fb64113cd47.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L842",
-      "vod_name": "意甲 莱切 vs 国米 - 高清26",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/28a386e37fde4527a230d963d6e0d8be.png",
+      "vod_id": "L2",
+      "vod_name": "NCAA 长老会学院 vs 海军官校 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/7a7ca69ec76190d016be4611b4f18297.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L28",
-      "vod_name": "摩洛超 拉巴特联盟 vs DHJ哈斯沙尼亚 - 直播28",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1f0293c89e32800cf5132bd8ed169fec.png",
+      "vod_id": "L6",
+      "vod_name": "德乙 波鸿 vs 马格德堡 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/51e1cbc15a7ae90e176b1c1dfb096928.png",
       "vod_remarks": "直播中"
     }
   ]

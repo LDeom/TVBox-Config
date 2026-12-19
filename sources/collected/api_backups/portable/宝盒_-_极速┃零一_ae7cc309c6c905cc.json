@@ -4,47 +4,47 @@
   "page": 1,
   "pagecount": 28,
   "limit": "20",
-  "total": 548,
+  "total": 550,
   "list": [
     {
-      "vod_id": 551,
-      "vod_name": "先出发再说",
+      "vod_id": 540,
+      "vod_name": "现在就出发 第四季",
       "type_id": 22,
       "type_name": "综艺",
-      "vod_en": "xianchufazaishuo",
-      "vod_time": "2026-12-19 04:00:03",
-      "vod_remarks": "更新至2026-11-29期期",
-      "vod_play_from": "mgtv"
+      "vod_en": "xianzaijiuchufadisiji",
+      "vod_time": "2026-12-20 00:00:03",
+      "vod_remarks": "更新至2026-11-23期",
+      "vod_play_from": "qq"
     },
     {
-      "vod_id": 511,
-      "vod_name": "音乐缘计划第三季",
+      "vod_id": 521,
+      "vod_name": "笑有新生 2026",
       "type_id": 22,
       "type_name": "综艺",
-      "vod_en": "yinleyuanjihuadisanji",
-      "vod_time": "2026-12-19 00:00:04",
-      "vod_remarks": "",
+      "vod_en": "xiaoyouxinsheng2026",
+      "vod_time": "2026-12-20 00:00:03",
+      "vod_remarks": "更新至20261107期",
+      "vod_play_from": "youku"
+    },
+    {
+      "vod_id": 538,
+      "vod_name": "奔跑吧·大湾区篇",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "benpaobadawanqupian",
+      "vod_time": "2026-12-19 22:00:05",
+      "vod_remarks": "更新至20261121期",
+      "vod_play_from": "youku,qq"
+    },
+    {
+      "vod_id": 578,
+      "vod_name": "心诉",
+      "type_id": 21,
+      "type_name": "剧集",
+      "vod_en": "xinsu",
+      "vod_time": "2026-12-19 22:00:05",
+      "vod_remarks": "更新至4集/共30集",
       "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 536,
-      "vod_name": "声生不息天涯共此时",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "shengshengbuxitianyagongcishi",
-      "vod_time": "2026-12-18 20:00:04",
-      "vod_remarks": "更新至2026-11-20期期",
-      "vod_play_from": "mgtv"
-    },
-    {
-      "vod_id": 490,
-      "vod_name": "后会友期",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "houhuiyouqi",
-      "vod_time": "2026-12-18 20:00:04",
-      "vod_remarks": "更新至2026-10-22期期",
-      "vod_play_from": "mgtv"
     },
     {
       "vod_id": 251,
@@ -52,29 +52,59 @@
       "type_id": 22,
       "type_name": "综艺",
       "vod_en": "nihaoxingqiliu2026",
-      "vod_time": "2026-12-18 20:00:04",
+      "vod_time": "2026-12-19 22:00:05",
       "vod_remarks": "更新至2026-05-17期期",
       "vod_play_from": "mgtv"
     },
     {
-      "vod_id": 415,
-      "vod_name": "花儿与少年2026",
+      "vod_id": 220,
+      "vod_name": "名侦探柯南",
+      "type_id": 23,
+      "type_name": "动漫",
+      "vod_en": "mingzhentankenan",
+      "vod_time": "2026-12-19 22:00:05",
+      "vod_remarks": "更新至1260集",
+      "vod_play_from": "qiyi,youku,qq"
+    },
+    {
+      "vod_id": 572,
+      "vod_name": "广州风云",
+      "type_id": 21,
+      "type_name": "剧集",
+      "vod_en": "guangzhoufengyun",
+      "vod_time": "2026-12-19 22:00:04",
+      "vod_remarks": "更新至6集/共36集",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 464,
+      "vod_name": "背后2",
       "type_id": 22,
       "type_name": "综艺",
-      "vod_en": "huaeryushaonian2026",
-      "vod_time": "2026-12-18 20:00:04",
-      "vod_remarks": "更新至2026-09-04期期",
+      "vod_en": "beihou2",
+      "vod_time": "2026-12-19 20:00:03",
+      "vod_remarks": "更新至2026-10-03期期",
       "vod_play_from": "mgtv"
     },
     {
-      "vod_id": 4,
-      "vod_name": "斗罗大陆Ⅱ绝世唐门",
+      "vod_id": 552,
+      "vod_name": "古乐风华录",
+      "type_id": 21,
+      "type_name": "剧集",
+      "vod_en": "gulefenghualu",
+      "vod_time": "2026-12-19 17:14:35",
+      "vod_remarks": "更新至4集",
+      "vod_play_from": "qq,mgtv"
+    },
+    {
+      "vod_id": 229,
+      "vod_name": "大主宰年番",
       "type_id": 23,
       "type_name": "动漫",
-      "vod_en": "douluodalujueshitangmen",
-      "vod_time": "2026-12-18 20:00:04",
-      "vod_remarks": "更新至153集",
-      "vod_play_from": "qq"
+      "vod_en": "dazhuzainianfan",
+      "vod_time": "2026-12-19 17:14:28",
+      "vod_remarks": "更新至73集/共104集",
+      "vod_play_from": "qiyi"
     },
     {
       "vod_id": 570,
@@ -82,39 +112,9 @@
       "type_id": 21,
       "type_name": "剧集",
       "vod_en": "qingzaihaohaohuoyici",
-      "vod_time": "2026-12-18 20:00:03",
+      "vod_time": "2026-12-19 17:14:28",
       "vod_remarks": "更新至9集/共30集",
       "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 575,
-      "vod_name": "雪中悍刀行",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "xuezhonghandaoxing",
-      "vod_time": "2026-12-18 18:52:59",
-      "vod_remarks": "更新至4集/共30集",
-      "vod_play_from": "qq"
-    },
-    {
-      "vod_id": 574,
-      "vod_name": "我们仅有一次的人生",
-      "type_id": 20,
-      "type_name": "电影",
-      "vod_en": "womenjinyouyiciderensheng",
-      "vod_time": "2026-12-18 18:50:17",
-      "vod_remarks": "2026年11月07日上映",
-      "vod_play_from": "qq,qiyi,youku"
-    },
-    {
-      "vod_id": 573,
-      "vod_name": "心迷宫之三重罪",
-      "type_id": 20,
-      "type_name": "电影",
-      "vod_en": "xinmigongzhisanzhongzui",
-      "vod_time": "2026-12-18 18:47:34",
-      "vod_remarks": "2026年11月07日上映",
-      "vod_play_from": "qq,youku,qiyi"
     },
     {
       "vod_id": 555,
@@ -122,19 +122,69 @@
       "type_id": 22,
       "type_name": "综艺",
       "vod_en": "xirenqimiaoyedisanji",
-      "vod_time": "2026-12-18 16:00:04",
+      "vod_time": "2026-12-19 14:08:12",
       "vod_remarks": "更新至2026-12-11期",
       "vod_play_from": "qq"
     },
     {
-      "vod_id": 496,
-      "vod_name": "超正的我们",
+      "vod_id": 550,
+      "vod_name": "好好生活",
       "type_id": 22,
       "type_name": "综艺",
-      "vod_en": "chaozhengdewomen",
-      "vod_time": "2026-12-18 16:00:04",
-      "vod_remarks": "更新至20261029期",
-      "vod_play_from": "youku"
+      "vod_en": "haohaoshenghuo",
+      "vod_time": "2026-12-19 14:08:12",
+      "vod_remarks": "更新至2026-11-29期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 536,
+      "vod_name": "声生不息天涯共此时",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "shengshengbuxitianyagongcishi",
+      "vod_time": "2026-12-19 14:08:12",
+      "vod_remarks": "更新至2026-11-20期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 486,
+      "vod_name": "打歌2026·X舞台",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "dage2026Xwutai",
+      "vod_time": "2026-12-19 14:08:12",
+      "vod_remarks": "更新至20261016期",
+      "vod_play_from": "youku,qiyi"
+    },
+    {
+      "vod_id": 577,
+      "vod_name": "旷野地图加载中",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "kuangyeditujiazaizhong",
+      "vod_time": "2026-12-19 14:08:12",
+      "vod_remarks": "更新至2026-12-19期期",
+      "vod_play_from": "mgtv"
+    },
+    {
+      "vod_id": 564,
+      "vod_name": "宇宙闪烁请注意第二季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "yuzhoushanshuoqingzhuyidierji",
+      "vod_time": "2026-12-19 14:00:04",
+      "vod_remarks": "",
+      "vod_play_from": "qiyi"
+    },
+    {
+      "vod_id": 511,
+      "vod_name": "音乐缘计划第三季",
+      "type_id": 22,
+      "type_name": "综艺",
+      "vod_en": "yinleyuanjihuadisanji",
+      "vod_time": "2026-12-19 14:00:04",
+      "vod_remarks": "",
+      "vod_play_from": "qiyi"
     },
     {
       "vod_id": 489,
@@ -142,7 +192,7 @@
       "type_id": 22,
       "type_name": "综艺",
       "vod_en": "pianaizhiliandierji",
-      "vod_time": "2026-12-18 16:00:04",
+      "vod_time": "2026-12-19 14:00:03",
       "vod_remarks": "更新至20261021期",
       "vod_play_from": "youku"
     },
@@ -152,59 +202,9 @@
       "type_id": 21,
       "type_name": "剧集",
       "vod_en": "huochangzhuixiong",
-      "vod_time": "2026-12-18 16:00:04",
+      "vod_time": "2026-12-19 14:00:03",
       "vod_remarks": "更新至5集",
       "vod_play_from": "youku"
-    },
-    {
-      "vod_id": 571,
-      "vod_name": "隐瞒之事",
-      "type_id": 21,
-      "type_name": "剧集",
-      "vod_en": "yinmanzhishi",
-      "vod_time": "2026-12-18 16:00:03",
-      "vod_remarks": "更新至3集",
-      "vod_play_from": "youku"
-    },
-    {
-      "vod_id": 564,
-      "vod_name": "宇宙闪烁请注意第二季",
-      "type_id": 22,
-      "type_name": "综艺",
-      "vod_en": "yuzhoushanshuoqingzhuyidierji",
-      "vod_time": "2026-12-18 14:00:05",
-      "vod_remarks": "",
-      "vod_play_from": "qiyi"
-    },
-    {
-      "vod_id": 244,
-      "vod_name": "沧元图",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "cangyuantu",
-      "vod_time": "2026-12-18 14:00:04",
-      "vod_remarks": "更新至77集",
-      "vod_play_from": "youku"
-    },
-    {
-      "vod_id": 239,
-      "vod_name": "无上神帝",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "wushangshendi",
-      "vod_time": "2026-12-18 14:00:04",
-      "vod_remarks": "更新至605集",
-      "vod_play_from": "qq"
-    },
-    {
-      "vod_id": 228,
-      "vod_name": "逆天至尊",
-      "type_id": 23,
-      "type_name": "动漫",
-      "vod_en": "nitianzhizun",
-      "vod_time": "2026-12-18 14:00:03",
-      "vod_remarks": "更新至514集",
-      "vod_play_from": "qq"
     }
   ],
   "class": [
