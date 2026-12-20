@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T08:13:21.225223+00:00",
+  "generated_at": "2026-12-20T08:30:11.402425+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 46,
-  "failed_config_count": 30,
-  "tested_vod_api_count": 100,
-  "valid_vod_api_count": 73,
+  "valid_config_count": 48,
+  "failed_config_count": 28,
+  "tested_vod_api_count": 99,
+  "valid_vod_api_count": 74,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -126,7 +126,7 @@
       "group": "小虎斑",
       "url": "http://hb.小虎斑.site:25252/仅供测试",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='103.205.254.65', port=25252): Max retries exceeded with url: /%C3%A4%C2%BB%C2%85%C3%A4%C2%BE%C2%9B%C3%A6%C2%B5%C2%8B%C3%A8%C2%AF%C2%95 (Caused by ConnectTimeoutError(<HTTPConnection(host='1"
+      "detail": "HTTP 404"
     },
     {
       "group": "王二小",
@@ -143,8 +143,8 @@
     {
       "group": "王二小",
       "url": "http://tvbox.王二小放牛娃.top",
-      "status": "配置读取失败",
-      "detail": "单 URL 总请求预算耗尽（12.0s）"
+      "status": "配置有效",
+      "site_count": 0
     },
     {
       "group": "集多",
@@ -263,14 +263,14 @@
     {
       "group": "挺好",
       "url": "https://ztha.top/TVBox/thdjk.json",
-      "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='ztha.top', port=443): Read timed out. (read timeout=4.0)"
+      "status": "配置有效",
+      "site_count": 0
     },
     {
       "group": "小马",
       "url": "https://szyyds.cn/tv/x.json",
-      "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='szyyds.cn', port=443): Read timed out. (read timeout=4.0)"
+      "status": "配置有效",
+      "site_count": 16
     },
     {
       "group": "驸马",
@@ -306,7 +306,7 @@
       "group": "分享者",
       "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "status": "配置读取失败",
-      "detail": "Invalid control character at: line 352 column 219 (char 10535)"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='hucongrong.web3v.work', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "传说",
@@ -371,8 +371,8 @@
     {
       "group": "哈吉米",
       "url": "https://17264.kstore.space/哈基米.png",
-      "status": "配置有效",
-      "site_count": 19
+      "status": "配置读取失败",
+      "detail": "'utf-8' codec can't decode byte 0xb5 in position 2: invalid start byte"
     },
     {
       "group": "真六",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7fb087136ff0>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f05ac0f1c70>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -601,10 +601,8 @@
       "api": "https://www.qlys.cc/api.php/provide/vod/",
       "type": "1",
       "group": "宝盒",
-      "status": "格式异常",
-      "http": 200,
-      "detail": "<html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>nginx</center> </body> </html>",
-      "valid": false
+      "status": "HTTP失败",
+      "http": 404
     },
     {
       "name": "优质┃采集",
@@ -745,6 +743,156 @@
       "valid": true
     },
     {
+      "name": "影视 | 电影天堂",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "影视 | 天涯",
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "影视 | 量子[直连]",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "valid": true
+    },
+    {
+      "name": "影视 | 非凡[直连]",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "影视 | 索尼[直连]",
+      "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+      "type": "0",
+      "group": "小马",
+      "status": "有效影视 XML",
+      "http": 200,
+      "detail": "项目节点=20; 字段=id,name",
+      "valid": true
+    },
+    {
+      "name": "影视 | 极速[直连]",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "影视 | 建安",
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "影视 | 率率[直连]",
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "百度",
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "影视 | 暴風[直连]",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "valid": true
+    },
+    {
+      "name": "️天堂┃采集",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "量子资源(切)",
+      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "valid": true
+    },
+    {
+      "name": "红牛资源(切)",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "闪电资源(切)",
+      "api": "http://sdzyapi.com/api.php/provide/vod/",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
+    },
+    {
+      "name": "新浪资源(切)",
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "type": "1",
+      "group": "小马",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_play_url",
+      "valid": true
+    },
+    {
       "name": "非凡┃影视",
       "api": "http://cj.ffzyapi.com/api.php/provide/vod",
       "type": "1",
@@ -765,32 +913,12 @@
       "valid": true
     },
     {
-      "name": "❤量子资源2",
-      "api": "http://cj.lziapi.com/api.php/provide/vod/",
-      "type": "1",
-      "group": "心魔",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
-      "valid": true
-    },
-    {
       "name": "❤天空资源",
       "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list",
       "type": "1",
       "group": "心魔",
       "status": "HTTP失败",
       "http": 403
-    },
-    {
-      "name": "❤红牛资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "type": "1",
-      "group": "心魔",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
     },
     {
       "name": "❤无尽资源",
@@ -817,8 +945,9 @@
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='www.feisuzyapi.com', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify ",
+      "status": "格式异常",
+      "http": 200,
+      "detail": "<!-- 466481702872 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -856,8 +985,9 @@
       "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
       "type": "1",
       "group": "心魔",
-      "status": "请求失败",
-      "detail": "单 URL 总请求预算耗尽（12.0s）",
+      "status": "格式异常",
+      "http": 200,
+      "detail": "<!-- 313964797940 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -906,16 +1036,6 @@
       "group": "心魔",
       "status": "HTTP失败",
       "http": 401
-    },
-    {
-      "name": "❤暴风资源",
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "type": "1",
-      "group": "心魔",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
-      "valid": true
     },
     {
       "name": "❤猫咪",
@@ -1074,10 +1194,9 @@
       "api": "https://www.lovedan.net/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
+      "status": "请求失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='www.lovedan.net', port=443): Read timed out. (read timeout=7.0)",
+      "valid": false
     },
     {
       "name": "四圈 | 采集",
@@ -1122,9 +1241,10 @@
       "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='api.zuidapi.com', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "如意 | 采集",
@@ -1213,7 +1333,7 @@
       "group": "夏夏影视",
       "status": "JSON 无影视数据",
       "http": 200,
-      "detail": "列表项目数≥0; 字段=无",
+      "detail": "列表项目数≥0; 字段=name",
       "valid": false
     },
     {
@@ -1227,16 +1347,6 @@
       "valid": false
     },
     {
-      "name": "🍀｜天堂｜采集",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-      "type": "1",
-      "group": "东篱",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
       "name": "🍀｜360｜采集",
       "api": "https://360zy.com/api.php/seaxml/vod/",
       "type": "1",
@@ -1247,141 +1357,13 @@
       "valid": true
     },
     {
-      "name": "🍀｜量子｜采集",
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "name": "☀三六🔹秒播",
+      "api": "https://360zy.com/api.php/provide/vod?",
       "type": "1",
-      "group": "东篱",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
-      "valid": true
-    },
-    {
-      "name": "烂大街",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/",
-      "type": "1",
-      "group": "哈吉米",
+      "group": "星微Vip",
       "status": "有效影视 JSON",
       "http": 200,
       "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "三六零",
-      "api": "https://360zy.com/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "🧞暴风┃短剧",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
-      "valid": true
-    },
-    {
-      "name": "🌼量子┃影视🌼",
-      "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
-      "valid": true
-    },
-    {
-      "name": "🌼非凡┃资源🌼",
-      "api": "http://ffzy1.tv/api.php/provide/vod/",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "🌼虎牙┃采集🌼",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "🌼卧龙┃影视🌼",
-      "api": "https://wolongzyw.com/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "请求失败",
-      "detail": "域名解析或 URL 校验失败：[Errno -3] Temporary failure in name resolution",
-      "valid": false
-    },
-    {
-      "name": "🌼如意┃影视🌼",
-      "api": "http://cj.rycjapi.com/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "🌼豆瓣┃影视🌼",
-      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "请求失败",
-      "detail": "域名解析或 URL 校验失败：[Errno -5] No address associated with hostname",
-      "valid": false
-    },
-    {
-      "name": "🌼茅台┃影视🌼",
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "🌼魔都┃影视🌼",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "🌼电影┃天堂🌼",
-      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
-    },
-    {
-      "name": "🌼金鹰┃资源🌼",
-      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
-      "type": "1",
-      "group": "哈吉米",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_play_url",
       "valid": true
     },
     {
@@ -1402,6 +1384,16 @@
       "status": "请求失败",
       "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='haiwaikan.com', port=443): Max retries exceeded with url: /api.php/provide/vod?ac=list (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed",
       "valid": false
+    },
+    {
+      "name": "暴風",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "type": "1",
+      "group": "FongMI线路",
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "valid": true
     },
     {
       "name": "索尼 ",

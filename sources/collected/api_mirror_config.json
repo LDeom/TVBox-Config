@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-19T08:13:21.377426+00:00",
+  "generated_at": "2026-12-20T08:30:11.541556+00:00",
   "sites": [
     {
       "key": "百度",
@@ -421,15 +421,6 @@
       "name": "clun - 速播 采集 [99bb76a7]",
       "type": 0,
       "api": "https://subocaiji.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "clun - 艾旦 采集 [5a4d3c4b]",
-      "name": "clun - 艾旦 采集 [5a4d3c4b]",
-      "type": 0,
-      "api": "https://www.lovedan.net/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -939,15 +930,6 @@
       "filterable": 1
     },
     {
-      "key": "clu  - 艾旦   采集",
-      "name": "clu  - 艾旦   采集",
-      "type": 0,
-      "api": "https://www.lovedan.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "clu  - 速播   采集",
       "name": "clu  - 速播   采集",
       "type": 0,
@@ -969,7 +951,7 @@
       "key": "clu  - 非凡   采集",
       "name": "clu  - 非凡   采集",
       "type": 0,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1488,6 +1470,15 @@
       "filterable": 1
     },
     {
+      "key": "clu  - 最大   采集",
+      "name": "clu  - 最大   采集",
+      "type": 0,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "clu  - 极速   采集",
       "name": "clu  - 极速   采集",
       "type": 0,
@@ -1517,8 +1508,8 @@
   ],
   "fallbacks": {
     "量子": [
-      "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "https://cj.lziapi.com/api.php/provide/vod/"
+      "https://cj.lziapi.com/api.php/provide/vod/",
+      "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
     ],
     "非凡": [
       "http://cj.ffzyapi.com/api.php/provide/vod",
@@ -1532,7 +1523,7 @@
     ],
     "afasu.com": [],
     "clu  - 非凡   采集": [
-      "https://cj.ffzyapi.com/api.php/provide/vod/"
+      "https://api.ffzyapi.com/api.php/provide/vod/"
     ],
     "宝盒 - 暴风┃资源": [
       "https://bfzyapi.com/api.php/provide/vod/"

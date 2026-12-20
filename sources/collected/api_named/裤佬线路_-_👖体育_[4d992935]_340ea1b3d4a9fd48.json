@@ -5,40 +5,24 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_日篮B2",
-      "type_name": "日篮B2"
-    },
-    {
-      "type_id": "league_日篮B1",
-      "type_name": "日篮B1"
-    },
-    {
-      "type_id": "league_日职联",
-      "type_name": "日职联"
-    },
-    {
-      "type_id": "league_澳NBL",
-      "type_name": "澳NBL"
-    },
-    {
-      "type_id": "league_韩女甲",
-      "type_name": "韩女甲"
-    },
-    {
       "type_id": "league_韩篮甲",
       "type_name": "韩篮甲"
     },
     {
-      "type_id": "league_川超",
-      "type_name": "川超"
-    },
-    {
-      "type_id": "league_澳女篮",
-      "type_name": "澳女篮"
-    },
-    {
       "type_id": "league_香港超",
       "type_name": "香港超"
+    },
+    {
+      "type_id": "league_日篮B2",
+      "type_name": "日篮B2"
+    },
+    {
+      "type_id": "league_澳超",
+      "type_name": "澳超"
+    },
+    {
+      "type_id": "league_韩女甲",
+      "type_name": "韩女甲"
     },
     {
       "type_id": "replay_all",
@@ -53,63 +37,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L17",
-      "vod_name": "川超 甘孜队 vs 资阳队 - 直播17",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/853cf63bfcc20d600b30101a412a36df.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L18",
-      "vod_name": "川超 阿坝州队 vs 凉山队 - 直播18",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/19aabd2fe2c166001b0be17eabd958cf.png",
-      "vod_remarks": "直播中"
-    },
-    {
       "vod_id": "L37",
-      "vod_name": "日篮B1 三远新凤凰 vs 名古屋钻石海豚 - 直播37",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/324cc01635a186046d31bddd15807528.png",
+      "vod_name": "日篮B2 名古屋战鹰 vs 青森热力 - 直播37",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5fd4c2782c645694211128efa12ce7cf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L239",
-      "vod_name": "日篮B1 三远新凤凰 vs 名古屋钻石海豚 - 原声35",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/324cc01635a186046d31bddd15807528.png",
+      "vod_id": "L208",
+      "vod_name": "日篮B2 名古屋战鹰 vs 青森热力 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5fd4c2782c645694211128efa12ce7cf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L23",
-      "vod_name": "日篮B1 东京电击 vs 仙台89人 - 直播23",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png",
+      "vod_id": "L206",
+      "vod_name": "日篮B2 奈良雄心 vs 德岛甘巴罗斯 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/a41b7bd9bf7e51d0b0c1155e8c7f9a8a.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L217",
-      "vod_name": "日篮B1 东京电击 vs 仙台89人 - 原声13",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png",
+      "vod_id": "L859",
+      "vod_name": "日篮B2 奈良雄心 vs 德岛甘巴罗斯 - 高清43",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/a41b7bd9bf7e51d0b0c1155e8c7f9a8a.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L39",
-      "vod_name": "日篮B1 群马雷鹤 vs 东京太阳摇滚 - 直播39",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/cee19ecfd84956bf744d0807e1817889.png",
+      "vod_id": "L2",
+      "vod_name": "澳超 阿德莱德联 vs 纽卡斯尔喷气机 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L248",
-      "vod_name": "日篮B1 群马雷鹤 vs 东京太阳摇滚 - 原声44",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/cee19ecfd84956bf744d0807e1817889.png",
+      "vod_id": "L205",
+      "vod_name": "澳超 阿德莱德联 vs 纽卡斯尔喷气机 - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L41",
-      "vod_name": "日篮B1 茨城机器人 vs 秋田北部喜悦 - 直播41",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ab5885f55b8ee6bfae8b65c8fe725694.png",
+      "vod_id": "L818",
+      "vod_name": "澳超 阿德莱德联 vs 纽卡斯尔喷气机 - 高清2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L246",
-      "vod_name": "日篮B1 茨城机器人 vs 秋田北部喜悦 - 原声42",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ab5885f55b8ee6bfae8b65c8fe725694.png",
+      "vod_id": "L40",
+      "vod_name": "韩女甲 友利银行女篮 vs 龙仁三星女篮 - 直播40",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L219",
+      "vod_name": "韩女甲 友利银行女篮 vs 龙仁三星女篮 - 原声15",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L856",
+      "vod_name": "韩女甲 友利银行女篮 vs 龙仁三星女篮 - 高清40",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png",
       "vod_remarks": "直播中"
     }
   ]
