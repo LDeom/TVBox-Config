@@ -5,32 +5,16 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_NBA",
-      "type_name": "NBA"
+      "type_id": "league_巴西甲",
+      "type_name": "巴西甲"
     },
     {
-      "type_id": "league_意甲",
-      "type_name": "意甲"
+      "type_id": "league_NCAA",
+      "type_name": "NCAA"
     },
     {
-      "type_id": "league_荷甲",
-      "type_name": "荷甲"
-    },
-    {
-      "type_id": "league_葡超",
-      "type_name": "葡超"
-    },
-    {
-      "type_id": "league_西乙",
-      "type_name": "西乙"
-    },
-    {
-      "type_id": "league_西甲",
-      "type_name": "西甲"
-    },
-    {
-      "type_id": "league_法国杯",
-      "type_name": "法国杯"
+      "type_id": "league_牙买超",
+      "type_name": "牙买超"
     },
     {
       "type_id": "replay_all",
@@ -45,63 +29,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L10",
-      "vod_name": "NBA 奇才 vs 篮网 - 直播10",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png",
+      "vod_id": "L17",
+      "vod_name": "NCAA 东西大学 vs 西伊利诺大学 - 直播17",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/882c8c969e0c43a19a530188ce994d81.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L18",
+      "vod_name": "NCAA 威斯康星密尔沃基大学 vs 范德比尔特大学 - 直播18",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/731ff5768ddd3bab57fa4026a4581438.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L210",
+      "vod_name": "NCAA 威斯康星密尔沃基大学 vs 范德比尔特大学 - 原声6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/731ff5768ddd3bab57fa4026a4581438.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L834",
+      "vod_name": "NCAA 威斯康星密尔沃基大学 vs 范德比尔特大学 - 高清18",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/731ff5768ddd3bab57fa4026a4581438.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L2",
+      "vod_name": "巴西甲 保利斯塔诺 vs 米纳斯 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/984e8b2a7f23e585e1cc8d2fc0df89f1.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L4",
+      "vod_name": "巴西甲 博塔弗戈 vs 皮涅鲁斯 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6393b141f2d94e7daaa0a848bceb2e36.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L211",
-      "vod_name": "NBA 奇才 vs 篮网 - 原声7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png",
+      "vod_name": "巴西甲 博塔弗戈 vs 皮涅鲁斯 - 原声7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6393b141f2d94e7daaa0a848bceb2e36.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L826",
-      "vod_name": "NBA 奇才 vs 篮网 - 高清10",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png",
+      "vod_id": "L820",
+      "vod_name": "巴西甲 博塔弗戈 vs 皮涅鲁斯 - 高清4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6393b141f2d94e7daaa0a848bceb2e36.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L11",
-      "vod_name": "NBA 火箭 vs 猛龙 - 直播11",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
+      "vod_id": "L1",
+      "vod_name": "巴西甲 卡西亚斯 vs 摩日达斯克鲁济斯 - 直播1",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/7f5f87471977ef3beaf282fb215b97bf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L216",
-      "vod_name": "NBA 火箭 vs 猛龙 - 原声12",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L827",
-      "vod_name": "NBA 火箭 vs 猛龙 - 高清11",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L3",
-      "vod_name": "意甲 亚特兰大 vs 那不勒斯 - 直播3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L206",
-      "vod_name": "意甲 亚特兰大 vs 那不勒斯 - 原声2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L819",
-      "vod_name": "意甲 亚特兰大 vs 那不勒斯 - 高清3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L12",
-      "vod_name": "法国杯 朗斯 vs 赖斯韦勒 - 直播12",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
+      "vod_id": "L209",
+      "vod_name": "巴西甲 卡西亚斯 vs 摩日达斯克鲁济斯 - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/7f5f87471977ef3beaf282fb215b97bf.png",
       "vod_remarks": "直播中"
     }
   ]
