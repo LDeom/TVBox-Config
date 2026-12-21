@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:29:35+00:00",
+  "generated_at": "2026-12-21T09:17:25+00:00",
   "source": "local_repository_only",
   "total_files": 393,
   "category_counts": {
@@ -597,7 +597,7 @@
       "path": "sources/dependencies/external/1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
       "category": "text_resource",
       "extension": ".txt",
-      "size_bytes": 50
+      "size_bytes": 55
     },
     {
       "path": "sources/dependencies/external/allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",

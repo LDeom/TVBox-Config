@@ -5,24 +5,20 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_韩篮甲",
-      "type_name": "韩篮甲"
+      "type_id": "league_印尼甲",
+      "type_name": "印尼甲"
     },
     {
-      "type_id": "league_香港超",
-      "type_name": "香港超"
+      "type_id": "league_澳NBL",
+      "type_name": "澳NBL"
     },
     {
-      "type_id": "league_日篮B2",
-      "type_name": "日篮B2"
+      "type_id": "league_澳女篮",
+      "type_name": "澳女篮"
     },
     {
       "type_id": "league_澳超",
       "type_name": "澳超"
-    },
-    {
-      "type_id": "league_韩女甲",
-      "type_name": "韩女甲"
     },
     {
       "type_id": "replay_all",
@@ -37,63 +33,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L37",
-      "vod_name": "日篮B2 名古屋战鹰 vs 青森热力 - 直播37",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5fd4c2782c645694211128efa12ce7cf.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L208",
-      "vod_name": "日篮B2 名古屋战鹰 vs 青森热力 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5fd4c2782c645694211128efa12ce7cf.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L206",
-      "vod_name": "日篮B2 奈良雄心 vs 德岛甘巴罗斯 - 原声2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/a41b7bd9bf7e51d0b0c1155e8c7f9a8a.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L859",
-      "vod_name": "日篮B2 奈良雄心 vs 德岛甘巴罗斯 - 高清43",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/a41b7bd9bf7e51d0b0c1155e8c7f9a8a.png",
-      "vod_remarks": "直播中"
-    },
-    {
       "vod_id": "L2",
-      "vod_name": "澳超 阿德莱德联 vs 纽卡斯尔喷气机 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+      "vod_name": "印尼甲 伊森穆朗 vs PSM望加锡 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L205",
-      "vod_name": "澳超 阿德莱德联 vs 纽卡斯尔喷气机 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+      "vod_id": "L207",
+      "vod_name": "印尼甲 伊森穆朗 vs PSM望加锡 - 原声3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L818",
-      "vod_name": "澳超 阿德莱德联 vs 纽卡斯尔喷气机 - 高清2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+      "vod_name": "印尼甲 伊森穆朗 vs PSM望加锡 - 高清2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L40",
-      "vod_name": "韩女甲 友利银行女篮 vs 龙仁三星女篮 - 直播40",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png",
+      "vod_id": "L8",
+      "vod_name": "澳NBL 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 直播8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L219",
-      "vod_name": "韩女甲 友利银行女篮 vs 龙仁三星女篮 - 原声15",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png",
+      "vod_id": "L208",
+      "vod_name": "澳NBL 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L856",
-      "vod_name": "韩女甲 友利银行女篮 vs 龙仁三星女篮 - 高清40",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/372ebf16ae571d85ee98090b0ee60e41.png",
+      "vod_id": "L824",
+      "vod_name": "澳NBL 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 高清8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L7",
+      "vod_name": "澳女篮 南区飞人女篮 vs 吉朗毒液女篮 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L206",
+      "vod_name": "澳女篮 南区飞人女篮 vs 吉朗毒液女篮 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L823",
+      "vod_name": "澳女篮 南区飞人女篮 vs 吉朗毒液女篮 - 高清7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L1",
+      "vod_name": "澳超 麦克阿瑟FC vs 中央海岸水手 - 直播1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cfa3dbe7828b0928285c243375cbae24.png",
       "vod_remarks": "直播中"
     }
   ]

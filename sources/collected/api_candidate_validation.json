@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T08:30:11.402425+00:00",
+  "generated_at": "2026-12-21T09:17:57.028886+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
   "valid_config_count": 48,
   "failed_config_count": 28,
   "tested_vod_api_count": 99,
-  "valid_vod_api_count": 74,
+  "valid_vod_api_count": 75,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -306,7 +306,7 @@
       "group": "分享者",
       "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='hucongrong.web3v.work', port=80): Read timed out. (read timeout=7.0)"
+      "detail": "Invalid control character at: line 352 column 219 (char 10535)"
     },
     {
       "group": "传说",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f05ac0f1c70>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f6a17336810>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -947,7 +947,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 466481702872 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 378803825497 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -987,7 +987,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 313964797940 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 42988252980 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
       "valid": false
     },
     {
@@ -1194,9 +1194,10 @@
       "api": "https://www.lovedan.net/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='www.lovedan.net', port=443): Read timed out. (read timeout=7.0)",
-      "valid": false
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "四圈 | 采集",
