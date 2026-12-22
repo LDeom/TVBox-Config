@@ -9,16 +9,12 @@
       "type_name": "印尼甲"
     },
     {
-      "type_id": "league_澳NBL",
-      "type_name": "澳NBL"
+      "type_id": "league_孟加拉杯",
+      "type_name": "孟加拉杯"
     },
     {
       "type_id": "league_澳女篮",
       "type_name": "澳女篮"
-    },
-    {
-      "type_id": "league_澳超",
-      "type_name": "澳超"
     },
     {
       "type_id": "replay_all",
@@ -33,63 +29,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L2",
-      "vod_name": "印尼甲 伊森穆朗 vs PSM望加锡 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png",
+      "vod_id": "L3",
+      "vod_name": "印尼甲 德瓦 vs 巴厘联 - 直播3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/76db1148a0e8a7c8e98ab05814cab691.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L211",
+      "vod_name": "印尼甲 德瓦 vs 巴厘联 - 原声7",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/76db1148a0e8a7c8e98ab05814cab691.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L6",
+      "vod_name": "印尼甲 永亚卡达 vs 加鲁达亚克萨 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1a64731cd883e9d734e29a83301ea849.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L207",
-      "vod_name": "印尼甲 伊森穆朗 vs PSM望加锡 - 原声3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png",
+      "vod_name": "印尼甲 永亚卡达 vs 加鲁达亚克萨 - 原声3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1a64731cd883e9d734e29a83301ea849.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L818",
-      "vod_name": "印尼甲 伊森穆朗 vs PSM望加锡 - 高清2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png",
+      "vod_id": "L2",
+      "vod_name": "印尼甲 爪哇联 vs 斯莱曼 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L8",
-      "vod_name": "澳NBL 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 直播8",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png",
+      "vod_id": "L212",
+      "vod_name": "印尼甲 爪哇联 vs 斯莱曼 - 原声8",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L208",
-      "vod_name": "澳NBL 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png",
+      "vod_id": "L4",
+      "vod_name": "孟加拉杯 兄弟联盟 vs 富通FC - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/971d8ffad95cbdfb0e3d54245656a603.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L824",
-      "vod_name": "澳NBL 塔斯马尼亚跳伞蚁 vs 阿德莱德36人 - 高清8",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/5bb229debebf925ddf93351301f54b40.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L7",
-      "vod_name": "澳女篮 南区飞人女篮 vs 吉朗毒液女篮 - 直播7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L206",
-      "vod_name": "澳女篮 南区飞人女篮 vs 吉朗毒液女篮 - 原声2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L823",
-      "vod_name": "澳女篮 南区飞人女篮 vs 吉朗毒液女篮 - 高清7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_id": "L209",
+      "vod_name": "孟加拉杯 兄弟联盟 vs 富通FC - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/971d8ffad95cbdfb0e3d54245656a603.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L1",
-      "vod_name": "澳超 麦克阿瑟FC vs 中央海岸水手 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cfa3dbe7828b0928285c243375cbae24.png",
+      "vod_name": "孟加拉杯 法基拉普尔年轻人 vs 乔塔格拉姆城 - 直播1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/522d6e9f4f1887c6c1f661fed1278127.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L5",
+      "vod_name": "孟加拉杯 阿巴哈尼 vs MFS拉汉马特 - 直播5",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/95ef5a50677bb521f6fdff4168928c44.png",
       "vod_remarks": "直播中"
     }
   ]

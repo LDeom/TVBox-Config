@@ -4,176 +4,36 @@
   "page": 1,
   "pagecount": 4264,
   "limit": "20",
-  "total": 85267,
+  "total": 85275,
   "list": [
     {
-      "vod_id": 85571,
-      "vod_name": "温特沃斯：中途之家",
+      "vod_id": 85765,
+      "vod_name": "铁达妮的号",
+      "type_id": 11,
+      "type_name": "剧情片",
+      "vod_en": "tiedanidehao",
+      "vod_time": "2026-12-22 16:45:45",
+      "vod_remarks": "HD国语",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84716,
+      "vod_name": "时空爱戒",
+      "type_id": 24,
+      "type_name": "泰国剧",
+      "vod_en": "shikongaijie",
+      "vod_time": "2026-12-22 16:24:41",
+      "vod_remarks": "更新至第23集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85569,
+      "vod_name": "伦敦只有谋杀",
       "type_id": 16,
       "type_name": "欧美剧",
-      "vod_en": "wentewosizhongtuzhijia",
-      "vod_time": "2026-12-21 16:52:34",
-      "vod_remarks": "更新至第03集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85757,
-      "vod_name": "梅菲尔女巫：塞勒姆女巫团",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "meifeiernvwusailemunvwutuan",
-      "vod_time": "2026-12-21 16:46:03",
-      "vod_remarks": "更新至第01集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85756,
-      "vod_name": "另一个贝内特家的姐妹：2026圣诞特别篇",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "lingyigebeineitejiadejiemei2026shengdantebiepian",
-      "vod_time": "2026-12-21 16:38:17",
-      "vod_remarks": "更新至第03集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85042,
-      "vod_name": "镀金时代第四季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "dujinshidaidisiji",
-      "vod_time": "2026-12-21 14:04:29",
-      "vod_remarks": "更新至第08集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85535,
-      "vod_name": "暮光公馆",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "muguanggongguan",
-      "vod_time": "2026-12-21 13:59:08",
-      "vod_remarks": "更新至第03集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85755,
-      "vod_name": "晋公的君团",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "jingongdejuntuan",
-      "vod_time": "2026-12-21 13:54:33",
-      "vod_remarks": "更新至第06集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85715,
-      "vod_name": "法医罪影",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "fayizuiying",
-      "vod_time": "2026-12-21 13:41:19",
-      "vod_remarks": "更新至第16集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85656,
-      "vod_name": "请再好好活一次",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "qingzaihaohaohuoyici",
-      "vod_time": "2026-12-21 13:36:15",
-      "vod_remarks": "更新至第21集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85754,
-      "vod_name": "读心仵作",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "duxinwuzuo",
-      "vod_time": "2026-12-21 13:29:10",
-      "vod_remarks": "更新至第13集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85457,
-      "vod_name": "我拿什么奉献给你",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "wonashimefengxiangeini",
-      "vod_time": "2026-12-21 13:06:49",
-      "vod_remarks": "更新至第44集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 84699,
-      "vod_name": "女友的朋友",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "nvyoudepengyou",
-      "vod_time": "2026-12-21 12:53:39",
-      "vod_remarks": "更新至第12集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85752,
-      "vod_name": "流星幻剑",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "liuxinghuanjian",
-      "vod_time": "2026-12-21 12:51:53",
-      "vod_remarks": "更新至第60集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85271,
-      "vod_name": "日落时分说爱你第二季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "riluoshifenshuoainidierji",
-      "vod_time": "2026-12-21 12:45:49",
-      "vod_remarks": "更新至20261221期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 84498,
-      "vod_name": "花朵盛开",
-      "type_id": 22,
-      "type_name": "日本剧",
-      "vod_en": "huaduoshengkai",
-      "vod_time": "2026-12-21 12:43:38",
-      "vod_remarks": "更新至第61集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85753,
-      "vod_name": "她的引力",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "tadeyinli",
-      "vod_time": "2026-12-21 12:36:04",
-      "vod_remarks": "更新至第04集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85716,
-      "vod_name": "她们的罪名",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "tamendezuiming",
-      "vod_time": "2026-12-21 12:25:38",
-      "vod_remarks": "更新至第10集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85648,
-      "vod_name": "北派笔记第二季",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "beipaibijidierji",
-      "vod_time": "2026-12-21 12:25:22",
-      "vod_remarks": "更新至第25集",
+      "vod_en": "lundunzhiyoumousha",
+      "vod_time": "2026-12-22 16:22:40",
+      "vod_remarks": "更新至第05集",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
@@ -182,18 +42,98 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "yuzhoushanshuoqingzhuyidi2ji",
-      "vod_time": "2026-12-21 12:19:36",
-      "vod_remarks": "更新至20261221期",
+      "vod_time": "2026-12-22 15:43:54",
+      "vod_remarks": "更新至20261222期",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
-      "vod_id": 85617,
-      "vod_name": "哈哈哈哈哈特别篇",
+      "vod_id": 85555,
+      "vod_name": "夏日的星星",
       "type_id": 25,
       "type_name": "大陆综艺",
-      "vod_en": "hahahahahatebiepian",
-      "vod_time": "2026-12-21 12:12:52",
-      "vod_remarks": "更新至20261221期",
+      "vod_en": "xiaridexingxing",
+      "vod_time": "2026-12-22 15:35:56",
+      "vod_remarks": "更新至20261222期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85764,
+      "vod_name": "金潮",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "jinchao",
+      "vod_time": "2026-12-22 14:09:37",
+      "vod_remarks": "更新至第06集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85763,
+      "vod_name": "银发合唱团",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "yinfahechangtuan",
+      "vod_time": "2026-12-22 13:56:48",
+      "vod_remarks": "更新至第26集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85762,
+      "vod_name": "捉迷藏：0秒前的女友第二季",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "zhuomicang0miaoqiandenvyoudierji",
+      "vod_time": "2026-12-22 13:23:26",
+      "vod_remarks": "更新至第01集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84498,
+      "vod_name": "花朵盛开",
+      "type_id": 22,
+      "type_name": "日本剧",
+      "vod_en": "huaduoshengkai",
+      "vod_time": "2026-12-22 12:42:34",
+      "vod_remarks": "更新至第62集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85457,
+      "vod_name": "我拿什么奉献给你",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "wonashimefengxiangeini",
+      "vod_time": "2026-12-22 12:30:18",
+      "vod_remarks": "更新至第46集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85753,
+      "vod_name": "她的引力",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "tadeyinli",
+      "vod_time": "2026-12-22 12:30:14",
+      "vod_remarks": "更新至第06集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85678,
+      "vod_name": "隐瞒之事2026",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "yinmanzhishi2026",
+      "vod_time": "2026-12-22 12:23:09",
+      "vod_remarks": "更新至第11集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 84883,
+      "vod_name": "后会友期",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "houhuiyouqi",
+      "vod_time": "2026-12-22 12:16:34",
+      "vod_remarks": "更新至20261222期",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
@@ -202,8 +142,68 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "kuailelaojiadi2ji",
-      "vod_time": "2026-12-21 12:09:09",
-      "vod_remarks": "更新至20261221期",
+      "vod_time": "2026-12-22 12:14:32",
+      "vod_remarks": "更新至20261222期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85676,
+      "vod_name": "报告山长，有怪物！",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "baogaoshanchangyouguaiwu",
+      "vod_time": "2026-12-22 12:10:03",
+      "vod_remarks": "更新至第14集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85660,
+      "vod_name": "女子推理社第三季",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "nvzituilishedisanji",
+      "vod_time": "2026-12-22 12:09:55",
+      "vod_remarks": "更新至20261222期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85716,
+      "vod_name": "她们的罪名",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "tamendezuiming",
+      "vod_time": "2026-12-22 12:09:04",
+      "vod_remarks": "更新至第12集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85594,
+      "vod_name": "火场追凶",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "huochangzhuixiong",
+      "vod_time": "2026-12-22 12:06:16",
+      "vod_remarks": "更新至第16集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85755,
+      "vod_name": "晋公的君团",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "jingongdejuntuan",
+      "vod_time": "2026-12-22 12:06:13",
+      "vod_remarks": "更新至第08集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85342,
+      "vod_name": "奔跑吧大湾区篇",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "benpaobadawanqupian",
+      "vod_time": "2026-12-22 11:51:56",
+      "vod_remarks": "更新至20261222期",
       "vod_play_from": "jjzy,jjm3u8"
     }
   ],
