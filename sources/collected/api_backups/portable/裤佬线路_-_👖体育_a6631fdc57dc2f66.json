@@ -5,16 +5,12 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_巴西甲",
-      "type_name": "巴西甲"
-    },
-    {
       "type_id": "league_NCAA",
       "type_name": "NCAA"
     },
     {
-      "type_id": "league_牙买超",
-      "type_name": "牙买超"
+      "type_id": "league_葡超",
+      "type_name": "葡超"
     },
     {
       "type_id": "replay_all",
@@ -29,63 +25,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L17",
-      "vod_name": "NCAA 东西大学 vs 西伊利诺大学 - 直播17",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/882c8c969e0c43a19a530188ce994d81.png",
+      "vod_id": "L8",
+      "vod_name": "NCAA 加州贝克斯菲尔德 vs 圣地亚戈大学 - 直播8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8693882261fa4c56b4de97d3d6c62742.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L18",
-      "vod_name": "NCAA 威斯康星密尔沃基大学 vs 范德比尔特大学 - 直播18",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/731ff5768ddd3bab57fa4026a4581438.png",
+      "vod_id": "L215",
+      "vod_name": "NCAA 加州贝克斯菲尔德 vs 圣地亚戈大学 - 原声11",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/8693882261fa4c56b4de97d3d6c62742.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L210",
-      "vod_name": "NCAA 威斯康星密尔沃基大学 vs 范德比尔特大学 - 原声6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/731ff5768ddd3bab57fa4026a4581438.png",
+      "vod_id": "L7",
+      "vod_name": "NCAA 北卡罗莱纳中央大学 vs 南卡罗莱纳大学 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/c594785e429d9ac1b7e7343eb4bc084c.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L834",
-      "vod_name": "NCAA 威斯康星密尔沃基大学 vs 范德比尔特大学 - 高清18",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/731ff5768ddd3bab57fa4026a4581438.png",
+      "vod_id": "L213",
+      "vod_name": "NCAA 北卡罗莱纳中央大学 vs 南卡罗莱纳大学 - 原声9",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/c594785e429d9ac1b7e7343eb4bc084c.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L2",
-      "vod_name": "巴西甲 保利斯塔诺 vs 米纳斯 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/984e8b2a7f23e585e1cc8d2fc0df89f1.png",
+      "vod_id": "L13",
+      "vod_name": "NCAA 宾汉顿大学 vs 雪城大学 - 直播13",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/78857ccf19521a0a048a597e179f3291.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L4",
-      "vod_name": "巴西甲 博塔弗戈 vs 皮涅鲁斯 - 直播4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6393b141f2d94e7daaa0a848bceb2e36.png",
+      "vod_id": "L216",
+      "vod_name": "NCAA 宾汉顿大学 vs 雪城大学 - 原声12",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/78857ccf19521a0a048a597e179f3291.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L211",
-      "vod_name": "巴西甲 博塔弗戈 vs 皮涅鲁斯 - 原声7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6393b141f2d94e7daaa0a848bceb2e36.png",
+      "vod_id": "L14",
+      "vod_name": "NCAA 密西西比河谷州立大学 vs 俄亥俄州立大学 - 直播14",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2fcadd7cf8b59d61079b6f45dfa99280.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L820",
-      "vod_name": "巴西甲 博塔弗戈 vs 皮涅鲁斯 - 高清4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/6393b141f2d94e7daaa0a848bceb2e36.png",
+      "vod_id": "L219",
+      "vod_name": "NCAA 密西西比河谷州立大学 vs 俄亥俄州立大学 - 原声15",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2fcadd7cf8b59d61079b6f45dfa99280.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L1",
-      "vod_name": "巴西甲 卡西亚斯 vs 摩日达斯克鲁济斯 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/7f5f87471977ef3beaf282fb215b97bf.png",
+      "vod_id": "L6",
+      "vod_name": "NCAA 石溪大学 vs 布朗大学 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ed2ef01455794b5ebea75da2739af7d8.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L209",
-      "vod_name": "巴西甲 卡西亚斯 vs 摩日达斯克鲁济斯 - 原声5",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/7f5f87471977ef3beaf282fb215b97bf.png",
+      "vod_id": "L212",
+      "vod_name": "NCAA 石溪大学 vs 布朗大学 - 原声8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ed2ef01455794b5ebea75da2739af7d8.png",
       "vod_remarks": "直播中"
     }
   ]
