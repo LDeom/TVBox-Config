@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-22T09:17:08.589226+00:00",
+  "generated_at": "2026-12-23T08:56:27.400365+00:00",
   "sites": [
     {
       "key": "百度",
@@ -142,15 +142,6 @@
       "name": "辣椒(FQ)",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/at/json/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "ffzy.tv",
-      "name": "非凡2",
-      "type": 1,
-      "api": "https://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -426,6 +417,15 @@
       "filterable": 1
     },
     {
+      "key": "clun - 艾旦 采集 [5a4d3c4b]",
+      "name": "clun - 艾旦 采集 [5a4d3c4b]",
+      "type": 0,
+      "api": "https://www.lovedan.net/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "FongMI线路 - 非凡 [ebcba2a3]",
       "name": "FongMI线路 - 非凡 [ebcba2a3]",
       "type": 0,
@@ -493,15 +493,6 @@
       "name": "哈吉米 - 🌼如意┃影视🌼 [c35cbae0]",
       "type": 0,
       "api": "http://cj.rycjapi.com/api.php/provide/vod?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "哈吉米 - 🌼非凡┃资源🌼 [8919ff65]",
-      "name": "哈吉米 - 🌼非凡┃资源🌼 [8919ff65]",
-      "type": 0,
-      "api": "http://ffzy1.tv/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -750,15 +741,6 @@
       "filterable": 1
     },
     {
-      "key": "小马 - 影视 非凡[直连] [ef65b4d8]",
-      "name": "小马 - 影视 非凡[直连] [ef65b4d8]",
-      "type": 0,
-      "api": "http://ffzy.tv/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "小马 - 影视 天涯 [c57fbeaa]",
       "name": "小马 - 影视 天涯 [c57fbeaa]",
       "type": 0,
@@ -930,6 +912,15 @@
       "filterable": 1
     },
     {
+      "key": "clu  - 艾旦   采集",
+      "name": "clu  - 艾旦   采集",
+      "type": 0,
+      "api": "https://www.lovedan.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "clu  - 速播   采集",
       "name": "clu  - 速播   采集",
       "type": 0,
@@ -951,7 +942,7 @@
       "key": "clu  - 非凡   采集",
       "name": "clu  - 非凡   采集",
       "type": 0,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1033,15 +1024,6 @@
       "name": "哈吉米 - 🌼金鹰┃资源🌼",
       "type": 0,
       "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "哈吉米 - 🌼非凡┃资源🌼",
-      "name": "哈吉米 - 🌼非凡┃资源🌼",
-      "type": 0,
-      "api": "http://ffzy1.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1131,7 +1113,7 @@
       "key": "宝盒 - 暴风┃资源",
       "name": "宝盒 - 暴风┃资源",
       "type": 0,
-      "api": "https://bfzy2.tv/api.php/provide/vod/",
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1508,11 +1490,10 @@
   ],
   "fallbacks": {
     "量子": [
-      "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "https://cj.lziapi.com/api.php/provide/vod/"
+      "https://cj.lziapi.com/api.php/provide/vod/",
+      "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
     ],
     "非凡": [
-      "http://ffzy.tv/api.php/provide/vod/",
       "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [
@@ -1523,10 +1504,10 @@
     ],
     "afasu.com": [],
     "clu  - 非凡   采集": [
-      "https://cj.ffzyapi.com/api.php/provide/vod/"
+      "https://api.ffzyapi.com/api.php/provide/vod/"
     ],
     "宝盒 - 暴风┃资源": [
-      "https://bfzyapi.com/api.php/provide/vod/"
+      "https://bfzy2.tv/api.php/provide/vod/"
     ]
   },
   "note": "仅包含当前检测为有效影视 JSON/XML 的优选线路；不会改写原始配置。"

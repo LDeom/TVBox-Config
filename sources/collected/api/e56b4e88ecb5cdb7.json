@@ -9,12 +9,12 @@
       "type_name": "印尼甲"
     },
     {
-      "type_id": "league_孟加拉杯",
-      "type_name": "孟加拉杯"
-    },
-    {
       "type_id": "league_澳女篮",
       "type_name": "澳女篮"
+    },
+    {
+      "type_id": "league_越青锦U19",
+      "type_name": "越青锦U19"
     },
     {
       "type_id": "replay_all",
@@ -29,63 +29,51 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L3",
-      "vod_name": "印尼甲 德瓦 vs 巴厘联 - 直播3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/76db1148a0e8a7c8e98ab05814cab691.png",
+      "vod_id": "L1",
+      "vod_name": "印尼甲 马都拉联 vs 培斯塔坦格朗 - 直播1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/320ff18ba51acdf34c92311dec8186a7.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L211",
-      "vod_name": "印尼甲 德瓦 vs 巴厘联 - 原声7",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/76db1148a0e8a7c8e98ab05814cab691.png",
+      "vod_id": "L206",
+      "vod_name": "印尼甲 马都拉联 vs 培斯塔坦格朗 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/320ff18ba51acdf34c92311dec8186a7.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L6",
-      "vod_name": "印尼甲 永亚卡达 vs 加鲁达亚克萨 - 直播6",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1a64731cd883e9d734e29a83301ea849.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L207",
-      "vod_name": "印尼甲 永亚卡达 vs 加鲁达亚克萨 - 原声3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1a64731cd883e9d734e29a83301ea849.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L2",
-      "vod_name": "印尼甲 爪哇联 vs 斯莱曼 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L212",
-      "vod_name": "印尼甲 爪哇联 vs 斯莱曼 - 原声8",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
+      "vod_id": "L817",
+      "vod_name": "印尼甲 马都拉联 vs 培斯塔坦格朗 - 高清1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/320ff18ba51acdf34c92311dec8186a7.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L4",
-      "vod_name": "孟加拉杯 兄弟联盟 vs 富通FC - 直播4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/971d8ffad95cbdfb0e3d54245656a603.png",
+      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 塔斯马尼亚珍宝女篮 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L209",
-      "vod_name": "孟加拉杯 兄弟联盟 vs 富通FC - 原声5",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/971d8ffad95cbdfb0e3d54245656a603.png",
+      "vod_id": "L205",
+      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 塔斯马尼亚珍宝女篮 - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L1",
-      "vod_name": "孟加拉杯 法基拉普尔年轻人 vs 乔塔格拉姆城 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/522d6e9f4f1887c6c1f661fed1278127.png",
+      "vod_id": "L820",
+      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 塔斯马尼亚珍宝女篮 - 高清4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L5",
-      "vod_name": "孟加拉杯 阿巴哈尼 vs MFS拉汉马特 - 直播5",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/95ef5a50677bb521f6fdff4168928c44.png",
+      "vod_id": "L3",
+      "vod_name": "越青锦U19 PVF越南U19 vs 乂安蓝江U19 - 直播3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/abadc4c2a6d3f056bcce3f53589e4f5c.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L207",
+      "vod_name": "越青锦U19 PVF越南U19 vs 乂安蓝江U19 - 原声3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/abadc4c2a6d3f056bcce3f53589e4f5c.png",
       "vod_remarks": "直播中"
     }
   ]
