@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T22:31:41.225388+00:00",
+  "generated_at": "2026-12-23T22:17:39.957959+00:00",
   "source": "local TVBox config files (sites/lives)",
   "source_count": 36,
   "success_count": 14,
   "failure_count": 22,
-  "channel_count": 24593,
+  "channel_count": 23674,
   "note": "每个源独立保存；并发数 5；最多 5 层 URL 套壳展开；失败时保留旧备份。",
   "results": [
     {
@@ -43,7 +43,7 @@
         "sources/configs/vod/0821.json"
       ],
       "status": "请求失败",
-      "detail": "主机熔断中：tv.iill.top，冷却剩余约 59.6s",
+      "detail": "主机熔断中：tv.iill.top，冷却剩余约 59.9s",
       "channels": 0,
       "final_url": "https://tv.iill.top/m3u/Gather",
       "unwrap_chain": [],
@@ -62,7 +62,7 @@
         "sources/configs/vod/0821.json"
       ],
       "status": "请求失败",
-      "detail": "主机熔断中：tv.iill.top，冷却剩余约 59.6s",
+      "detail": "主机熔断中：tv.iill.top，冷却剩余约 60.0s",
       "channels": 0,
       "final_url": "https://tv.iill.top/m3u/Live",
       "unwrap_chain": [],
@@ -81,7 +81,7 @@
         "sources/configs/vod/0821.json"
       ],
       "status": "请求失败",
-      "detail": "主机熔断中：tv.iill.top，冷却剩余约 59.6s",
+      "detail": "主机熔断中：tv.iill.top，冷却剩余约 59.9s",
       "channels": 0,
       "final_url": "https://tv.iill.top/m3u/Sport",
       "unwrap_chain": [],
@@ -610,14 +610,14 @@
         "sources/configs/vod/fty.json"
       ],
       "status": "直播列表已备份",
-      "channels": 996,
+      "channels": 1006,
       "final_url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "unwrap_chain": [
         "https://sub.ottiptv.cc/huyayqk.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/虎牙一起看_ab938de16e0d3d1c.m3u",
-      "sha256": "f1badbd337735af48701a8e6c8678fb9690a3d8cc704ec4e821b2f5ee2ec05e7",
+      "sha256": "f1e63aa41fec72b8d1385fc9e6d46e93d16acc97f4792806b7b8d82f963526f5",
       "cached_previous": false
     },
     {
@@ -632,14 +632,14 @@
         "sources/configs/vod/fty.json"
       ],
       "status": "直播列表已备份",
-      "channels": 918,
+      "channels": 923,
       "final_url": "https://sub.ottiptv.cc/douyuyqk.m3u",
       "unwrap_chain": [
         "https://sub.ottiptv.cc/douyuyqk.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/斗鱼一起看_b42d6380e935f40e.m3u",
-      "sha256": "d17f6a84a4935d072c2f6f2cea52c0869f12ed419e37a29472601b3c85b89151",
+      "sha256": "76b97c0282bb2cc13a298720eb2129ea186db478e8f89c08e57cc01e323a91f1",
       "cached_previous": false
     },
     {
@@ -654,14 +654,14 @@
         "sources/configs/vod/fty.json"
       ],
       "status": "直播列表已备份",
-      "channels": 540,
+      "channels": 526,
       "final_url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "unwrap_chain": [
         "https://sub.ottiptv.cc/yylunbo.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/YY轮播_a80070047d71f47a.m3u",
-      "sha256": "e2f13d19c13f3d31466ca6cd2771acc326305e9a316ea54ccc26a91445c1847d",
+      "sha256": "a65f65eefbabbdc6747694181d34c2fbb2e3bad9b6047db242753da8dc860b8c",
       "cached_previous": false
     },
     {
@@ -725,14 +725,14 @@
         "sources/configs/vod/jsm.json"
       ],
       "status": "直播列表已备份",
-      "channels": 1272,
+      "channels": 352,
       "final_url": "https://epg.pw/test_channels.m3u",
       "unwrap_chain": [
         "https://epg.pw/test_channels.m3u"
       ],
       "unwrap_depth": 0,
       "saved_file": "sources/collected/live_backups/live_3841a404f185d145.m3u",
-      "sha256": "d521ff838982617f071e0d33acade0141ad641233ce0194447a8060fa29fea8b",
+      "sha256": "76392a95bb7ffa290c3b6d96ff082f9874b2a31be0de92e396e0bc0b45c92eb3",
       "cached_previous": false
     },
     {
