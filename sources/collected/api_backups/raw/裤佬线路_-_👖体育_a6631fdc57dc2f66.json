@@ -5,12 +5,8 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_葡甲",
-      "type_name": "葡甲"
-    },
-    {
-      "type_id": "league_NCAA",
-      "type_name": "NCAA"
+      "type_id": "league_牙买超",
+      "type_name": "牙买超"
     },
     {
       "type_id": "replay_all",
@@ -25,33 +21,39 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L2",
-      "vod_name": "NCAA 博伊西州立大学 vs 新墨西哥大学 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/b3de75924e22df44b5329264db6820cd.png",
+      "vod_id": "L6",
+      "vod_name": "牙买超 竞技联队 vs 普莱森特法山 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L207",
-      "vod_name": "NCAA 博伊西州立大学 vs 新墨西哥大学 - 原声3",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/b3de75924e22df44b5329264db6820cd.png",
+      "vod_id": "L208",
+      "vod_name": "牙买超 竞技联队 vs 普莱森特法山 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L49",
-      "vod_name": "葡甲 通德拉 vs 本菲卡B队 - 直播49",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/4640a8c2881298c36b5c67927ce820f8.png",
+      "vod_id": "L822",
+      "vod_name": "牙买超 竞技联队 vs 普莱森特法山 - 高清6",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L220",
-      "vod_name": "葡甲 通德拉 vs 本菲卡B队 - 原声16",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/4640a8c2881298c36b5c67927ce820f8.png",
+      "vod_id": "L8",
+      "vod_name": "牙买超 纯果FC vs 蒙特歌湾联 - 直播8",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/594209ef41234822a5e4c7d15a374eda.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L865",
-      "vod_name": "葡甲 通德拉 vs 本菲卡B队 - 高清49",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/4640a8c2881298c36b5c67927ce820f8.png",
+      "vod_id": "L209",
+      "vod_name": "牙买超 纯果FC vs 蒙特歌湾联 - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/594209ef41234822a5e4c7d15a374eda.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L824",
+      "vod_name": "牙买超 纯果FC vs 蒙特歌湾联 - 高清8",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/594209ef41234822a5e4c7d15a374eda.png",
       "vod_remarks": "直播中"
     }
   ]
