@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T08:56:27.224568+00:00",
+  "generated_at": "2026-12-24T09:02:24.540804+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 48,
-  "failed_config_count": 28,
+  "valid_config_count": 46,
+  "failed_config_count": 30,
   "tested_vod_api_count": 99,
   "valid_vod_api_count": 74,
   "new_manifest_entries": 0,
@@ -83,8 +83,8 @@
     {
       "group": "嗷呜",
       "url": "http://itv666.cc/aowu/config.webp",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 522"
     },
     {
       "group": "肥猫",
@@ -240,7 +240,7 @@
       "group": "嗨哥魔改",
       "url": "https://api.hgyx.vip/hgyx.json",
       "status": "配置读取失败",
-      "detail": "Expecting value: line 12 column 4 (char 671)"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='api.hgyx.vip', port=443): Max retries exceeded with url: /hgyx.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.hgyx.vip', port=443) at 0x7fa9a9902000>, 'Connection to api.hg"
     },
     {
       "group": "讴歌",
@@ -317,8 +317,8 @@
     {
       "group": "俊宇",
       "url": "http://home.jundie.top:81/top98.json",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 500"
     },
     {
       "group": "clun",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f5426ee3950>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7fa9aa5a7dd0>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -473,7 +473,7 @@
       "group": "裤佬线路",
       "status": "有效影视 JSON",
       "http": 200,
-      "detail": "列表项目数≥9; 字段=vod_id,vod_name,vod_pic",
+      "detail": "列表项目数≥6; 字段=vod_id,vod_name,vod_pic",
       "valid": true
     },
     {
@@ -699,10 +699,9 @@
       "api": "https://hong.hgyx.vip/api.php/provide/vod/",
       "type": "1",
       "group": "宝盒",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
-      "valid": true
+      "status": "请求失败",
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='hong.hgyx.vip', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by ConnectTimeoutError(<HTTPSConnection(host='hong.hgyx.vip', port=443) at 0x7fa9a993f320>, ",
+      "valid": false
     },
     {
       "name": "天天┃影视",
@@ -777,8 +776,10 @@
       "api": "http://ffzy.tv/api.php/provide/vod/",
       "type": "1",
       "group": "小马",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "影视 | 索尼[直连]",
@@ -943,8 +944,9 @@
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "请求失败",
-      "detail": "域名解析或 URL 校验失败：[Errno -3] Temporary failure in name resolution",
+      "status": "格式异常",
+      "http": 200,
+      "detail": "<!-- 893793400150 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -982,8 +984,9 @@
       "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
       "type": "1",
       "group": "心魔",
-      "status": "请求失败",
-      "detail": "域名解析或 URL 校验失败：[Errno -3] Temporary failure in name resolution",
+      "status": "格式异常",
+      "http": 200,
+      "detail": "<!-- 516822891725 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
