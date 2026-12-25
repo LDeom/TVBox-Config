@@ -5,8 +5,8 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_牙买超",
-      "type_name": "牙买超"
+      "type_id": "league_NBA",
+      "type_name": "NBA"
     },
     {
       "type_id": "replay_all",
@@ -21,39 +21,21 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L6",
-      "vod_name": "牙买超 竞技联队 vs 普莱森特法山 - 直播6",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png",
+      "vod_id": "L2",
+      "vod_name": "NBA 76人 vs 湖人 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L208",
-      "vod_name": "牙买超 竞技联队 vs 普莱森特法山 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png",
+      "vod_id": "L206",
+      "vod_name": "NBA 76人 vs 湖人 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L822",
-      "vod_name": "牙买超 竞技联队 vs 普莱森特法山 - 高清6",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L8",
-      "vod_name": "牙买超 纯果FC vs 蒙特歌湾联 - 直播8",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/594209ef41234822a5e4c7d15a374eda.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L209",
-      "vod_name": "牙买超 纯果FC vs 蒙特歌湾联 - 原声5",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/594209ef41234822a5e4c7d15a374eda.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L824",
-      "vod_name": "牙买超 纯果FC vs 蒙特歌湾联 - 高清8",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/594209ef41234822a5e4c7d15a374eda.png",
+      "vod_id": "L818",
+      "vod_name": "NBA 76人 vs 湖人 - 高清2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png",
       "vod_remarks": "直播中"
     }
   ]
