@@ -5,24 +5,32 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
+      "type_id": "league_日篮B1",
+      "type_name": "日篮B1"
+    },
+    {
       "type_id": "league_孟加拉联",
       "type_name": "孟加拉联"
+    },
+    {
+      "type_id": "league_印尼甲",
+      "type_name": "印尼甲"
     },
     {
       "type_id": "league_澳NBL",
       "type_name": "澳NBL"
     },
     {
-      "type_id": "league_越青锦U19",
-      "type_name": "越青锦U19"
+      "type_id": "league_澳超",
+      "type_name": "澳超"
+    },
+    {
+      "type_id": "league_韩女甲",
+      "type_name": "韩女甲"
     },
     {
       "type_id": "league_韩篮甲",
       "type_name": "韩篮甲"
-    },
-    {
-      "type_id": "league_缅甸联",
-      "type_name": "缅甸联"
     },
     {
       "type_id": "replay_all",
@@ -37,63 +45,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L23",
-      "vod_name": "孟加拉联 PWD体育 vs 巴斯顺达拉国王 - 直播23",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b345dc39b0583a582b203594496a96a2.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L210",
-      "vod_name": "孟加拉联 PWD体育 vs 巴斯顺达拉国王 - 原声6",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/b345dc39b0583a582b203594496a96a2.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L28",
-      "vod_name": "孟加拉联 穆罕默德SC vs 乔塔格拉姆城 - 直播28",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L212",
-      "vod_name": "孟加拉联 穆罕默德SC vs 乔塔格拉姆城 - 原声8",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L24",
-      "vod_name": "孟加拉联 达卡流浪者 vs 孟加拉国警察 - 直播24",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/db3ee1a7bb10684d84e5810ea0566519.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L211",
-      "vod_name": "孟加拉联 达卡流浪者 vs 孟加拉国警察 - 原声7",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/db3ee1a7bb10684d84e5810ea0566519.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L6",
-      "vod_name": "澳NBL 悉尼国王 vs 伊拉瓦拉老鹰 - 直播6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L206",
-      "vod_name": "澳NBL 悉尼国王 vs 伊拉瓦拉老鹰 - 原声2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L822",
-      "vod_name": "澳NBL 悉尼国王 vs 伊拉瓦拉老鹰 - 高清6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
-      "vod_remarks": "直播中"
-    },
-    {
       "vod_id": "L3",
-      "vod_name": "缅甸联 伊洛瓦底联 vs 掸邦联 - 直播3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/0fa22db02182e418b4982b5be594bdf9.png",
+      "vod_name": "印尼甲 巴厘联 vs 帕尔斯巴亚 - 直播3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/09fe2ecf88f68970da755f8655d5da8a.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L205",
+      "vod_name": "印尼甲 巴厘联 vs 帕尔斯巴亚 - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/09fe2ecf88f68970da755f8655d5da8a.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L819",
+      "vod_name": "印尼甲 巴厘联 vs 帕尔斯巴亚 - 高清3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/09fe2ecf88f68970da755f8655d5da8a.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L4",
+      "vod_name": "印尼甲 爪哇联 vs 德瓦 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L213",
+      "vod_name": "印尼甲 爪哇联 vs 德瓦 - 原声9",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L820",
+      "vod_name": "印尼甲 爪哇联 vs 德瓦 - 高清4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L42",
+      "vod_name": "孟加拉联 MFS拉汉马特 vs 富通FC - 直播42",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/425089fac60d0217667f53cd3fcdcf17.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L217",
+      "vod_name": "孟加拉联 MFS拉汉马特 vs 富通FC - 原声13",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/425089fac60d0217667f53cd3fcdcf17.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L858",
+      "vod_name": "孟加拉联 MFS拉汉马特 vs 富通FC - 高清42",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/425089fac60d0217667f53cd3fcdcf17.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L40",
+      "vod_name": "孟加拉联 MSPCC城市 vs 阿巴哈尼 - 直播40",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/84a37b8347957f306e9ed8f5dcf67a63.png",
       "vod_remarks": "直播中"
     }
   ]

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T09:15:48.982673+00:00",
+  "generated_at": "2026-12-26T08:51:38.994709+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 45,
-  "failed_config_count": 31,
+  "valid_config_count": 47,
+  "failed_config_count": 29,
   "tested_vod_api_count": 99,
-  "valid_vod_api_count": 73,
+  "valid_vod_api_count": 74,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -143,14 +143,14 @@
     {
       "group": "王二小",
       "url": "http://tvbox.王二小放牛娃.top",
-      "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='oss4liview.moji.com', port=80): Read timed out. (read timeout=7.0)"
+      "status": "配置有效",
+      "site_count": 0
     },
     {
       "group": "集多",
       "url": "http://rihou.cc:88/demo.php",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f139f0878f0>, 'Connection to rihou.cc timed out."
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7fb68a5236e0>, 'Connection to rihou.cc timed out."
     },
     {
       "group": "集多",
@@ -162,7 +162,7 @@
       "group": "集多3线",
       "url": "http://rihou.cc:88/demoabc.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f139f066d50>, 'Connection to rihou.cc timed "
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7fb68a521670>, 'Connection to rihou.cc timed "
     },
     {
       "group": "摸鱼",
@@ -258,7 +258,7 @@
       "group": "老张",
       "url": "https://zhangqun1818.serv00.net/zq/api.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='zhangqun1818.serv00.net', port=443): Max retries exceeded with url: /zq/api.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='zhangqun1818.serv00.net', port=443) at 0x7f139f084200"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPSConnectionPool(host='zhangqun1818.serv00.net', port=443): Max retries exceeded with url: /zq/api.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='zhangqun1818.serv00.net', port=443) at 0x7fb68b1a27b0"
     },
     {
       "group": "挺好",
@@ -306,19 +306,19 @@
       "group": "分享者",
       "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='hucongrong.web3v.work', port=80): Read timed out. (read timeout=7.0)"
+      "detail": "HTTP 请求失败：ConnectionError: HTTPConnectionPool(host='hucongrong.web3v.work', port=80): Max retries exceeded with url: /%E9%A3%8E%E6%B0%B4/fxz/fxz.json (Caused by NewConnectionError(\"HTTPConnection(host='hucongrong.web3v.work', port=80): Fail"
     },
     {
       "group": "传说",
       "url": "http://tjf1100.serv00.net",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='tjf1100.serv00.net', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='tjf1100.serv00.net', port=80) at 0x7f139f0873e0>, 'Connection to tjf1100"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='tjf1100.serv00.net', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='tjf1100.serv00.net', port=80) at 0x7fb68a5403e0>, 'Connection to tjf1100"
     },
     {
       "group": "俊宇",
       "url": "http://home.jundie.top:81/top98.json",
-      "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectionError: HTTPConnectionPool(host='home.jundie.top', port=81): Max retries exceeded with url: /top98.json (Caused by NewConnectionError(\"HTTPConnection(host='home.jundie.top', port=81): Failed to establish a new connection:"
+      "status": "配置有效",
+      "site_count": 0
     },
     {
       "group": "clun",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f139f066540>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7fb68a540f50>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -916,8 +916,10 @@
       "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "格式异常",
+      "http": 200,
+      "detail": "<!DOCTYPE html>\r <html lang=\"x-default\">\r <head>\r     <meta charset=\"UTF-8\">\r     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r     <t",
+      "valid": false
     },
     {
       "name": "❤无尽资源",
@@ -946,7 +948,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 97317946604 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "detail": "<!-- 583523889843 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -986,7 +988,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 168798278608 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 350636688363 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1033,10 +1035,8 @@
       "api": "https://api.foxzyapi.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "格式异常",
-      "http": 200,
-      "detail": "<html><head><title>Loading...</title></head><body><script type='text/javascript'>window.location.replace('https://api.foxzyapi.com/api.php/provide/vod/?ac=list&",
-      "valid": false
+      "status": "HTTP失败",
+      "http": 401
     },
     {
       "name": "❤猫咪",
@@ -1157,8 +1157,10 @@
       "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "格式异常",
+      "http": 200,
+      "detail": "<!DOCTYPE html>\r <html lang=\"x-default\">\r <head>\r     <meta charset=\"UTF-8\">\r     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r     <t",
+      "valid": false
     },
     {
       "name": "天堂 | 采集",
@@ -1195,8 +1197,10 @@
       "api": "https://www.lovedan.net/api.php/provide/vod/",
       "type": "1",
       "group": "clun",
-      "status": "HTTP失败",
-      "http": 403
+      "status": "有效影视 JSON",
+      "http": 200,
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name",
+      "valid": true
     },
     {
       "name": "四圈 | 采集",
