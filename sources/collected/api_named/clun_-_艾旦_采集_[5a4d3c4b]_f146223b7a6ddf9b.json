@@ -2,99 +2,159 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 9722,
+  "pagecount": 9730,
   "limit": "20",
-  "total": 194430,
+  "total": 194582,
   "list": [
     {
-      "vod_id": 217631,
-      "vod_name": "新聊斋婴宁狐笑倾心",
+      "vod_id": 217851,
+      "vod_name": "夏日脱逃",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "xiarituotao",
+      "vod_time": "2026-12-27 17:01:26",
+      "vod_remarks": "第2集",
+      "vod_play_from": "hnm3u8"
+    },
+    {
+      "vod_id": 217850,
+      "vod_name": "情敌保护令",
+      "type_id": 30,
+      "type_name": "海外剧",
+      "vod_en": "qingdibaohuling",
+      "vod_time": "2026-12-27 17:01:26",
+      "vod_remarks": "第2集",
+      "vod_play_from": "hnm3u8"
+    },
+    {
+      "vod_id": 217813,
+      "vod_name": "谜探路德维希：2026圣诞特别集",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "mitanludeweixi2026shengdantebieji",
+      "vod_time": "2026-12-27 17:01:26",
+      "vod_remarks": "正片",
+      "vod_play_from": "1080zyk,hnm3u8"
+    },
+    {
+      "vod_id": 217844,
+      "vod_name": "顾总追光记",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "guzongzhuiguangji",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217843,
+      "vod_name": "闺蜜团驾到：皇上请接招",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "guimituanjiadaohuangshangqingjiezhao",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217842,
+      "vod_name": "第八年，风又吹向你",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "dibanianfengyouchuixiangni",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217841,
+      "vod_name": "满级老祖她专治不服",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "manjilaozutazhuanzhibufu",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217840,
+      "vod_name": "晚星入怀",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "wanxingruhuai",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217839,
+      "vod_name": "春夜渡港",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "chunyedugang",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217838,
+      "vod_name": "大小姐归来：她出手又狠又凶",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "daxiaojieguilaitachushouyouhenyouxiong",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217837,
+      "vod_name": "原来周教授暗恋我",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "yuanlaizhoujiaoshouanlianwo",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217836,
+      "vod_name": "与他隐婚的第三年",
+      "type_id": 63,
+      "type_name": "短剧",
+      "vod_en": "yutayinhundedisannian",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新全集",
+      "vod_play_from": "okm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217472,
+      "vod_name": "和平精英：加油特种兵",
       "type_id": 13,
       "type_name": "国产剧",
-      "vod_en": "xinliaozhaiyingninghuxiaoqingxin",
-      "vod_time": "2026-12-26 16:01:40",
-      "vod_remarks": "更新第21集",
-      "vod_play_from": "wjm3u8,okm3u8,hnm3u8,kcm3u8,jinyingm3u8,1080zyk,sdm3u8"
+      "vod_en": "hepingjingyingjiayoutezhongbing",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新第09集",
+      "vod_play_from": "1080zyk,lzm3u8,kcm3u8,okm3u8,wjm3u8,ffm3u8,sdm3u8"
     },
     {
-      "vod_id": 214555,
-      "vod_name": "先出发再说",
-      "type_id": 31,
-      "type_name": "大陆综艺",
-      "vod_en": "xianchufazaishuo",
-      "vod_time": "2026-12-26 16:01:40",
-      "vod_remarks": "更新20261225正片加码第6期",
-      "vod_play_from": "lzm3u8,kcm3u8,1080zyk,wjm3u8,okm3u8,sdm3u8,ffm3u8"
-    },
-    {
-      "vod_id": 202155,
-      "vod_name": "任何事都为你做 - 秘书镇2",
-      "type_id": 23,
-      "type_name": "日韩综艺",
-      "vod_en": "renheshiduweinizuomishuzhen2",
-      "vod_time": "2026-12-26 16:01:40",
-      "vod_remarks": "更新第16集",
-      "vod_play_from": "lzm3u8,wjm3u8,kcm3u8,okm3u8,sdm3u8"
-    },
-    {
-      "vod_id": 198032,
-      "vod_name": "择日飞升",
-      "type_id": 26,
-      "type_name": "国产动漫",
-      "vod_en": "zerifeisheng",
-      "vod_time": "2026-12-26 16:01:40",
-      "vod_remarks": "更新第26集",
-      "vod_play_from": "wjm3u8,ffm3u8,kcm3u8,okm3u8,sdm3u8,jinyingm3u8,lzm3u8,1080zyk"
-    },
-    {
-      "vod_id": 170938,
-      "vod_name": "光阴之外",
-      "type_id": 26,
-      "type_name": "国产动漫",
-      "vod_en": "guangyinzhiwai",
-      "vod_time": "2026-12-26 16:01:40",
-      "vod_remarks": "更新第54集",
-      "vod_play_from": "wjm3u8,lzm3u8,ffm3u8,1080zyk,jinyingm3u8,sdm3u8,kcm3u8,okm3u8"
-    },
-    {
-      "vod_id": 66421,
-      "vod_name": "炼气十万年",
-      "type_id": 26,
-      "type_name": "国产动漫",
-      "vod_en": "lianqishiwannian",
-      "vod_time": "2026-12-26 16:01:40",
-      "vod_remarks": "更新第406集",
-      "vod_play_from": "wjm3u8,jinyingm3u8,sdm3u8,lzm3u8,kcm3u8,ffm3u8,1080zyk,okm3u8"
-    },
-    {
-      "vod_id": 22527,
-      "vod_name": "我独自生活",
-      "type_id": 23,
-      "type_name": "日韩综艺",
-      "vod_en": "woduzishenghuo",
-      "vod_time": "2026-12-26 16:01:40",
-      "vod_remarks": "更新202230414",
-      "vod_play_from": "wjm3u8,sdm3u8,kcm3u8,jinyingm3u8,lzm3u8,ffm3u8,1080zyk,okm3u8"
-    },
-    {
-      "vod_id": 217557,
-      "vod_name": "重返你的球场",
-      "type_id": 15,
-      "type_name": "日韩剧",
-      "vod_en": "zhongfannideqiuchang",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第01集",
-      "vod_play_from": "1080zyk,wjm3u8,ffm3u8,kcm3u8,okm3u8,lzm3u8,sdm3u8"
-    },
-    {
-      "vod_id": 217372,
-      "vod_name": "明日乐园",
+      "vod_id": 217463,
+      "vod_name": "两个她",
       "type_id": 13,
       "type_name": "国产剧",
-      "vod_en": "mingrileyuan",
-      "vod_time": "2026-12-26 16:01:39",
+      "vod_en": "lianggeta",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新第20集",
+      "vod_play_from": "wjm3u8,ffm3u8,1080zyk,hnm3u8,kcm3u8,okm3u8,lzm3u8,jinyingm3u8,sdm3u8"
+    },
+    {
+      "vod_id": 217348,
+      "vod_name": "紫色大丽花",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "zisedalihua",
+      "vod_time": "2026-12-27 17:01:25",
       "vod_remarks": "更新第06集",
-      "vod_play_from": "lzm3u8,ffm3u8,wjm3u8,hnm3u8,kcm3u8,okm3u8,1080zyk,jinyingm3u8,sdm3u8"
+      "vod_play_from": "lzm3u8,wjm3u8,ffm3u8,kcm3u8,okm3u8,1080zyk,jinyingm3u8,sdm3u8,hnm3u8"
     },
     {
       "vod_id": 217346,
@@ -102,109 +162,49 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "tingjiannideai",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "第20集",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新第24集",
       "vod_play_from": "lzm3u8,wjm3u8,ffm3u8,kcm3u8,okm3u8,1080zyk,jinyingm3u8,sdm3u8,hnm3u8"
     },
     {
-      "vod_id": 216725,
-      "vod_name": "游戏卡还能这样?",
-      "type_id": 23,
-      "type_name": "日韩综艺",
-      "vod_en": "youxikahuannengzheyang",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第02集",
-      "vod_play_from": "lzm3u8,wjm3u8,ffm3u8,1080zyk,kcm3u8,okm3u8,sdm3u8"
-    },
-    {
-      "vod_id": 216719,
-      "vod_name": "猎心计划",
+      "vod_id": 217307,
+      "vod_name": "帝心难藏",
       "type_id": 13,
       "type_name": "国产剧",
-      "vod_en": "liexinjihua",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第03集",
-      "vod_play_from": "1080zyk,wjm3u8,ffm3u8,kcm3u8,okm3u8,sdm3u8,jinyingm3u8,hnm3u8,lzm3u8"
+      "vod_en": "dixinnancang",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新第12集",
+      "vod_play_from": "wjm3u8,ffm3u8,lzm3u8,kcm3u8,okm3u8,1080zyk,jinyingm3u8,sdm3u8,hnm3u8"
     },
     {
-      "vod_id": 216717,
-      "vod_name": "家族计划第二季",
-      "type_id": 15,
-      "type_name": "日韩剧",
-      "vod_en": "jiazujihuadierji",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第04集",
-      "vod_play_from": "1080zyk,wjm3u8,kcm3u8,okm3u8,lzm3u8,sdm3u8,ffm3u8,hnm3u8,jinyingm3u8"
-    },
-    {
-      "vod_id": 215914,
-      "vod_name": "梦响年代",
-      "type_id": 15,
-      "type_name": "日韩剧",
-      "vod_en": "mengxiangniandai",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第22集",
-      "vod_play_from": "1080zyk,ffm3u8,wjm3u8,kcm3u8,okm3u8,lzm3u8,sdm3u8,hnm3u8,jinyingm3u8"
-    },
-    {
-      "vod_id": 215783,
-      "vod_name": "刺灯",
+      "vod_id": 217134,
+      "vod_name": "八尾",
       "type_id": 13,
       "type_name": "国产剧",
-      "vod_en": "cideng",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第07集",
-      "vod_play_from": "1080zyk,hnm3u8,lzm3u8,ffm3u8,jinyingm3u8,wjm3u8,okm3u8,sdm3u8,kcm3u8"
+      "vod_en": "bawei",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新第15集",
+      "vod_play_from": "wjm3u8,ffm3u8,kcm3u8,okm3u8,lzm3u8,sdm3u8,1080zyk,hnm3u8,jinyingm3u8"
     },
     {
-      "vod_id": 215214,
-      "vod_name": "火旺",
-      "type_id": 26,
-      "type_name": "国产动漫",
-      "vod_en": "huowang",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第06集",
-      "vod_play_from": "okm3u8,lzm3u8,wjm3u8,ffm3u8,kcm3u8,1080zyk,sdm3u8,jinyingm3u8"
+      "vod_id": 217034,
+      "vod_name": "金潮",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "jinchao",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新第14集",
+      "vod_play_from": "wjm3u8,okm3u8,hnm3u8,ffm3u8,kcm3u8,lzm3u8,sdm3u8,jinyingm3u8,1080zyk"
     },
     {
-      "vod_id": 215110,
-      "vod_name": "脱衣舞俱乐部第三季",
-      "type_id": 25,
-      "type_name": "欧美综艺",
-      "vod_en": "tuoyiwujulebudisanji",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第05集",
-      "vod_play_from": "wjm3u8,1080zyk,jinyingm3u8,hnm3u8,lzm3u8,kcm3u8,sdm3u8,okm3u8"
-    },
-    {
-      "vod_id": 213413,
-      "vod_name": "好搭档2",
-      "type_id": 15,
-      "type_name": "日韩剧",
-      "vod_en": "haodadang2",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第11集",
-      "vod_play_from": "1080zyk,wjm3u8,ffm3u8,jinyingm3u8,hnm3u8,kcm3u8,okm3u8,lzm3u8,sdm3u8"
-    },
-    {
-      "vod_id": 213405,
-      "vod_name": "黄蜂第四季",
-      "type_id": 16,
-      "type_name": "欧美剧",
-      "vod_en": "huangfengdisiji",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新第06集",
-      "vod_play_from": "1080zyk,wjm3u8,ffm3u8,kcm3u8,okm3u8,jinyingm3u8,sdm3u8,hnm3u8,lzm3u8"
-    },
-    {
-      "vod_id": 213390,
-      "vod_name": "中国唱将2026",
-      "type_id": 31,
-      "type_name": "大陆综艺",
-      "vod_en": "zhongguochangjiang2026",
-      "vod_time": "2026-12-26 16:01:39",
-      "vod_remarks": "更新202620261218第5期",
-      "vod_play_from": "lzm3u8,1080zyk,wjm3u8,kcm3u8,okm3u8,sdm3u8,ffm3u8"
+      "vod_id": 216980,
+      "vod_name": "晋公的君团",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "jingongdejuntuan",
+      "vod_time": "2026-12-27 17:01:25",
+      "vod_remarks": "更新第15集",
+      "vod_play_from": "wjm3u8,ffm3u8,kcm3u8,sdm3u8,okm3u8,hnm3u8,1080zyk,jinyingm3u8,lzm3u8"
     }
   ],
   "class": [
