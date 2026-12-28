@@ -4,7 +4,7 @@
   "page": 1,
   "pagecount": 6104,
   "limit": "20",
-  "total": 122069,
+  "total": 122070,
   "list": [
     {
       "vod_id": 227819,
@@ -12,7 +12,7 @@
       "type_id": 13,
       "type_name": "大陆剧",
       "vod_en": "hepingjingyingjiayoutezhongbing",
-      "vod_time": "2026-12-27 17:00:06",
+      "vod_time": "2026-12-27 18:12:06",
       "vod_remarks": "第09集",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
@@ -23,7 +23,7 @@
       "type_id": 13,
       "type_name": "大陆剧",
       "vod_en": "lianggeta",
-      "vod_time": "2026-12-27 17:00:06",
+      "vod_time": "2026-12-27 18:12:06",
       "vod_remarks": "第20集已完结",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
@@ -34,7 +34,7 @@
       "type_id": 45,
       "type_name": "现代都市",
       "vod_en": "chunyegangdaojian",
-      "vod_time": "2026-12-27 17:00:04",
+      "vod_time": "2026-12-27 18:12:04",
       "vod_remarks": "全集完结",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
@@ -45,7 +45,7 @@
       "type_id": 37,
       "type_name": "大陆综艺",
       "vod_en": "wanwushengsheng",
-      "vod_time": "2026-12-27 17:00:04",
+      "vod_time": "2026-12-27 18:12:04",
       "vod_remarks": "第20261227期",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
@@ -56,7 +56,7 @@
       "type_id": 37,
       "type_name": "大陆综艺",
       "vod_en": "xianchufazaishuo",
-      "vod_time": "2026-12-27 17:00:04",
+      "vod_time": "2026-12-27 18:12:04",
       "vod_remarks": "先玩再说第4期",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
@@ -67,7 +67,7 @@
       "type_id": 45,
       "type_name": "现代都市",
       "vod_en": "jubenmeixienixindong",
-      "vod_time": "2026-12-27 17:00:03",
+      "vod_time": "2026-12-27 18:12:03",
       "vod_remarks": "全集完结",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
@@ -78,8 +78,63 @@
       "type_id": 50,
       "type_name": "脑洞悬疑",
       "vod_en": "chendongmeidegushipojiatiwochengyao",
-      "vod_time": "2026-12-27 17:00:03",
+      "vod_time": "2026-12-27 18:12:03",
       "vod_remarks": "全集完结",
+      "vod_play_from": "gsm3u8",
+      "vod_play_url": ""
+    },
+    {
+      "vod_id": 227905,
+      "vod_name": "夏日脱逃",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "xiarituotao",
+      "vod_time": "2026-12-27 18:12:02",
+      "vod_remarks": "第2集",
+      "vod_play_from": "gsm3u8",
+      "vod_play_url": ""
+    },
+    {
+      "vod_id": 227892,
+      "vod_name": "末世异境，序列超凡第一季",
+      "type_id": 52,
+      "type_name": "AI漫剧",
+      "vod_en": "moshiyijingxuliechaofandiyiji",
+      "vod_time": "2026-12-27 18:12:02",
+      "vod_remarks": "全集完结",
+      "vod_play_from": "gsm3u8",
+      "vod_play_url": ""
+    },
+    {
+      "vod_id": 227908,
+      "vod_name": "2026年KBS演艺大赏",
+      "type_id": 38,
+      "type_name": "日韩综艺",
+      "vod_en": "2026nianKBSyanyidashang",
+      "vod_time": "2026-12-27 18:00:02",
+      "vod_remarks": "第2部完结",
+      "vod_play_from": "gsm3u8",
+      "vod_play_url": ""
+    },
+    {
+      "vod_id": 227141,
+      "vod_name": "游戏卡还能这样",
+      "type_id": 38,
+      "type_name": "日韩综艺",
+      "vod_en": "youxikahuannengzheyang",
+      "vod_time": "2026-12-27 18:00:02",
+      "vod_remarks": "第2期",
+      "vod_play_from": "gsm3u8",
+      "vod_play_url": ""
+    },
+    {
+      "vod_id": 227137,
+      "vod_name": "她们的罪名",
+      "type_id": 13,
+      "type_name": "大陆剧",
+      "vod_en": "tamendezuiming",
+      "vod_time": "2026-12-27 17:06:02",
+      "vod_remarks": "第26集已完结",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
     },
@@ -102,28 +157,6 @@
       "vod_en": "mitanludeweixi2026shengdantebieji",
       "vod_time": "2026-12-27 17:00:02",
       "vod_remarks": "正片",
-      "vod_play_from": "gsm3u8",
-      "vod_play_url": ""
-    },
-    {
-      "vod_id": 227905,
-      "vod_name": "夏日脱逃",
-      "type_id": 14,
-      "type_name": "欧美剧",
-      "vod_en": "xiarituotao",
-      "vod_time": "2026-12-27 17:00:02",
-      "vod_remarks": "第2集",
-      "vod_play_from": "gsm3u8",
-      "vod_play_url": ""
-    },
-    {
-      "vod_id": 227892,
-      "vod_name": "末世异境，序列超凡第一季",
-      "type_id": 52,
-      "type_name": "AI漫剧",
-      "vod_en": "moshiyijingxuliechaofandiyiji",
-      "vod_time": "2026-12-27 17:00:02",
-      "vod_remarks": "全集完结",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""
     },
@@ -189,39 +222,6 @@
       "type_name": "AI漫剧",
       "vod_en": "yanhuozhaoxinjiadisanji",
       "vod_time": "2026-12-27 15:46:02",
-      "vod_remarks": "全集完结",
-      "vod_play_from": "gsm3u8",
-      "vod_play_url": ""
-    },
-    {
-      "vod_id": 227900,
-      "vod_name": "我开五金店，顾客却问我买航母第二季",
-      "type_id": 52,
-      "type_name": "AI漫剧",
-      "vod_en": "wokaiwujindiangukequewenwomaihangmudierji",
-      "vod_time": "2026-12-27 15:44:02",
-      "vod_remarks": "全集完结",
-      "vod_play_from": "gsm3u8",
-      "vod_play_url": ""
-    },
-    {
-      "vod_id": 227899,
-      "vod_name": "烟火照新家",
-      "type_id": 52,
-      "type_name": "AI漫剧",
-      "vod_en": "yanhuozhaoxinjia",
-      "vod_time": "2026-12-27 15:44:02",
-      "vod_remarks": "全集完结",
-      "vod_play_from": "gsm3u8",
-      "vod_play_url": ""
-    },
-    {
-      "vod_id": 227898,
-      "vod_name": "穿书后四闺蜜联手改命第二季",
-      "type_id": 52,
-      "type_name": "AI漫剧",
-      "vod_en": "chuanshuhousiguimilianshougaimingdierji",
-      "vod_time": "2026-12-27 15:42:02",
       "vod_remarks": "全集完结",
       "vod_play_from": "gsm3u8",
       "vod_play_url": ""

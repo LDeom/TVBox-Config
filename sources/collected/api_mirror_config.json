@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2026-12-27T09:04:03.533389+00:00",
+  "generated_at": "2026-12-28T10:00:40.412542+00:00",
   "sites": [
     {
       "key": "百度",
@@ -15,7 +15,7 @@
       "key": "量子",
       "name": "量子┃采集",
       "type": 0,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -24,7 +24,7 @@
       "key": "非凡",
       "name": "非凡┃采集",
       "type": 0,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -849,15 +849,6 @@
       "filterable": 1
     },
     {
-      "key": "裤佬线路 - 👖体育 [4d992935]",
-      "name": "裤佬线路 - 👖体育 [4d992935]",
-      "type": 0,
-      "api": "https://jsnzkpg.de5.net/t4.json?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "香雅情 - 🍊柚子资源 [99e23eb5]",
       "name": "香雅情 - 🍊柚子资源 [99e23eb5]",
       "type": 0,
@@ -1344,15 +1335,6 @@
       "filterable": 1
     },
     {
-      "key": "裤佬线路 - 👖体育",
-      "name": "裤佬线路 - 👖体育",
-      "type": 0,
-      "api": "https://jsnzkpg.de5.net/t4.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "裤佬线路 - 👖奈飞",
       "name": "裤佬线路 - 👖奈飞",
       "type": 0,
@@ -1518,10 +1500,10 @@
   "fallbacks": {
     "量子": [
       "https://cj.lziapi.com/api.php/provide/vod",
-      "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
+      "https://cj.lziapi.com/api.php/provide/vod/"
     ],
     "非凡": [
-      "http://cj.ffzyapi.com/api.php/provide/vod",
+      "http://ffzy.tv/api.php/provide/vod/",
       "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [

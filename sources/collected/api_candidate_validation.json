@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T09:04:03.411563+00:00",
+  "generated_at": "2026-12-28T10:00:40.266245+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 46,
-  "failed_config_count": 30,
-  "tested_vod_api_count": 98,
-  "valid_vod_api_count": 74,
+  "valid_config_count": 48,
+  "failed_config_count": 28,
+  "tested_vod_api_count": 99,
+  "valid_vod_api_count": 73,
   "new_manifest_entries": 0,
   "configs": [
     {
@@ -30,7 +30,7 @@
       "group": "无意云",
       "url": "https://yc.wya6.cn/wykj.php",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='yc.wya6.cn', port=443): Read timed out. (read timeout=4.0)"
+      "detail": "HTTP 456"
     },
     {
       "group": "饭太硬",
@@ -150,7 +150,7 @@
       "group": "集多",
       "url": "http://rihou.cc:88/demo.php",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7fd0fe34a6f0>, 'Connection to rihou.cc timed out."
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f668e6aa1b0>, 'Connection to rihou.cc timed out."
     },
     {
       "group": "集多",
@@ -162,7 +162,7 @@
       "group": "集多3线",
       "url": "http://rihou.cc:88/demoabc.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7fd0fe337350>, 'Connection to rihou.cc timed "
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f668e6a86e0>, 'Connection to rihou.cc timed "
     },
     {
       "group": "摸鱼",
@@ -335,8 +335,8 @@
     {
       "group": "凯弟3线",
       "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
-      "status": "配置读取失败",
-      "detail": "HTTP 429"
+      "status": "配置有效",
+      "site_count": 0
     },
     {
       "group": "时光",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7fd0fefbbcb0>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f668e6ab0b0>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -461,8 +461,8 @@
     {
       "group": "凯弟1线",
       "url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
-      "status": "配置读取失败",
-      "detail": "HTTP 429"
+      "status": "配置有效",
+      "site_count": 1
     }
   ],
   "endpoints": [
@@ -471,10 +471,9 @@
       "api": "https://jsnzkpg.de5.net/t4.json",
       "type": "1",
       "group": "裤佬线路",
-      "status": "有效影视 JSON",
-      "http": 200,
-      "detail": "列表项目数≥11; 字段=vod_id,vod_name,vod_pic",
-      "valid": true
+      "status": "请求失败",
+      "detail": "域名解析或 URL 校验失败：[Errno -5] No address associated with hostname",
+      "valid": false
     },
     {
       "name": "👖奈飞",
@@ -948,7 +947,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 456396094275 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 703123511084 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -988,7 +987,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 218860719466 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 821334265607 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1427,6 +1426,15 @@
       "http": 200,
       "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
       "valid": true
+    },
+    {
+      "name": "🎡️┃乐乐┃影视",
+      "api": "https://leshizyapi.com/api.php/provide/vod/at/json/",
+      "type": "1",
+      "group": "凯弟1线",
+      "status": "请求失败",
+      "detail": "域名解析或 URL 校验失败：[Errno -2] Name or service not known",
+      "valid": false
     }
   ],
   "safety": "只追加真实请求返回有效影视 JSON/XML 列表的 API；配置仅作数据解析，不执行任何代码；不复制参考配置。"

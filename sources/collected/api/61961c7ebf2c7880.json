@@ -4,116 +4,146 @@
   "page": 1,
   "pagecount": 4269,
   "limit": "20",
-  "total": 85363,
+  "total": 85371,
   "list": [
     {
-      "vod_id": 81059,
-      "vod_name": "夜樱家的大作战第2季",
-      "type_id": 30,
-      "type_name": "日韩动漫",
-      "vod_en": "yeyingjiadedazuozhandi2ji",
-      "vod_time": "2026-12-27 16:41:17",
-      "vod_remarks": "更新至第24集",
+      "vod_id": 76330,
+      "vod_name": "陈鲁豫·慢谈",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "chenluyumantan",
+      "vod_time": "2026-12-28 18:00:08",
+      "vod_remarks": "更新至31期",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
-      "vod_id": 62935,
-      "vod_name": "我被困在同一天一千年动态漫",
+      "vod_id": 75404,
+      "vod_name": "百家讲坛",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "baijiajiangtan",
+      "vod_time": "2026-12-28 17:59:06",
+      "vod_remarks": "更新至20261228期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 25023,
+      "vod_name": "第三调解室",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "disandiaojieshi",
+      "vod_time": "2026-12-28 17:58:41",
+      "vod_remarks": "更新至20261228期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 12272,
+      "vod_name": "J Music",
+      "type_id": 26,
+      "type_name": "港台综艺",
+      "vod_en": "JMusic",
+      "vod_time": "2026-12-28 17:58:16",
+      "vod_remarks": "更新至138期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 12055,
+      "vod_name": "综艺大集合",
+      "type_id": 26,
+      "type_name": "港台综艺",
+      "vod_en": "zongyidajihe",
+      "vod_time": "2026-12-28 17:57:52",
+      "vod_remarks": "更新至20261227期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 12348,
+      "vod_name": "全知干预视角",
+      "type_id": 27,
+      "type_name": "日韩综艺",
+      "vod_en": "quanzhiganyushijiao",
+      "vod_time": "2026-12-28 17:57:30",
+      "vod_remarks": "更新至20261226期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 8911,
+      "vod_name": "Running Man",
+      "type_id": 27,
+      "type_name": "日韩综艺",
+      "vod_en": "Running Man",
+      "vod_time": "2026-12-28 17:57:07",
+      "vod_remarks": "更新至20261227期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 8916,
+      "vod_name": "我家的熊孩子",
+      "type_id": 27,
+      "type_name": "日韩综艺",
+      "vod_en": "wojiadexionghaizi",
+      "vod_time": "2026-12-28 17:56:40",
+      "vod_remarks": "更新至20261227期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85571,
+      "vod_name": "温特沃斯：中途之家",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "wentewosizhongtuzhijia",
+      "vod_time": "2026-12-28 14:54:06",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85867,
+      "vod_name": "我的曼啊：2026圣诞特别篇",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "wodemana2026shengdantebiepian",
+      "vod_time": "2026-12-28 14:19:39",
+      "vod_remarks": "更新至第01集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85535,
+      "vod_name": "暮光公馆",
+      "type_id": 16,
+      "type_name": "欧美剧",
+      "vod_en": "muguanggongguan",
+      "vod_time": "2026-12-28 14:01:51",
+      "vod_remarks": "更新至第04集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 83199,
+      "vod_name": "家庭关系证明书",
+      "type_id": 15,
+      "type_name": "韩国剧",
+      "vod_en": "jiatingguanxizhengmingshu",
+      "vod_time": "2026-12-28 13:59:42",
+      "vod_remarks": "更新至第109集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 10798,
+      "vod_name": "逆天至尊",
       "type_id": 29,
       "type_name": "国产动漫",
-      "vod_en": "wobeikunzaitongyitianyiqianniandongtaimanhua",
-      "vod_time": "2026-12-27 14:32:24",
-      "vod_remarks": "更新至第336集",
+      "vod_en": "nitianzhizun",
+      "vod_time": "2026-12-28 13:51:24",
+      "vod_remarks": "更新至第579集",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
-      "vod_id": 85577,
-      "vod_name": "喜人奇妙夜3",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "xirenqimiaoye3",
-      "vod_time": "2026-12-27 13:28:05",
-      "vod_remarks": "更新至20261227(第3期展演版)",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 84202,
-      "vod_name": "打歌2026·X舞台",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "dage2026Xwutai",
-      "vod_time": "2026-12-27 13:27:31",
-      "vod_remarks": "更新至20261227(上班直播第15期)",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 12159,
-      "vod_name": "综艺玩很大",
-      "type_id": 26,
-      "type_name": "港台综艺",
-      "vod_en": "zongyiwanhenda",
-      "vod_time": "2026-12-27 13:20:45",
-      "vod_remarks": "更新至20261226期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 12255,
-      "vod_name": "天才冲冲冲",
-      "type_id": 26,
-      "type_name": "港台综艺",
-      "vod_en": "tiancaichongchongchong",
-      "vod_time": "2026-12-27 13:19:15",
-      "vod_remarks": "更新至20261226期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 12153,
-      "vod_name": "综艺一级棒",
-      "type_id": 26,
-      "type_name": "港台综艺",
-      "vod_en": "zongyiyijibang",
-      "vod_time": "2026-12-27 13:18:51",
-      "vod_remarks": "更新至130期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85823,
-      "vod_name": "两个她",
+      "vod_id": 85866,
+      "vod_name": "双妆缘",
       "type_id": 13,
       "type_name": "国产剧",
-      "vod_en": "lianggeta",
-      "vod_time": "2026-12-27 13:18:04",
-      "vod_remarks": "已完结",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85846,
-      "vod_name": "团结大会",
-      "type_id": 27,
-      "type_name": "日韩综艺",
-      "vod_en": "tuanjiedahui",
-      "vod_time": "2026-12-27 13:06:52",
-      "vod_remarks": "已完结",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 12254,
-      "vod_name": "闲着干嘛呢",
-      "type_id": 27,
-      "type_name": "日韩综艺",
-      "vod_en": "xianzhuoganmane",
-      "vod_time": "2026-12-27 13:06:23",
-      "vod_remarks": "更新至20261226期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85753,
-      "vod_name": "她的引力",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "tadeyinli",
-      "vod_time": "2026-12-27 13:04:25",
-      "vod_remarks": "更新至第15集",
+      "vod_en": "shuangzhuangyuan",
+      "vod_time": "2026-12-28 13:42:03",
+      "vod_remarks": "更新至第21集",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
@@ -122,8 +152,38 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "jingongdejuntuan",
-      "vod_time": "2026-12-27 12:52:56",
-      "vod_remarks": "更新至第15集",
+      "vod_time": "2026-12-28 13:25:03",
+      "vod_remarks": "更新至第24集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85532,
+      "vod_name": "微醺大饭店1980s",
+      "type_id": 21,
+      "type_name": "台湾剧",
+      "vod_en": "weixundafandian1980s",
+      "vod_time": "2026-12-28 13:16:58",
+      "vod_remarks": "更新至第08集",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85862,
+      "vod_name": "请原地结婚",
+      "type_id": 25,
+      "type_name": "大陆综艺",
+      "vod_en": "qingyuandijiehun",
+      "vod_time": "2026-12-28 13:13:12",
+      "vod_remarks": "更新至20261228期",
+      "vod_play_from": "jjzy,jjm3u8"
+    },
+    {
+      "vod_id": 85753,
+      "vod_name": "她的引力",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "tadeyinli",
+      "vod_time": "2026-12-28 12:47:16",
+      "vod_remarks": "更新至第17集",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
@@ -132,38 +192,8 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "dixinnancang",
-      "vod_time": "2026-12-27 12:52:04",
-      "vod_remarks": "更新至第12集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 84377,
-      "vod_name": "现在就出发第四季",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "xianzaijiuchufadisiji",
-      "vod_time": "2026-12-27 12:43:30",
-      "vod_remarks": "更新至20261227期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85857,
-      "vod_name": "万相之王",
-      "type_id": 29,
-      "type_name": "国产动漫",
-      "vod_en": "wanxiangzhiwang",
-      "vod_time": "2026-12-27 12:39:46",
-      "vod_remarks": "更新至第03集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85648,
-      "vod_name": "北派笔记第二季",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "beipaibijidierji",
-      "vod_time": "2026-12-27 12:35:45",
-      "vod_remarks": "更新至第28集",
+      "vod_time": "2026-12-28 12:41:06",
+      "vod_remarks": "更新至第13集",
       "vod_play_from": "jjzy,jjm3u8"
     },
     {
@@ -172,38 +202,8 @@
       "type_id": 13,
       "type_name": "国产剧",
       "vod_en": "jinchao",
-      "vod_time": "2026-12-27 12:31:48",
-      "vod_remarks": "更新至第14集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85814,
-      "vod_name": "一年一度笑声大会",
-      "type_id": 25,
-      "type_name": "大陆综艺",
-      "vod_en": "yinianyiduxiaoshengdahui",
-      "vod_time": "2026-12-27 12:31:45",
-      "vod_remarks": "更新至20261227期",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85818,
-      "vod_name": "和平精英：加油特种兵",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "hepingjingyingjiayoutezhongbing",
-      "vod_time": "2026-12-27 12:31:24",
-      "vod_remarks": "更新至第09集",
-      "vod_play_from": "jjzy,jjm3u8"
-    },
-    {
-      "vod_id": 85678,
-      "vod_name": "隐瞒之事2026",
-      "type_id": 13,
-      "type_name": "国产剧",
-      "vod_en": "yinmanzhishi2026",
-      "vod_time": "2026-12-27 12:29:04",
-      "vod_remarks": "更新至第16集",
+      "vod_time": "2026-12-28 12:37:36",
+      "vod_remarks": "更新至第15集",
       "vod_play_from": "jjzy,jjm3u8"
     }
   ],
