@@ -1,0 +1,96 @@
+{
+  "class": [
+    {
+      "type_id": "pinned",
+      "type_name": "✈️TG频道@stymei"
+    },
+    {
+      "type_id": "league_孟加拉杯",
+      "type_name": "孟加拉杯"
+    },
+    {
+      "type_id": "league_澳NBL",
+      "type_name": "澳NBL"
+    },
+    {
+      "type_id": "league_澳女篮",
+      "type_name": "澳女篮"
+    },
+    {
+      "type_id": "league_澳超",
+      "type_name": "澳超"
+    },
+    {
+      "type_id": "replay_all",
+      "type_name": "📺 赛事回放"
+    }
+  ],
+  "list": [
+    {
+      "vod_id": "pinned_1",
+      "vod_name": "☁️官网jsnzkpg.com",
+      "vod_pic": "https://jsnz.pages.dev/f/5ab7e916.gif",
+      "vod_remarks": "置顶🔥"
+    },
+    {
+      "vod_id": "L3",
+      "vod_name": "孟加拉杯 MSPCC城市 vs 达卡流浪者 - 直播3",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/84a37b8347957f306e9ed8f5dcf67a63.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L4",
+      "vod_name": "孟加拉杯 孟加拉国警察 vs 阿安姆巴格 - 直播4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb91ecdc44c2c2e09418c0f7885bb4c0.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L2",
+      "vod_name": "孟加拉杯 巴斯顺达拉国王 vs PWD体育 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/71ad43cfe708d7cbb859872753b71604.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L208",
+      "vod_name": "孟加拉杯 巴斯顺达拉国王 vs PWD体育 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/71ad43cfe708d7cbb859872753b71604.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L7",
+      "vod_name": "澳NBL 悉尼国王 vs 墨尔本联 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L211",
+      "vod_name": "澳NBL 悉尼国王 vs 墨尔本联 - 原声7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L823",
+      "vod_name": "澳NBL 悉尼国王 vs 墨尔本联 - 高清7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L6",
+      "vod_name": "澳女篮 南区飞人女篮 vs 汤斯维尔火力女篮 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L207",
+      "vod_name": "澳女篮 南区飞人女篮 vs 汤斯维尔火力女篮 - 原声3",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L822",
+      "vod_name": "澳女篮 南区飞人女篮 vs 汤斯维尔火力女篮 - 高清6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_remarks": "直播中"
+    }
+  ]
+}

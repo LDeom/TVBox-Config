@@ -3184,8 +3184,22 @@
       "sources": [
         "apilinks.txt"
       ]
+    },
+    {
+      "key": "裤佬线路 - 👖体育",
+      "name": "裤佬线路 - 👖体育",
+      "type": 0,
+      "api": "https://ty.jsnzkpg.de5.net/t4.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "source_file": "apilinks.txt",
+      "source_line": 168,
+      "sources": [
+        "apilinks.txt"
+      ]
     }
   ],
-  "count": 198,
-  "generated_at": "2026-12-28T10:00:40.412542+00:00"
+  "count": 199,
+  "generated_at": "2026-12-29T09:47:35.224067+00:00"
 }

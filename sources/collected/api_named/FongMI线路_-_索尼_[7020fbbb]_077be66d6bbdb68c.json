@@ -2,198 +2,38 @@
   "code": 1,
   "msg": "数据列表",
   "page": 1,
-  "pagecount": 7612,
+  "pagecount": 7615,
   "limit": "20",
-  "total": 152228,
+  "total": 152284,
   "list": [
     {
-      "vod_id": 162831,
-      "vod_name": "12月28日 26-27赛季NBA常规赛 老鹰VS马刺",
+      "vod_id": 162888,
+      "vod_name": "12月29日 26-27赛季NBA常规赛 鹈鹕VS猛龙",
       "type_id": 49,
       "type_name": "篮球",
-      "vod_en": "12yue28ri2627saijiNBAchangguisailaoyingVSmaci",
-      "vod_time": "2026-12-28 17:37:54",
+      "vod_en": "12yue29ri2627saijiNBAchangguisaitihuVSmenglong",
+      "vod_time": "2026-12-29 17:42:46",
       "vod_remarks": "HD",
       "vod_play_from": "snm3u8"
     },
     {
-      "vod_id": 162830,
-      "vod_name": "12月28日 26-27赛季NBA常规赛 灰熊VS湖人",
+      "vod_id": 162887,
+      "vod_name": "12月29日 26-27赛季NBA常规赛 骑士VS凯尔特人",
       "type_id": 49,
       "type_name": "篮球",
-      "vod_en": "12yue28ri2627saijiNBAchangguisaihuixiongVShuren",
-      "vod_time": "2026-12-28 17:37:43",
+      "vod_en": "12yue29ri2627saijiNBAchangguisaiqishiVSkaierteren",
+      "vod_time": "2026-12-29 17:42:31",
       "vod_remarks": "HD",
       "vod_play_from": "snm3u8"
     },
     {
-      "vod_id": 162829,
-      "vod_name": "12月28日 26-27赛季NBA常规赛 森林狼VS勇士",
+      "vod_id": 162886,
+      "vod_name": "12月29日 26-27赛季NBA常规赛 勇士VS太阳",
       "type_id": 49,
       "type_name": "篮球",
-      "vod_en": "12yue28ri2627saijiNBAchangguisaisenlinlangVSyongshi",
-      "vod_time": "2026-12-28 17:37:31",
+      "vod_en": "12yue29ri2627saijiNBAchangguisaiyongshiVStaiyang",
+      "vod_time": "2026-12-29 17:42:19",
       "vod_remarks": "HD",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162828,
-      "vod_name": "12月28日 26-27赛季NBA常规赛 76人VS快船",
-      "type_id": 49,
-      "type_name": "篮球",
-      "vod_en": "12yue28ri2627saijiNBAchangguisai76renVSkuaichuan",
-      "vod_time": "2026-12-28 17:37:19",
-      "vod_remarks": "HD",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162827,
-      "vod_name": "拜见岳父大人4",
-      "type_id": 7,
-      "type_name": "喜剧片",
-      "vod_en": "baijianyuefudaren4",
-      "vod_time": "2026-12-28 15:58:19",
-      "vod_remarks": "HD中字",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162815,
-      "vod_name": "此间婚意",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "cijianhunyi",
-      "vod_time": "2026-12-28 15:30:26",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162818,
-      "vod_name": "第一面钟情",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "diyimianzhongqing",
-      "vod_time": "2026-12-28 15:29:46",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162823,
-      "vod_name": "追妻，我要拿大结果",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "zhuiqiwoyaonadajieguo",
-      "vod_time": "2026-12-28 15:29:31",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162822,
-      "vod_name": "赴一场心动，就现在",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "fuyichangxindongjiuxianzai",
-      "vod_time": "2026-12-28 15:29:06",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162819,
-      "vod_name": "绝品保镖",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "juepinbaobiao",
-      "vod_time": "2026-12-28 15:28:52",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162826,
-      "vod_name": "黑莲花觉醒归来，冷面战神他又爱了",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "heilianhuajuexingguilailengmianzhanshentayouailiao",
-      "vod_time": "2026-12-28 15:28:36",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162825,
-      "vod_name": "青梅死对头成我合法老公",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "qingmeisiduitouchengwohefalaogong",
-      "vod_time": "2026-12-28 15:28:13",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162824,
-      "vod_name": "野骨归皎",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "yeguguijiao",
-      "vod_time": "2026-12-28 15:27:55",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162821,
-      "vod_name": "荒年神农娘：我靠系统养全村",
-      "type_id": 67,
-      "type_name": "年代穿越",
-      "vod_en": "huangnianshennongniangwokaoxitongyangquancun",
-      "vod_time": "2026-12-28 15:27:30",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162820,
-      "vod_name": "肆意温柔，与你岁岁朝夕",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "siyiwenrouyunisuisuichaoxi",
-      "vod_time": "2026-12-28 15:27:14",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162817,
-      "vod_name": "玄剑",
-      "type_id": 69,
-      "type_name": "现代都市",
-      "vod_en": "xuanjian",
-      "vod_time": "2026-12-28 15:26:57",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162814,
-      "vod_name": "末世悍女在七零：灵泉空间护全家",
-      "type_id": 67,
-      "type_name": "年代穿越",
-      "vod_en": "moshihannvzaiqilinglingquankongjianhuquanjia",
-      "vod_time": "2026-12-28 15:26:09",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162813,
-      "vod_name": "暗恋贺先生的姜小姐",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "anlianhexianshengdejiangxiaojie",
-      "vod_time": "2026-12-28 15:25:53",
-      "vod_remarks": "全集",
-      "vod_play_from": "snm3u8"
-    },
-    {
-      "vod_id": 162816,
-      "vod_name": "清枝入怀",
-      "type_id": 64,
-      "type_name": "女频恋爱",
-      "vod_en": "qingzhiruhuai",
-      "vod_time": "2026-12-28 15:25:35",
-      "vod_remarks": "全集",
       "vod_play_from": "snm3u8"
     },
     {
@@ -202,8 +42,168 @@
       "type_id": 25,
       "type_name": "大陆综艺",
       "vod_en": "disandiaojieshi",
-      "vod_time": "2026-12-28 15:09:54",
-      "vod_remarks": "更新至20261228期",
+      "vod_time": "2026-12-29 16:44:55",
+      "vod_remarks": "更新至20261229期",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162884,
+      "vod_name": "沙海密藏",
+      "type_id": 6,
+      "type_name": "动作片",
+      "vod_en": "shahaimicang",
+      "vod_time": "2026-12-29 16:44:42",
+      "vod_remarks": "HD国语",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162885,
+      "vod_name": "剑侠情缘之破天噬",
+      "type_id": 8,
+      "type_name": "爱情片",
+      "vod_en": "jianxiaqingyuanzhipotianshi",
+      "vod_time": "2026-12-29 16:44:18",
+      "vod_remarks": "HD国语",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 161312,
+      "vod_name": "伦敦只有谋杀第六季",
+      "type_id": 14,
+      "type_name": "欧美剧",
+      "vod_en": "lundunzhiyoumoushadiliuji",
+      "vod_time": "2026-12-29 14:40:02",
+      "vod_remarks": "更新至06集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162214,
+      "vod_name": "晋公的君团",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "jingongdejuntuan",
+      "vod_time": "2026-12-29 13:21:33",
+      "vod_remarks": "全24集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162883,
+      "vod_name": "渡君成凰",
+      "type_id": 13,
+      "type_name": "国产剧",
+      "vod_en": "dujunchenghuang",
+      "vod_time": "2026-12-29 13:21:06",
+      "vod_remarks": "更新至08集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 159351,
+      "vod_name": "契约婚姻",
+      "type_id": 26,
+      "type_name": "日韩综艺",
+      "vod_en": "qiyuehunyin",
+      "vod_time": "2026-12-29 13:09:13",
+      "vod_remarks": "更新至14期",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162882,
+      "vod_name": "师承家学，困厄自消",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "shichengjiaxuekunezixiao",
+      "vod_time": "2026-12-29 12:58:32",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162881,
+      "vod_name": "工科生的金殿复试",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "gongkeshengdejindianfushi",
+      "vod_time": "2026-12-29 12:58:19",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162880,
+      "vod_name": "少女魔丸：我比比格还能闯祸5",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "shaonvmowanwobibigehuannengchuanghuo5",
+      "vod_time": "2026-12-29 12:58:07",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162879,
+      "vod_name": "小师妹之气运本身第二季",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "xiaoshimeizhiqiyunbenshendierji",
+      "vod_time": "2026-12-29 12:57:48",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162878,
+      "vod_name": "小孩哥八岁烤鹅腿第三季",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "xiaohaigebasuikaoetuidisanji",
+      "vod_time": "2026-12-29 12:57:36",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162877,
+      "vod_name": "寻踪乾天圣迹，驰援极北防线第四季",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "xunzongqiantianshengjichiyuanjibeifangxiandisiji",
+      "vod_time": "2026-12-29 12:57:17",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162876,
+      "vod_name": "寻妻路上哪来桃花第二季",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "xunqilushangnalaitaohuadierji",
+      "vod_time": "2026-12-29 12:56:59",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162875,
+      "vod_name": "寒门奶爸：砸开冰河养仨娃第三季",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "hanmennaibazakaibingheyangsawadisanji",
+      "vod_time": "2026-12-29 12:56:41",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162874,
+      "vod_name": "家有佳人不对劲，她也来自异乡",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "jiayoujiarenbuduijintayelaiziyixiang",
+      "vod_time": "2026-12-29 12:56:28",
+      "vod_remarks": "全集",
+      "vod_play_from": "snm3u8"
+    },
+    {
+      "vod_id": 162873,
+      "vod_name": "婚后娇养，偏执大佬的掌心宠第三季",
+      "type_id": 76,
+      "type_name": "漫剧",
+      "vod_en": "hunhoujiaoyangpianzhidalaodezhangxinchongdisanji",
+      "vod_time": "2026-12-29 12:56:16",
+      "vod_remarks": "全集",
       "vod_play_from": "snm3u8"
     }
   ],

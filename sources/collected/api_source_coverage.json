@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:01:04.014540+00:00",
+  "generated_at": "2026-12-29T09:47:58.458918+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "reference_file": "api_list.json",
   "comparison_scope": "metadata_only_no_endpoint_requests",
@@ -7,8 +7,8 @@
   "reference_group_count": 71,
   "reference_mirror_group_count": 6,
   "reference_unique_url_count": 76,
-  "local_api_index_unique_url_count": 198,
-  "local_explicit_manifest_unique_url_count": 154,
+  "local_api_index_unique_url_count": 199,
+  "local_explicit_manifest_unique_url_count": 155,
   "covered_reference_url_count": 0,
   "uncovered_reference_url_count": 76,
   "candidate_group_count": 71,
