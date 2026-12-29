@@ -43,6 +43,7 @@ FongMI线路 - 索尼 [7020fbbb]|sources/collected/api_backups/portable/FongMI�
 宝盒 - 速播┃资源 [596b7ce0]|sources/collected/api_backups/portable/宝盒_-_速播┃资源_[596b7ce0]_ea92cef01a676163.json|https://subocj.com/api.php/provide/vod/?ac=list
 宝盒 - 天涯┃影视 [ef2e8123]|sources/collected/api_backups/portable/宝盒_-_天涯┃影视_[ef2e8123]_3900b5d06e0837e6.json|https://tyyszyapi.com/api.php/provide/vod?ac=list
 宝盒 - 极速┃零一 [f3d2cb13]|sources/collected/api_backups/portable/宝盒_-_极速┃零一_[f3d2cb13]_e7184ed3a7e81b78.json|https://ww96.taiee.xyz/api.php/provide/vod/?ac=list
+小马 - 影视 建安 [8661fe83]|sources/collected/api_backups/portable/小马_-_影视_建安_[8661fe83]_fff1eda8bafc8c89.json|http://154.219.117.232:9981/jacloudapi.php/provide/vod?ac=list
 小马 - 新浪资源(切) [6c6c1935]|sources/collected/api_backups/portable/小马_-_新浪资源(切)_[6c6c1935]_ada7f5297b9f79a1.json|http://api.xinlangapi.com/xinlangapi.php/provide/vod/?ac=list
 小马 - 影视 电影天堂 [9ff49627]|sources/collected/api_backups/portable/小马_-_影视_电影天堂_[9ff49627]_bdcc26f31bdd4453.json|http://caiji.dyttzyapi.com/api.php/provide/vod?ac=list
 小马 - 影视 非凡[直连] [ef65b4d8]|sources/collected/api_backups/portable/小马_-_影视_非凡[直连]_[ef65b4d8]_b3fc2f84fddc6c83.json|http://ffzy.tv/api.php/provide/vod/?ac=list
