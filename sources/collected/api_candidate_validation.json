@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T09:47:34.904030+00:00",
+  "generated_at": "2026-12-30T09:38:50.206477+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 47,
-  "failed_config_count": 29,
+  "valid_config_count": 48,
+  "failed_config_count": 28,
   "tested_vod_api_count": 99,
   "valid_vod_api_count": 73,
-  "new_manifest_entries": 1,
+  "new_manifest_entries": 0,
   "configs": [
     {
       "group": "裤佬线路",
@@ -126,7 +126,7 @@
       "group": "小虎斑",
       "url": "http://hb.小虎斑.site:25252/仅供测试",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='103.205.254.65', port=25252): Max retries exceeded with url: /%C3%A4%C2%BB%C2%85%C3%A4%C2%BE%C2%9B%C3%A6%C2%B5%C2%8B%C3%A8%C2%AF%C2%95 (Caused by ConnectTimeoutError(<HTTPConnection(host='1"
+      "detail": "HTTP 404"
     },
     {
       "group": "王二小",
@@ -143,14 +143,14 @@
     {
       "group": "王二小",
       "url": "http://tvbox.王二小放牛娃.top",
-      "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='oss4liview.moji.com', port=80): Read timed out. (read timeout=7.0)"
+      "status": "配置有效",
+      "site_count": 0
     },
     {
       "group": "集多",
       "url": "http://rihou.cc:88/demo.php",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f3052c863c0>, 'Connection to rihou.cc timed out."
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f8888d4ba10>, 'Connection to rihou.cc timed out."
     },
     {
       "group": "集多",
@@ -162,7 +162,7 @@
       "group": "集多3线",
       "url": "http://rihou.cc:88/demoabc.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f3052c869f0>, 'Connection to rihou.cc timed "
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f8888d4a6c0>, 'Connection to rihou.cc timed "
     },
     {
       "group": "摸鱼",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f3052c87410>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f8888d105f0>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -948,7 +948,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 339273879937 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 125510289465 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -988,7 +988,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 828433803241 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 196285239518 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1035,9 +1035,8 @@
       "api": "https://api.foxzyapi.com/api.php/provide/vod/?ac=list",
       "type": "1",
       "group": "心魔",
-      "status": "请求失败",
-      "detail": "HTTP 请求失败：SSLError: HTTPSConnectionPool(host='api.foxzyapi.com', port=443): Max retries exceeded with url: /api.php/provide/vod/?ac=list (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify fa",
-      "valid": false
+      "status": "HTTP失败",
+      "http": 401
     },
     {
       "name": "❤猫咪",
@@ -1226,7 +1225,7 @@
       "group": "clun",
       "status": "有效影视 JSON",
       "http": 200,
-      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
+      "detail": "列表项目数≥19; 字段=vod_id,vod_name,vod_pic",
       "valid": true
     },
     {

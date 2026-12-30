@@ -5,20 +5,24 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_孟加拉杯",
-      "type_name": "孟加拉杯"
+      "type_id": "league_柬杯",
+      "type_name": "柬杯"
     },
     {
       "type_id": "league_澳NBL",
       "type_name": "澳NBL"
     },
     {
-      "type_id": "league_澳女篮",
-      "type_name": "澳女篮"
-    },
-    {
       "type_id": "league_澳超",
       "type_name": "澳超"
+    },
+    {
+      "type_id": "league_泰联杯",
+      "type_name": "泰联杯"
+    },
+    {
+      "type_id": "league_越青锦U19",
+      "type_name": "越青锦U19"
     },
     {
       "type_id": "replay_all",
@@ -33,63 +37,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L3",
-      "vod_name": "孟加拉杯 MSPCC城市 vs 达卡流浪者 - 直播3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/84a37b8347957f306e9ed8f5dcf67a63.png",
+      "vod_id": "L25",
+      "vod_name": "柬杯 基里翁索森梅 vs 里非FC - 直播25",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/54ffd9342d725e6ee1b57e6821bb66cf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L4",
-      "vod_name": "孟加拉杯 孟加拉国警察 vs 阿安姆巴格 - 直播4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb91ecdc44c2c2e09418c0f7885bb4c0.png",
+      "vod_id": "L205",
+      "vod_name": "柬杯 基里翁索森梅 vs 里非FC - 原声1",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/54ffd9342d725e6ee1b57e6821bb66cf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L2",
-      "vod_name": "孟加拉杯 巴斯顺达拉国王 vs PWD体育 - 直播2",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/71ad43cfe708d7cbb859872753b71604.png",
+      "vod_id": "L841",
+      "vod_name": "柬杯 基里翁索森梅 vs 里非FC - 高清25",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/54ffd9342d725e6ee1b57e6821bb66cf.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L208",
-      "vod_name": "孟加拉杯 巴斯顺达拉国王 vs PWD体育 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/71ad43cfe708d7cbb859872753b71604.png",
+      "vod_id": "L26",
+      "vod_name": "泰联杯 大城府 vs 拉查武里 - 直播26",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1621e12d6cea8b501e00dd2219ae7e8a.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L7",
-      "vod_name": "澳NBL 悉尼国王 vs 墨尔本联 - 直播7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
+      "vod_id": "L206",
+      "vod_name": "泰联杯 大城府 vs 拉查武里 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1621e12d6cea8b501e00dd2219ae7e8a.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L211",
-      "vod_name": "澳NBL 悉尼国王 vs 墨尔本联 - 原声7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L823",
-      "vod_name": "澳NBL 悉尼国王 vs 墨尔本联 - 高清7",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/eba4bbba15054de591179e0001ab718b.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L6",
-      "vod_name": "澳女篮 南区飞人女篮 vs 汤斯维尔火力女篮 - 直播6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_id": "L5",
+      "vod_name": "澳NBL 布里斯班子弹 vs 阿德莱德36人 - 直播5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/80aa7ed27d9b9efbe7ac8b3d6e3798ef.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L207",
-      "vod_name": "澳女篮 南区飞人女篮 vs 汤斯维尔火力女篮 - 原声3",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_name": "澳NBL 布里斯班子弹 vs 阿德莱德36人 - 原声3",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/80aa7ed27d9b9efbe7ac8b3d6e3798ef.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L822",
-      "vod_name": "澳女篮 南区飞人女篮 vs 汤斯维尔火力女篮 - 高清6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2ff9ce351a3dbd71294d25fbc2206a14.png",
+      "vod_id": "L821",
+      "vod_name": "澳NBL 布里斯班子弹 vs 阿德莱德36人 - 高清5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/80aa7ed27d9b9efbe7ac8b3d6e3798ef.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L2",
+      "vod_name": "澳超 布里斯班狮吼 vs 珀斯光荣 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1963b39a28bc14ed984423858194208e.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L209",
+      "vod_name": "澳超 布里斯班狮吼 vs 珀斯光荣 - 原声5",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/1963b39a28bc14ed984423858194208e.png",
       "vod_remarks": "直播中"
     }
   ]
