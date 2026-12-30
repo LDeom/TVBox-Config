@@ -5,8 +5,8 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
-      "type_id": "league_巴西甲",
-      "type_name": "巴西甲"
+      "type_id": "league_NCAA",
+      "type_name": "NCAA"
     },
     {
       "type_id": "replay_all",
@@ -21,15 +21,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L208",
-      "vod_name": "巴西甲 克鲁塞罗 vs 弗拉门戈 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/34b73382aa564a1bbbd91140d1e4f143.png",
+      "vod_id": "L14",
+      "vod_name": "NCAA 东田纳西州立大学 vs 莫瑟尔 - 直播14",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/85d4406136d355270a0fd1757571fab4.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L205",
-      "vod_name": "巴西甲 米纳斯 vs 博塔弗戈 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/a57fc26c284481a12c3346c700d029aa.png",
+      "vod_id": "L214",
+      "vod_name": "NCAA 东田纳西州立大学 vs 莫瑟尔 - 原声10",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/85d4406136d355270a0fd1757571fab4.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L9",
+      "vod_name": "NCAA 北伊利诺大学 vs 杨斯镇州立 - 直播9",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/05cd07399cc1df7f4a44f490217bd731.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L206",
+      "vod_name": "NCAA 北伊利诺大学 vs 杨斯镇州立 - 原声2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/05cd07399cc1df7f4a44f490217bd731.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L12",
+      "vod_name": "NCAA 南加州大学 vs 普渡大学 - 直播12",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/931cc93830e14a18b426934f0714946b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L8",
+      "vod_name": "NCAA 圣约翰大学 vs 普罗维登斯学院 - 直播8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1205814a995a3af7483b1acff243691b.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L13",
+      "vod_name": "NCAA 弗尔曼大学 vs 弗吉尼亚军事学院 - 直播13",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fb17f220b691298a9e8cae0c84976bdf.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L213",
+      "vod_name": "NCAA 弗尔曼大学 vs 弗吉尼亚军事学院 - 原声9",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fb17f220b691298a9e8cae0c84976bdf.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L11",
+      "vod_name": "NCAA 田纳西理工大学 vs 威福德学院 - 直播11",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/59da4a9eef9f3c46f30931b22ccb7c51.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L210",
+      "vod_name": "NCAA 田纳西理工大学 vs 威福德学院 - 原声6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/59da4a9eef9f3c46f30931b22ccb7c51.png",
       "vod_remarks": "直播中"
     }
   ]
