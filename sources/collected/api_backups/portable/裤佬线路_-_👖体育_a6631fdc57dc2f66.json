@@ -9,6 +9,10 @@
       "type_name": "NCAA"
     },
     {
+      "type_id": "league_NBA",
+      "type_name": "NBA"
+    },
+    {
       "type_id": "replay_all",
       "type_name": "📺 赛事回放"
     }
@@ -21,63 +25,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L14",
-      "vod_name": "NCAA 东田纳西州立大学 vs 莫瑟尔 - 直播14",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/85d4406136d355270a0fd1757571fab4.png",
+      "vod_id": "L5",
+      "vod_name": "NBA 掘金 vs 森林狼 - 直播5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L214",
-      "vod_name": "NCAA 东田纳西州立大学 vs 莫瑟尔 - 原声10",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/85d4406136d355270a0fd1757571fab4.png",
+      "vod_id": "L208",
+      "vod_name": "NBA 掘金 vs 森林狼 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L9",
-      "vod_name": "NCAA 北伊利诺大学 vs 杨斯镇州立 - 直播9",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/05cd07399cc1df7f4a44f490217bd731.png",
+      "vod_id": "L821",
+      "vod_name": "NBA 掘金 vs 森林狼 - 高清5",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L206",
-      "vod_name": "NCAA 北伊利诺大学 vs 杨斯镇州立 - 原声2",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/05cd07399cc1df7f4a44f490217bd731.png",
+      "vod_id": "L6",
+      "vod_name": "NBA 篮网 vs 国王 - 直播6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L12",
-      "vod_name": "NCAA 南加州大学 vs 普渡大学 - 直播12",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/931cc93830e14a18b426934f0714946b.png",
+      "vod_id": "L2",
+      "vod_name": "NCAA 东北大学 vs 查尔斯顿大学 - 直播2",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/d6e4b917757e1e5da38558288566b629.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L8",
-      "vod_name": "NCAA 圣约翰大学 vs 普罗维登斯学院 - 直播8",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/1205814a995a3af7483b1acff243691b.png",
+      "vod_id": "L207",
+      "vod_name": "NCAA 东北大学 vs 查尔斯顿大学 - 原声3",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/d6e4b917757e1e5da38558288566b629.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L13",
-      "vod_name": "NCAA 弗尔曼大学 vs 弗吉尼亚军事学院 - 直播13",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fb17f220b691298a9e8cae0c84976bdf.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L213",
-      "vod_name": "NCAA 弗尔曼大学 vs 弗吉尼亚军事学院 - 原声9",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/fb17f220b691298a9e8cae0c84976bdf.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L11",
-      "vod_name": "NCAA 田纳西理工大学 vs 威福德学院 - 直播11",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/59da4a9eef9f3c46f30931b22ccb7c51.png",
+      "vod_id": "L7",
+      "vod_name": "NCAA 东南密苏里州立大学 vs 东伊利诺大学 - 直播7",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/211be35f9a2b6b104b03e4a19c4a1357.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L210",
-      "vod_name": "NCAA 田纳西理工大学 vs 威福德学院 - 原声6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/59da4a9eef9f3c46f30931b22ccb7c51.png",
+      "vod_name": "NCAA 东南密苏里州立大学 vs 东伊利诺大学 - 原声6",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/211be35f9a2b6b104b03e4a19c4a1357.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L8",
+      "vod_name": "NCAA 加州科大 vs 加州大学河滨分校 - 直播8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/43decda2fcf3e98f66dbe87285a20c23.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L212",
+      "vod_name": "NCAA 加州科大 vs 加州大学河滨分校 - 原声8",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/43decda2fcf3e98f66dbe87285a20c23.png",
       "vod_remarks": "直播中"
     }
   ]
