@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T09:38:50.206477+00:00",
+  "generated_at": "2026-12-31T09:39:16.127053+00:00",
   "reference_repository": "lubin776/tvbox-api-backup",
   "candidate_count": 76,
-  "valid_config_count": 48,
-  "failed_config_count": 28,
+  "valid_config_count": 45,
+  "failed_config_count": 31,
   "tested_vod_api_count": 99,
   "valid_vod_api_count": 73,
   "new_manifest_entries": 0,
@@ -150,7 +150,7 @@
       "group": "集多",
       "url": "http://rihou.cc:88/demo.php",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f8888d4ba10>, 'Connection to rihou.cc timed out."
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demo.php (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f198bcd9700>, 'Connection to rihou.cc timed out."
     },
     {
       "group": "集多",
@@ -162,7 +162,7 @@
       "group": "集多3线",
       "url": "http://rihou.cc:88/demoabc.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f8888d4a6c0>, 'Connection to rihou.cc timed "
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='rihou.cc', port=88): Max retries exceeded with url: /demoabc.json (Caused by ConnectTimeoutError(<HTTPConnection(host='rihou.cc', port=88) at 0x7f198bcb4500>, 'Connection to rihou.cc timed "
     },
     {
       "group": "摸鱼",
@@ -173,8 +173,8 @@
     {
       "group": "摸鱼",
       "url": "http://我不是.摸鱼儿.top",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='xn--ihqu10cn4c.xn--v4q818bf34b.top', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "摸鱼",
@@ -185,14 +185,14 @@
     {
       "group": "摸鱼",
       "url": "http://www.y456y.com",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='www.y456y.com', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "摸鱼",
       "url": "http://fish.y456y.com",
-      "status": "配置有效",
-      "site_count": 0
+      "status": "配置读取失败",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPConnectionPool(host='fish.y456y.com', port=80): Read timed out. (read timeout=7.0)"
     },
     {
       "group": "摸鱼4线",
@@ -240,7 +240,7 @@
       "group": "嗨哥魔改",
       "url": "https://api.hgyx.vip/hgyx.json",
       "status": "配置读取失败",
-      "detail": "Expecting value: line 12 column 4 (char 671)"
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='api.hgyx.vip', port=443): Read timed out. (read timeout=4.0)"
     },
     {
       "group": "讴歌",
@@ -420,7 +420,7 @@
       "group": "巧计线路",
       "url": "http://pandown.pro/tvbox/tvbox.json",
       "status": "配置读取失败",
-      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f8888d105f0>, 'Connection to pando"
+      "detail": "HTTP 请求失败：ConnectTimeout: HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /tvbox/tvbox.json (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x7f198bcecf20>, 'Connection to pando"
     },
     {
       "group": "欧歌4K",
@@ -473,7 +473,7 @@
       "group": "裤佬线路",
       "status": "有效影视 JSON",
       "http": 200,
-      "detail": "列表项目数≥11; 字段=vod_id,vod_name,vod_pic",
+      "detail": "列表项目数≥10; 字段=vod_id,vod_name,vod_pic",
       "valid": true
     },
     {
@@ -700,7 +700,7 @@
       "type": "1",
       "group": "宝盒",
       "status": "请求失败",
-      "detail": "HTTP 请求失败：ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "detail": "HTTP 请求失败：ReadTimeout: HTTPSConnectionPool(host='hong.hgyx.vip', port=443): Read timed out. (read timeout=4.0)",
       "valid": false
     },
     {
@@ -948,7 +948,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 125510289465 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 130867091679 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -988,7 +988,7 @@
       "group": "心魔",
       "status": "格式异常",
       "http": 200,
-      "detail": "<!-- 196285239518 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+      "detail": "<!-- 356650352963 --> <!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"utf-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
       "valid": false
     },
     {
@@ -1225,7 +1225,7 @@
       "group": "clun",
       "status": "有效影视 JSON",
       "http": 200,
-      "detail": "列表项目数≥19; 字段=vod_id,vod_name,vod_pic",
+      "detail": "列表项目数≥20; 字段=vod_id,vod_name,vod_pic",
       "valid": true
     },
     {

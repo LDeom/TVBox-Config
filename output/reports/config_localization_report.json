@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:39:19.091914+00:00",
+  "generated_at": "2026-12-31T09:39:44.999574+00:00",
   "repository": "LDeom/TVBox-Config",
   "source_policy": "仅读取 sources/configs/vod；原始配置不修改。LDeom 自有仓库依赖沿用原路径；公开第三方文件依赖缓存到 sources/dependencies/external/<host>/，每日校验后覆盖同一路径；不执行 JS/PY/JAR/NODE。",
   "config_count": 11,
@@ -794,7 +794,7 @@
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/mogg.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "HTTP 504"
     },
     {
       "source_config": "367.json",
@@ -806,43 +806,43 @@
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/lb.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "HTTP 504"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/zz.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "HTTP 504"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/yyds.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "HTTP 504"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/lj.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "HTTP 504"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/kf.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 60.0s"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/aliyunpansearch.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 60.0s"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/py/金牌影视.py",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 60.0s"
     },
     {
       "source_config": "367.json",
@@ -864,19 +864,19 @@
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/cctv.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 59.6s"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/py/河马短剧.py",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 59.6s"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/py/偷乐短剧.py",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 59.5s"
     },
     {
       "source_config": "367.json",
@@ -900,19 +900,19 @@
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/quarkShare.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 59.2s"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/aliShare.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 59.2s"
     },
     {
       "source_config": "367.json",
       "url": "http://我不是.摸鱼儿.top/json/ucShare.json",
       "status": "下载失败",
-      "detail": "HTTP 404"
+      "detail": "主机熔断中：我不是.摸鱼儿.top，冷却剩余约 58.9s"
     },
     {
       "source_config": "367.json",
