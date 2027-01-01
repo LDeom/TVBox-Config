@@ -5,16 +5,20 @@
       "type_name": "✈️TG频道@stymei"
     },
     {
+      "type_id": "league_孟加拉联",
+      "type_name": "孟加拉联"
+    },
+    {
+      "type_id": "league_日篮B1",
+      "type_name": "日篮B1"
+    },
+    {
       "type_id": "league_澳NBL",
       "type_name": "澳NBL"
     },
     {
-      "type_id": "league_澳女篮",
-      "type_name": "澳女篮"
-    },
-    {
-      "type_id": "league_澳超",
-      "type_name": "澳超"
+      "type_id": "league_缅甸联",
+      "type_name": "缅甸联"
     },
     {
       "type_id": "replay_all",
@@ -29,57 +33,63 @@
       "vod_remarks": "置顶🔥"
     },
     {
-      "vod_id": "L6",
-      "vod_name": "澳NBL 凯恩斯太攀蛇 vs 新西兰破坏者 - 直播6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L205",
-      "vod_name": "澳NBL 凯恩斯太攀蛇 vs 新西兰破坏者 - 原声1",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L822",
-      "vod_name": "澳NBL 凯恩斯太攀蛇 vs 新西兰破坏者 - 高清6",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png",
-      "vod_remarks": "直播中"
-    },
-    {
-      "vod_id": "L5",
-      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 本迪高精灵女篮 - 直播5",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
+      "vod_id": "L14",
+      "vod_name": "孟加拉联 孟加拉国警察 vs 巴斯顺达拉国王 - 直播14",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb91ecdc44c2c2e09418c0f7885bb4c0.png",
       "vod_remarks": "直播中"
     },
     {
       "vod_id": "L208",
-      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 本迪高精灵女篮 - 原声4",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
+      "vod_name": "孟加拉联 孟加拉国警察 vs 巴斯顺达拉国王 - 原声4",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/cb91ecdc44c2c2e09418c0f7885bb4c0.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L821",
-      "vod_name": "澳女篮 汤斯维尔火力女篮 vs 本迪高精灵女篮 - 高清5",
-      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/ce9b30c4d3c2015ecb7fbcbc91956078.png",
+      "vod_id": "L15",
+      "vod_name": "孟加拉联 法基拉普尔年轻人 vs 乔塔格拉姆城 - 直播15",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/522d6e9f4f1887c6c1f661fed1278127.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L1",
-      "vod_name": "澳超 中央海岸水手 vs 墨尔本城 - 直播1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/4295d4c9acc95550f5a4360f0ba0d93f.png",
+      "vod_id": "L215",
+      "vod_name": "孟加拉联 法基拉普尔年轻人 vs 乔塔格拉姆城 - 原声11",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/522d6e9f4f1887c6c1f661fed1278127.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L207",
-      "vod_name": "澳超 中央海岸水手 vs 墨尔本城 - 原声3",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/4295d4c9acc95550f5a4360f0ba0d93f.png",
+      "vod_id": "L17",
+      "vod_name": "孟加拉联 穆罕默德SC vs 兄弟联盟 - 直播17",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
       "vod_remarks": "直播中"
     },
     {
-      "vod_id": "L817",
-      "vod_name": "澳超 中央海岸水手 vs 墨尔本城 - 高清1",
-      "vod_pic": "https://cdn.sportnanoapi.com/football/team/4295d4c9acc95550f5a4360f0ba0d93f.png",
+      "vod_id": "L217",
+      "vod_name": "孟加拉联 穆罕默德SC vs 兄弟联盟 - 原声13",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/945908a6546987110c60eaf9cfef05ca.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L16",
+      "vod_name": "孟加拉联 阿安姆巴格 vs PWD体育 - 直播16",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/016fb750fedfb5b7ec7dc3843d7b8869.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L216",
+      "vod_name": "孟加拉联 阿安姆巴格 vs PWD体育 - 原声12",
+      "vod_pic": "https://cdn.sportnanoapi.com/football/team/016fb750fedfb5b7ec7dc3843d7b8869.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L11",
+      "vod_name": "日篮B1 东京电击 vs 群马雷鹤 - 直播11",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png",
+      "vod_remarks": "直播中"
+    },
+    {
+      "vod_id": "L214",
+      "vod_name": "日篮B1 东京电击 vs 群马雷鹤 - 原声10",
+      "vod_pic": "https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png",
       "vod_remarks": "直播中"
     }
   ]
