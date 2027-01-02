@@ -1,6 +1,6 @@
 {
   "name": "TVBox-Config API 镜像推荐片段",
-  "generated_at": "2027-01-01T09:57:54.786102+00:00",
+  "generated_at": "2027-01-02T09:24:40.698805+00:00",
   "sites": [
     {
       "key": "百度",
@@ -24,7 +24,7 @@
       "key": "非凡",
       "name": "非凡┃采集",
       "type": 0,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -42,7 +42,7 @@
       "key": "索尼",
       "name": "索尼┃采集",
       "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod",
+      "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -142,15 +142,6 @@
       "name": "辣椒(FQ)",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/at/json/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "ffzy.tv",
-      "name": "非凡2",
-      "type": 1,
-      "api": "https://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -498,15 +489,6 @@
       "filterable": 1
     },
     {
-      "key": "哈吉米 - 🌼非凡┃资源🌼 [8919ff65]",
-      "name": "哈吉米 - 🌼非凡┃资源🌼 [8919ff65]",
-      "type": 0,
-      "api": "http://ffzy1.tv/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "哈吉米 - 三六零 [d6d7d187]",
       "name": "哈吉米 - 三六零 [d6d7d187]",
       "type": 0,
@@ -601,6 +583,15 @@
       "name": "宝盒 - 闪电┃资源 [54927a41]",
       "type": 0,
       "api": "http://sdzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "宝盒 - 猫眼┃资源 [204058fc]",
+      "name": "宝盒 - 猫眼┃资源 [204058fc]",
+      "type": 0,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -745,15 +736,6 @@
       "name": "小马 - 影视 电影天堂 [9ff49627]",
       "type": 0,
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "小马 - 影视 非凡[直连] [ef65b4d8]",
-      "name": "小马 - 影视 非凡[直连] [ef65b4d8]",
-      "type": 0,
-      "api": "http://ffzy.tv/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -942,7 +924,7 @@
       "key": "clu  - 非凡   采集",
       "name": "clu  - 非凡   采集",
       "type": 0,
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1024,15 +1006,6 @@
       "name": "哈吉米 - 🌼金鹰┃资源🌼",
       "type": 0,
       "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "哈吉米 - 🌼非凡┃资源🌼",
-      "name": "哈吉米 - 🌼非凡┃资源🌼",
-      "type": 0,
-      "api": "http://ffzy1.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1122,7 +1095,7 @@
       "key": "宝盒 - 暴风┃资源",
       "name": "宝盒 - 暴风┃资源",
       "type": 0,
-      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "api": "https://bfzy2.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1150,6 +1123,15 @@
       "name": "宝盒 - 牛牛┃资源",
       "type": 0,
       "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "宝盒 - 猫眼┃资源",
+      "name": "宝盒 - 猫眼┃资源",
+      "type": 0,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1490,25 +1472,24 @@
   ],
   "fallbacks": {
     "量子": [
-      "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "https://cj.lziapi.com/api.php/provide/vod/"
+      "https://cj.lziapi.com/api.php/provide/vod/",
+      "https://cj.lziapi.com/api.php/provide/vod/at/xml/"
     ],
     "非凡": [
-      "http://cj.ffzyapi.com/api.php/provide/vod",
       "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/"
     ],
     "暴風": [
       "https://bfzyapi.com/api.php/provide/vod/?ac=list"
     ],
     "索尼": [
-      "https://suoniapi.com/api.php/provide/vod/at/xml/"
+      "https://suoniapi.com/api.php/provide/vod"
     ],
     "afasu.com": [],
     "clu  - 非凡   采集": [
-      "https://api.ffzyapi.com/api.php/provide/vod/"
+      "https://cj.ffzyapi.com/api.php/provide/vod/"
     ],
     "宝盒 - 暴风┃资源": [
-      "https://bfzy2.tv/api.php/provide/vod/"
+      "https://bfzyapi.com/api.php/provide/vod/"
     ],
     "裤佬线路 - 👖体育": []
   },
